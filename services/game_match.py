@@ -10,6 +10,7 @@ class Match:
     def __init__(self, player_names: list, game_map: GameMap = None, seed=None, verbose: bool = True):
         if len(player_names) != 6:
             raise ValueError("Match memerlukan tepat 6 pemain!")
+        self.logs = []
         self.rng = random.Random(seed)
         self.verbose = verbose
         self.map = game_map if game_map else make_factory_map()
@@ -26,7 +27,9 @@ class Match:
             self.log(f"Match dimulai di {self.map.name}! Hunter: {self.hunter.name}, Survivors: {[s.name for s in self.survivors]}")
 
     def log(self, msg: str):
-        print(f"[{self.time:03d}s] {msg}")
+        line = f"[{self.time:03d}s] {msg}"
+        self.logs.append(line)
+        print(line)
 
     def free_survivors(self):
         return [s for s in self.survivors if s.state == State.FREE]

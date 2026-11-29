@@ -1,0 +1,64 @@
+{
+  "host": {
+    "nickname": "Putri",
+    "tier": "GOLD",
+    "stars": 1
+  },
+  "pemain": [
+    {
+      "nickname": "Bob",
+      "tier": "BRONZE",
+      "stars": 5
+    },
+    {
+      "nickname": "Charlie",
+      "tier": "SILVER",
+      "stars": 4
+    },
+    {
+      "nickname": "Diana",
+      "tier": "GOLD",
+      "stars": 8
+    },
+    {
+      "nickname": "Eve",
+      "tier": "BRONZE",
+      "stars": 7
+    },
+    {
+      "nickname": "Frank",
+      "tier": "BRONZE",
+      "stars": 2
+    },
+    {
+      "nickname": "Reandra",
+      "tier": "SILVER",
+      "stars": 8
+    },
+    {
+      "nickname": "Nabil",
+      "tier": "GOLD",
+      "stars": 8
+    },
+    {
+      "nickname": "Gina",
+      "tier": "SILVER",
+      "stars": 8
+    },
+    {
+      "nickname": "Hana",
+      "tier": "SILVER",
+      "stars": 8
+    },
+    {
+      "nickname": "Ivan",
+      "tier": "GOLD",
+      "stars": 1
+    },
+    {
+      "nickname": "Joko",
+      "tier": "GOLD",
+      "stars": 3
+    }
+  ]
+}
