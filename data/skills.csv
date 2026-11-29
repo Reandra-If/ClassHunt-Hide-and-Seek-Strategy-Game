@@ -1,7 +1,0 @@
-kode_skill,nama_skill,role,cooldown,radius,stun_ticks,keterangan
-SPEED,Speed Boost,SURVIVOR,15,0,0,Meningkatkan kecepatan lari survivor sementara
-HEAL,Heal,SURVIVOR,30,2,0,Menyembuhkan HP survivor terdekat yang bebas
-FLASHLIGHT,Senter (Flashlight),SURVIVOR,25,3,2,Menyenter hunter hingga terkena stun
-DASH,Dash,HUNTER,12,0,0,Meningkatkan kecepatan gerak hunter sementara
-STUN,Hunter Stun,HUNTER,20,3,3,Memberikan efek stun ke survivor dalam radius
-INVISIBLE,Invisibility,HUNTER,30,0,0,Membuat hunter menjadi transparan
