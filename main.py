@@ -2,21 +2,27 @@ from models.matching_models import Room
 from services.matchmaker import Matchmaker
 from services.storage import (
     PEMAIN_JSON,
-    load_players,
-    save_players,
-    read_players_summary,
-    write_log,
-    read_log,
-    read_history,
+    RIWAYAT_CSV,
+    SKILL_TXT,
     add_history,
+    analyze_history,
+    load_players,
+    read_history,
+    read_players_summary,
+    read_skill_log,
+    save_players,
+    summarize_skill_logs,
+    write_skill_log,
 )
-from data_awal import generate_pemain_json
+from data_awal import generate_csv_dan_txt_awal, generate_pemain_json
 
 
 def main():
-    # Pastikan data pemain di pemain.json sudah ter-generate otomatis (minimal 10 data)
+    # 1. Pastikan data awal JSON, CSV, dan TXT sudah tersedia secara otomatis
     if not PEMAIN_JSON.exists():
         generate_pemain_json()
+    if not RIWAYAT_CSV.exists() or not SKILL_TXT.exists():
+        generate_csv_dan_txt_awal()
 
     print("Simulasi Game hide and seek")
     host, calon_anggota = load_players()
@@ -42,7 +48,6 @@ def main():
         winner = match.run()
         print(f"\nHASIL AKHIR: Pemenang Match adalah {winner}!")
 
-        # Update Star/Rank Reward
         print("\nUPDATE RANK PLAYERS:")
         for p in room.members:
             adalah_hunter = (p.nickname == match.hunter.name)
@@ -55,12 +60,36 @@ def main():
             print(f"{p.nickname} ({peran}): New Rank -> {p.rank_system}")
 
         save_players(host, calon_anggota)
-        write_log(match.logs)
+        jumlah_skill = write_skill_log(match.logs, header="=== MATCH UTAMA (MAIN.PY) ===")
         add_history(match)
 
-        print("\nRingkasan Pemain (JSON):", read_players_summary())
-        print("\nRiwayat match terakhir (CSV):\n", read_history().tail(3).to_string(index=False))
-        print("\nLog terakhir (TXT):", *read_log(3), sep="\n")
+        ringkasan_json = read_players_summary()
+        print("\n=== RINGKASAN PEMAIN (JSON) ===")
+        print(f"Total Pemain: {ringkasan_json['total_pemain']} | Host: {ringkasan_json['host']['nickname']}")
+        print("Top 3 Peringkat:", ringkasan_json["top_3_rank"])
+
+        statistik_csv = analyze_history()
+        print("\n=== STATISTIK RIWAYAT MATCH (CSV) ===")
+        print(
+            f"Total Match: {statistik_csv['total_match']} | "
+            f"Hunter Menang: {statistik_csv['jumlah_menang_hunter']} ({statistik_csv['win_rate_hunter_persen']}%) | "
+            f"Survivor Menang: {statistik_csv['jumlah_menang_survivor']}"
+        )
+        print(
+            f"Rata-rata Durasi: {statistik_csv['rata_rata_durasi_detik']}s | "
+            f"Total Durasi: {statistik_csv['total_durasi_detik']}s | "
+            f"Rata-rata Survivor Kabur: {statistik_csv['rata_rata_survivor_kabur']}"
+        )
+        print("3 Riwayat Match Terakhir:")
+        print(read_history().tail(3).to_string(index=False))
+
+        rekap_txt = summarize_skill_logs()
+        print("\n=== REKAP PENGGUNAAN SKILL (TXT) ===")
+        print(f"Skill Tercatat di Match Ini: {jumlah_skill} | Total Semua Sesi: {rekap_txt['total_penggunaan_skill']}")
+        print("Frekuensi per Skill:", rekap_txt["frekuensi_per_skill"])
+        print("Pemain Paling Sering Pakai Skill:", rekap_txt["pemain_paling_sering_skill"])
+        print("5 Log Penggunaan Skill Terakhir:")
+        print(*read_skill_log(5), sep="\n")
 
 
 if __name__ == "__main__":

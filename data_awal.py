@@ -1,14 +1,20 @@
+import contextlib
+import io
 import random
 import sys
-from models.enums import RankTier
+from models.enums import RankTier, State
 from models.map_models import make_factory_map
 from services.game_match import Match
 from services.storage import (
     PEMAIN_JSON,
-    add_history,
+    RIWAYAT_CSV,
+    SKILL_TXT,
     init_players_json,
     load_players,
     read_history,
+    read_skill_log,
+    save_bulk_history,
+    write_skill_log,
 )
 
 MIN_DATA = 10
@@ -23,7 +29,7 @@ def generate_pemain_json(force_reset: bool = False):
     if PEMAIN_JSON.exists() and not force_reset:
         host, lainnya = load_players()
         if (1 + len(lainnya)) >= MIN_DATA:
-            print(f"pemain.json sudah berisi {1 + len(lainnya)} data pemain, tidak diisi ulang.")
+            print(f"{PEMAIN_JSON.name} sudah berisi {1 + len(lainnya)} data pemain, tidak diisi ulang.")
             return
 
     rng = random.Random(42)
@@ -46,27 +52,56 @@ def generate_pemain_json(force_reset: bool = False):
     print(f"Selesai: {len(records)} data pemain di-generate ke {PEMAIN_JSON.name}.")
 
 
-def main():
-    force_reset = "--reset" in sys.argv
+def generate_csv_dan_txt_awal(force_reset: bool = False):
+    """Membangkitkan minimal 10 data riwayat match (CSV) dan log penggunaan skill (TXT) secara otomatis."""
+    csv_sudah_cukup = RIWAYAT_CSV.exists() and len(read_history()) >= MIN_DATA
+    txt_sudah_cukup = SKILL_TXT.exists() and len(read_skill_log(0)) >= MIN_DATA
 
-    # 1. Generate data JSON (Bagian kamu - minimal 10 data, tanpa ketik manual)
-    generate_pemain_json(force_reset=force_reset)
-
-    # 2. Generate data CSV (Bagian teman - dibiarkan tetap berjalan)
-    if len(read_history()) >= MIN_DATA:
-        print("riwayat_match.csv sudah berisi data, tidak diisi ulang.")
+    if not force_reset and csv_sudah_cukup and txt_sudah_cukup:
+        print(f"{RIWAYAT_CSV.name} dan {SKILL_TXT.name} sudah berisi data, tidak diisi ulang.")
         return
 
     host, lainnya = load_players()
     semua_nama = [host.nickname] + [p.nickname for p in lainnya]
 
+    daftar_riwayat = []
+    semua_log_skill = []
+
     for seed in range(1, MIN_DATA + 1):
         rng = random.Random(seed)
         nama = rng.sample(semua_nama, 6)
-        m = Match(nama, make_factory_map(), seed=seed, verbose=False)
-        m.run()
-        add_history(m)
-    print(f"Selesai: {len(read_history())} baris di riwayat_match.csv")
+        # verbose=True agar m.logs terisi, redirect_stdout menahan cetakan ke layar
+        with contextlib.redirect_stdout(io.StringIO()):
+            m = Match(nama, make_factory_map(), seed=seed, verbose=True)
+            m.run()
+
+        daftar_riwayat.append({
+            "match_id": seed,
+            "map": m.map.name,
+            "hunter": m.hunter.name,
+            "pemenang": m.winner,
+            "durasi_detik": m.time,
+            "survivor_kabur": sum(s.state == State.ESCAPED for s in m.survivors),
+        })
+        semua_log_skill.extend(line for line in m.logs if "[SKILL]" in line)
+
+    if force_reset or not csv_sudah_cukup:
+        save_bulk_history(daftar_riwayat, overwrite=True)
+        print(f"Selesai: {len(read_history())} baris riwayat match di-generate ke {RIWAYAT_CSV.name}.")
+
+    if force_reset or not txt_sudah_cukup:
+        jumlah = write_skill_log(
+            semua_log_skill,
+            header="=== GENERATE AWAL LOG PENGGUNAAN SKILL (10 MATCH) ===",
+            overwrite=True,
+        )
+        print(f"Selesai: {jumlah} baris log penggunaan skill di-generate ke {SKILL_TXT.name}.")
+
+
+def main():
+    force_reset = "--reset" in sys.argv
+    generate_pemain_json(force_reset=force_reset)
+    generate_csv_dan_txt_awal(force_reset=force_reset)
 
 
 if __name__ == "__main__":

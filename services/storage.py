@@ -6,7 +6,8 @@ from models.matching_models import RankSystem, RoomPlayer
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 PEMAIN_JSON = DATA / "pemain.json"
-LOG_TXT = DATA / "log_match.txt"
+SKILL_TXT = DATA / "log_skill.txt"
+LOG_TXT = SKILL_TXT  # Alias kompatibilitas
 RIWAYAT_CSV = DATA / "riwayat_match.csv"
 KOLOM = ["match_id", "map", "hunter", "pemenang", "durasi_detik", "survivor_kabur"]
 
@@ -37,15 +38,9 @@ def _to_dict(p: RoomPlayer) -> dict:
         "stars": p.rank_system.stars,
     }
 
-
-# ==============================================================================
-# BAGIAN JSON: DATA PEMAIN (TUGAS KAMU)
-# ==============================================================================
-
 def init_players_json(payload: dict, overwrite: bool = False) -> bool:
     """Membuat file pemain.json dari dictionary hasil generate (bukan ketik manual)."""
     _ensure_data_dir()
-    # Validasi serialisasi & deserialisasi string JSON (json.dumps -> json.loads)
     raw_json = json.dumps(payload, ensure_ascii=False)
     validated_payload = json.loads(raw_json)
 
@@ -90,7 +85,7 @@ def save_players(host: RoomPlayer, others: list):
         with open(PEMAIN_JSON, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
     except OSError as e:
-        print(f"Gagal menyimpan {PEMAIN_JSON.name}: {e}")
+        print(f"[ERROR] Gagal menyimpan {PEMAIN_JSON.name}: {e}")
 
 
 def add_player_to_json(new_player: RoomPlayer) -> bool:
@@ -105,56 +100,210 @@ def add_player_to_json(new_player: RoomPlayer) -> bool:
 
 
 def read_players_summary() -> dict:
-    """Membaca ringkasan isi pemain.json untuk pengecekan jumlah & daftar pemain."""
+    """Membaca ringkasan isi pemain.json beserta urutan peringkat teratas."""
     host, others = load_players()
     semua = [host] + others
+    urutan = sorted(
+        semua,
+        key=lambda p: (p.rank_system.tier.value, p.rank_system.stars),
+        reverse=True,
+    )
     return {
         "file": PEMAIN_JSON.name,
         "total_pemain": len(semua),
         "host": _to_dict(host),
-        "daftar_nickname": [p.nickname for p in semua],
+        "top_3_rank": [
+            {"peringkat": i, "nickname": p.nickname, "rank": str(p.rank_system)}
+            for i, p in enumerate(urutan[:3], start=1)
+        ],
     }
 
+def _deteksi_jenis_skill(baris: str) -> str:
+    """Mengklasifikasikan nama skill dari satu baris log [SKILL]."""
+    if "Speed Boost" in baris:
+        return "Speed Boost"
+    if "menyembuhkan" in baris:
+        return "Heal"
+    if "menyenter" in baris:
+        return "Senter (Flashlight)"
+    if "mengaktifkan Dash" in baris:
+        return "Dash"
+    if "meng-stun survivor" in baris:
+        return "Hunter Stun"
+    if "menjadi transparan" in baris:
+        return "Invisibility"
+    return "Lainnya"
 
-# ==============================================================================
-# BAGIAN TXT: LOGS (DIBIARKAN UNTUK DILANJUTKAN TEMAN TIM TXT)
-# ==============================================================================
 
-def write_log(lines):
+def write_skill_log(lines: list, header: str = "=== SESI PENGGUNAAN SKILL ===", overwrite: bool = False) -> int:
+    """Menyaring baris bertanda [SKILL] dari match.logs dan menyimpannya ke log_skill.txt."""
+    _ensure_data_dir()
+    skill_lines = [line.strip() for line in lines if "[SKILL]" in line]
+    if not skill_lines:
+        return 0
+
+    mode = "w" if overwrite else "a"
     try:
-        with open(LOG_TXT, "a", encoding="utf-8") as f:
-            f.write("=== MATCH BARU ===\n")
-            f.writelines(l + "\n" for l in lines)
+        with open(SKILL_TXT, mode, encoding="utf-8") as f:
+            print(header, file=f)
+            f.writelines(baris + "\n" for baris in skill_lines)
+        return len(skill_lines)
     except OSError as e:
-        print(f"Gagal menulis {LOG_TXT.name}: {e}")
+        print(f"[ERROR] Gagal menulis {SKILL_TXT.name}: {e}")
+        return 0
 
 
-def read_log(n: int = 3):
+def read_skill_log(n: int = 5) -> list:
+    """Membaca n baris terakhir log penggunaan skill menggunakan readline() dan readlines()."""
     try:
-        with open(LOG_TXT, "r", encoding="utf-8") as f:
-            baris = [line.rstrip("\n") for line in f.readlines()]
-        return baris[-n:] if n else baris
+        with open(SKILL_TXT, "r", encoding="utf-8") as f:
+            _header_pertama = f.readline()
+            sisa_baris = f.readlines()  
+        catatan_skill = [
+            b.rstrip("\n") for b in sisa_baris
+            if b.strip() and not b.startswith("===")
+        ]
+        return catatan_skill[-n:] if n else catatan_skill
     except FileNotFoundError:
+        return []
+    except OSError as e:
+        print(f"[ERROR] Gagal membaca {SKILL_TXT.name}: {e}")
         return []
 
 
-# ==============================================================================
-# BAGIAN CSV: RIWAYAT MATCH (DIBIARKAN UTUH UNTUK DILANJUTKAN TEMAN TIM CSV)
-# ==============================================================================
+def summarize_skill_logs() -> dict:
+    """Menganalisis frekuensi penggunaan tiap skill dari log_skill.txt dengan iterasi baris."""
+    try:
+        with open(SKILL_TXT, "r", encoding="utf-8") as f:
+            cuplikan_awal = f.read(60).replace("\n", " ")
+            f.seek(0)
 
-def read_history():
+            total_pemakaian = 0
+            frekuensi_skill = {}
+            pemain_teraktif = {}
+
+            for baris in f:
+                teks = baris.strip()
+                if not teks or teks.startswith("===") or "[SKILL]" not in teks:
+                    continue
+                total_pemakaian += 1
+
+                jenis = _deteksi_jenis_skill(teks)
+                frekuensi_skill[jenis] = frekuensi_skill.get(jenis, 0) + 1
+
+                # Format baris: "[003s] [SKILL] Putri mengaktifkan ..."
+                bagian = teks.split("] ", 2)
+                if len(bagian) >= 3:
+                    nama_pemain = bagian[2].split()[0]
+                    pemain_teraktif[nama_pemain] = pemain_teraktif.get(nama_pemain, 0) + 1
+
+        top_pemain = max(pemain_teraktif.items(), key=lambda x: x[1]) if pemain_teraktif else ("-", 0)
+        return {
+            "file": SKILL_TXT.name,
+            "preview_60_karakter": cuplikan_awal,
+            "total_penggunaan_skill": total_pemakaian,
+            "frekuensi_per_skill": frekuensi_skill,
+            "pemain_paling_sering_skill": {"nickname": top_pemain[0], "jumlah": top_pemain[1]},
+        }
+    except FileNotFoundError:
+        return {"file": SKILL_TXT.name, "total_penggunaan_skill": 0, "frekuensi_per_skill": {}}
+    except OSError as e:
+        print(f"[ERROR] Gagal menganalisis {SKILL_TXT.name}: {e}")
+        return {"file": SKILL_TXT.name, "total_penggunaan_skill": 0, "frekuensi_per_skill": {}}
+
+def write_log(lines):
+    return write_skill_log(lines)
+
+
+def read_log(n: int = 3):
+    return read_skill_log(n)
+
+def read_history() -> pd.DataFrame:
+    """Membaca data riwayat match dari CSV menjadi DataFrame menggunakan pd.read_csv()."""
     try:
         return pd.read_csv(RIWAYAT_CSV)
     except (FileNotFoundError, pd.errors.EmptyDataError):
         return pd.DataFrame(columns=KOLOM)
+    except OSError as e:
+        print(f"[ERROR] Gagal membaca {RIWAYAT_CSV.name}: {e}")
+        return pd.DataFrame(columns=KOLOM)
+
+
+def save_bulk_history(records: list, overwrite: bool = False) -> bool:
+    """Menyimpan banyak data riwayat match sekaligus (List of Dicts) ke CSV via DataFrame.to_csv()."""
+    _ensure_data_dir()
+    df_baru = pd.DataFrame(records, columns=KOLOM)
+    try:
+        if overwrite or not RIWAYAT_CSV.exists():
+            df_gabung = df_baru
+        else:
+            df_lama = read_history()
+            df_gabung = pd.concat([df_lama, df_baru], ignore_index=True)
+        df_gabung["match_id"] = range(1, len(df_gabung) + 1)
+        df_gabung.to_csv(RIWAYAT_CSV, index=False)
+        return True
+    except (OSError, KeyError, ValueError) as e:
+        print(f"[ERROR] Gagal menyimpan massal ke {RIWAYAT_CSV.name}: {e}")
+        return False
 
 
 def add_history(match):
+    """Menambahkan 1 baris hasil pertandingan terbaru ke riwayat_match.csv."""
+    _ensure_data_dir()
     df = read_history()
-    row = {"match_id": len(df) + 1, "map": match.map.name, "hunter": match.hunter.name,
-           "pemenang": match.winner, "durasi_detik": match.time,
-           "survivor_kabur": sum(s.state == State.ESCAPED for s in match.survivors)}
+    row = {
+        "match_id": len(df) + 1,
+        "map": match.map.name,
+        "hunter": match.hunter.name,
+        "pemenang": match.winner,
+        "durasi_detik": match.time,
+        "survivor_kabur": sum(s.state == State.ESCAPED for s in match.survivors),
+    }
     try:
         pd.concat([df, pd.DataFrame([row])], ignore_index=True).to_csv(RIWAYAT_CSV, index=False)
     except OSError as e:
-        print(f"Gagal menulis {RIWAYAT_CSV.name}: {e}")
+        print(f"[ERROR] Gagal menulis {RIWAYAT_CSV.name}: {e}")
+
+
+def analyze_history() -> dict:
+    """Mengeksplorasi dan menganalisis riwayat_match.csv menggunakan fitur Pandas."""
+    df = read_history()
+    if df.empty:
+        return {"file": RIWAYAT_CSV.name, "total_match": 0}
+
+    df_analisis = df.copy()
+    df_analisis["survivor_eliminasi"] = 5 - df_analisis["survivor_kabur"]
+
+    match_pertama = df_analisis.iloc[0].to_dict()
+    label_terakhir = df_analisis.index[-1]
+    match_terakhir = df_analisis.loc[
+        label_terakhir, ["match_id", "hunter", "pemenang", "durasi_detik"]
+    ].to_dict()
+
+    menang_hunter = df_analisis[df_analisis["pemenang"] == "HUNTER"]
+    menang_survivor = df_analisis[df_analisis["pemenang"] == "SURVIVOR"]
+
+    # Agregasi statistik menggunakan .sum() dan .mean()
+    total_durasi = int(df_analisis["durasi_detik"].sum())
+    rata_durasi = round(float(df_analisis["durasi_detik"].mean()), 2)
+    total_kabur = int(df_analisis["survivor_kabur"].sum())
+    rata_kabur = round(float(df_analisis["survivor_kabur"].mean()), 2)
+    persen_hunter = round((len(menang_hunter) / len(df_analisis)) * 100, 1)
+
+    return {
+        "file": RIWAYAT_CSV.name,
+        "total_match": len(df_analisis),
+        "kolom": list(df_analisis.columns),
+        "tipe_data": {k: str(v) for k, v in df_analisis.dtypes.items()},
+        "head_3": df_analisis.head(3).to_dict(orient="records"),
+        "tail_3": df_analisis.tail(3).to_dict(orient="records"),
+        "match_pertama_iloc": match_pertama,
+        "match_terakhir_loc": match_terakhir,
+        "jumlah_menang_hunter": len(menang_hunter),
+        "jumlah_menang_survivor": len(menang_survivor),
+        "win_rate_hunter_persen": persen_hunter,
+        "total_durasi_detik": total_durasi,
+        "rata_rata_durasi_detik": rata_durasi,
+        "total_survivor_kabur": total_kabur,
+        "rata_rata_survivor_kabur": rata_kabur,
+    }
