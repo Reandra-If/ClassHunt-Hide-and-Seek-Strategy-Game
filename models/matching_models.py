@@ -1,5 +1,9 @@
 from models.enums import RankTier
 
+HUNTER_WINDOW = 10
+MAX_HUNTER = 3
+
+
 class RankSystem:
     STARS_PER_RANK = 10
 
@@ -48,14 +52,42 @@ class Character:
 
 
 class RoomPlayer:
-    def __init__(self, nickname: str, rank_system: RankSystem, character: Character = None):
+    def __init__(
+        self,
+        nickname: str,
+        rank_system: RankSystem,
+        character: Character = None,
+        recent_roles: list = None,
+    ):
         self.nickname = nickname
         self.rank_system = rank_system
         self.character = character
+        self.recent_roles = []
+        if recent_roles:
+            for r in recent_roles[-HUNTER_WINDOW:]:
+                self.recent_roles.append(self._normalize_role(r))
+
+    @staticmethod
+    def _normalize_role(role: str) -> str:
+        val = str(role).strip().upper()
+        if val in ("H", "HUNTER"):
+            return "H"
+        if val in ("S", "SURVIVOR"):
+            return "S"
+        raise ValueError(f"Role '{role}' tidak valid. Gunakan 'H' atau 'S'.")
 
     @property
     def rank_level(self) -> int:
         return self.rank_system.tier.value
+
+    def hunter_count(self) -> int:
+        return sum(1 for r in self.recent_roles[-HUNTER_WINDOW:] if r == "H")
+
+    def record_role(self, role: str):
+        norm = self._normalize_role(role)
+        self.recent_roles.append(norm)
+        if len(self.recent_roles) > HUNTER_WINDOW:
+            self.recent_roles = self.recent_roles[-HUNTER_WINDOW:]
 
 
 class Room:
@@ -78,11 +110,27 @@ class Room:
     def highest_rank_level(self) -> int:
         return max(p.rank_level for p in self.members)
 
-    def add_member(self, player: RoomPlayer) -> bool:
+    @property
+    def lowest_rank_level(self) -> int:
+        return min(p.rank_level for p in self.members)
+
+    def is_rank_valid(self) -> bool:
+        """True bila selisih tier terendah ke tertinggi anggota room <= 1.
+        Bisa berubah jadi False setelah match, karena rank tiap anggota naik/turun sendiri-sendiri."""
+        return (self.highest_rank_level - self.lowest_rank_level) <= 1
+
+    def can_accept(self, player: RoomPlayer) -> bool:
         if len(self.members) >= self.MAX_SLOTS:
             return False
-        # Cek selisih rank maksimal 1 tingkat
-        if abs(player.rank_level - self.highest_rank_level) > 1:
+        if any(m.nickname.lower() == player.nickname.lower() for m in self.members):
+            return False
+        if not self.members:
+            return True
+        levels = [m.rank_level for m in self.members] + [player.rank_level]
+        return (max(levels) - min(levels)) <= 1
+
+    def add_member(self, player: RoomPlayer) -> bool:
+        if not self.can_accept(player):
             return False
         for i in range(self.MAX_SLOTS):
             if self.slots[i] is None:

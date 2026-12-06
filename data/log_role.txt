@@ -1,0 +1,8 @@
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Reandra, Putri, Charlie, Diana, Gina, Hana]: Reandra terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Charlie, Diana, Reandra, Gina, Hana]: Diana terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Reandra, Putri, Bob, Charlie, Eve, Frank]: Frank terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Reandra, Putri, Bob, Charlie, Eve, Frank]: Eve terpilih sebagai Hunter (0/10).

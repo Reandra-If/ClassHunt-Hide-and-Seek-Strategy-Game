@@ -18,6 +18,7 @@ from services.storage import (
     save_players,
     read_players_summary,
     write_log,
+    write_role_log,
     read_log,
     read_history,
     add_history,
@@ -77,34 +78,25 @@ def _buat_instance_skill(row: pd.Series):
 
     return skill_obj
 
-
 def terapkan_skill_ke_match(match, df_skills: pd.DataFrame):
     """Memasang skill beserta atribut dari skills.csv ke Hunter dan seluruh Survivor."""
     hunter_rows = df_skills[df_skills["role"].str.upper() == "HUNTER"]
     survivor_rows = df_skills[df_skills["role"].str.upper() == "SURVIVOR"]
 
-    # Terapkan ke Hunter
     hunter_skills = [_buat_instance_skill(row) for _, row in hunter_rows.iterrows()]
     if hasattr(match.hunter, "skills"):
         match.hunter.skills = hunter_skills
-    if hasattr(match.hunter, "skill") and hunter_skills:
-        match.hunter.skill = hunter_skills[0]
 
-    # Terapkan ke setiap Survivor (masing-masing instance terpisah agar cooldown tidak bentrok)
     for survivor in match.survivors:
         surv_skills = [_buat_instance_skill(row) for _, row in survivor_rows.iterrows()]
         if hasattr(survivor, "skills"):
             survivor.skills = surv_skills
-        if hasattr(survivor, "skill") and surv_skills:
-            survivor.skill = surv_skills[0]
 
 
 def main():
-    # Pastikan data pemain di pemain.json sudah ter-generate otomatis (minimal 10 data)
     if not PEMAIN_JSON.exists():
         generate_pemain_json()
 
-    # 1. Muat konfigurasi skill dari CSV
     df_skills = load_skills_csv()
     print("Simulasi Game Hide and Seek")
     print("\nATRIBUT SKILL AKTIF (dari skills.csv):")
@@ -113,8 +105,8 @@ def main():
 
     host, calon_anggota = load_players()
 
-    # 2. Membuat Room
     room = Room(host=host)
+    sisa_solo = []
 
     for p in calon_anggota:
         success = room.add_member(p)
@@ -123,34 +115,36 @@ def main():
         else:
             alasan = "Room sudah penuh" if len(room.members) >= Room.MAX_SLOTS else "Selisih rank terlalu jauh"
             print(f"-> {p.nickname} gagal bergabung ({alasan}!).")
+            sisa_solo.append(p)
 
-    # 3. Matchmaking
     matchmaker = Matchmaker()
     matchmaker.start_matching(room)
+    for p in sisa_solo:
+        matchmaker.start_matching(Room(host=p))
 
     match = matchmaker.process_queue(verbose=True)
     if match:
-        # Pasang skill & atribut dari skills.csv ke Hunter dan Survivor sebelum pertandingan mulai
         terapkan_skill_ke_match(match, df_skills)
 
         print("\nMEMULAI PERTANDINGAN")
         winner = match.run()
         print(f"\nHASIL AKHIR: Pemenang Match adalah {winner}!")
 
-        # Update Star/Rank Reward
-        print("\nUPDATE RANK PLAYERS:")
-        for p in room.members:
+        print("\nUPDATE RANK & ROLE PLAYERS:")
+        for p in matchmaker.last_matched_players:
             adalah_hunter = (p.nickname == match.hunter.name)
             menang = (winner == "HUNTER") if adalah_hunter else (winner == "SURVIVOR")
             if menang:
                 p.rank_system.add_win()
             else:
                 p.rank_system.add_loss()
+            p.record_role("H" if adalah_hunter else "S")
             peran = "Hunter" if adalah_hunter else "Survivor"
-            print(f"{p.nickname} ({peran}): New Rank -> {p.rank_system}")
+            print(f"{p.nickname} ({peran}): New Rank -> {p.rank_system} | Hunter 10 match: {p.hunter_count()}/3")
 
         save_players(host, calon_anggota)
         write_log(match.logs)
+        write_role_log(matchmaker.last_role_logs)
         add_history(match)
 
         print("\nRingkasan Pemain (JSON):", read_players_summary())
