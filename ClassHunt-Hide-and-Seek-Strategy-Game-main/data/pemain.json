@@ -1,0 +1,289 @@
+{
+  "host": {
+    "nickname": "Putri",
+    "tier": "SILVER",
+    "stars": 4,
+    "riwayat_role": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "koin": 980,
+    "xp": 1150,
+    "total_menang": 1,
+    "total_kalah": 2,
+    "riwayat_map": {
+      "Pabrik Tua": 1,
+      "Ruang Kelas Utama": 1,
+      "Perpustakaan Sekolah": 1
+    },
+    "sesi": {
+      "nomor": 1,
+      "maps": [
+        "Ruang Kelas Utama",
+        "Perpustakaan Sekolah",
+        "Laboratorium Komputer"
+      ],
+      "urutan_rotasi": [
+        "Lapangan & Koridor",
+        "Kantin & Taman Belakang",
+        "Ruang Kelas Utama",
+        "Perpustakaan Sekolah",
+        "Laboratorium Komputer"
+      ],
+      "rank_awal": "SILVER (3/10 poin)",
+      "hasil": [
+        {
+          "nama": "Ruang Kelas Utama",
+          "peran": "SURVIVOR",
+          "menang": false,
+          "poin_rank": -2,
+          "koin": 30,
+          "xp": 40
+        },
+        {
+          "nama": "Perpustakaan Sekolah",
+          "peran": "SURVIVOR",
+          "menang": true,
+          "poin_rank": 3,
+          "koin": 140,
+          "xp": 140
+        }
+      ],
+      "indeks": 2
+    },
+    "item": {
+      "Kompas Detektor": 0
+    }
+  },
+  "pemain": [
+    {
+      "nickname": "Bob",
+      "tier": "BRONZE",
+      "stars": 5,
+      "riwayat_role": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "H",
+        "S",
+        "S"
+      ],
+      "koin": 2720,
+      "xp": 2730,
+      "total_menang": 2,
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 1,
+        "Perpustakaan Sekolah": 1
+      },
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Charlie",
+      "tier": "SILVER",
+      "stars": 4,
+      "riwayat_role": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "H",
+        "H",
+        "S",
+        "H",
+        "S"
+      ],
+      "koin": 1510,
+      "xp": 1520,
+      "total_menang": 2,
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 1,
+        "Perpustakaan Sekolah": 1
+      },
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Diana",
+      "tier": "GOLD",
+      "stars": 8,
+      "riwayat_role": [
+        "S",
+        "H"
+      ],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Eve",
+      "tier": "BRONZE",
+      "stars": 5,
+      "riwayat_role": [
+        "S",
+        "H",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "koin": 1590,
+      "xp": 1610,
+      "total_menang": 1,
+      "total_kalah": 2,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 1,
+        "Perpustakaan Sekolah": 1
+      },
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Frank",
+      "tier": "BRONZE",
+      "stars": 3,
+      "riwayat_role": [
+        "H",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "koin": 1010,
+      "xp": 1030,
+      "total_menang": 1,
+      "total_kalah": 2,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 1,
+        "Perpustakaan Sekolah": 1
+      },
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Reandra",
+      "tier": "SILVER",
+      "stars": 2,
+      "riwayat_role": [
+        "H",
+        "S",
+        "S",
+        "S",
+        "H",
+        "S",
+        "S",
+        "S",
+        "S",
+        "H"
+      ],
+      "koin": 985,
+      "xp": 1015,
+      "total_menang": 0,
+      "total_kalah": 3,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 1,
+        "Perpustakaan Sekolah": 1
+      },
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Nabil",
+      "tier": "PLATINUM",
+      "stars": 0,
+      "riwayat_role": [],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Gina",
+      "tier": "SILVER",
+      "stars": 6,
+      "riwayat_role": [
+        "S",
+        "S"
+      ],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Hana",
+      "tier": "SILVER",
+      "stars": 6,
+      "riwayat_role": [
+        "S",
+        "S"
+      ],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Ivan",
+      "tier": "GOLD",
+      "stars": 1,
+      "riwayat_role": [],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Joko",
+      "tier": "GOLD",
+      "stars": 3,
+      "riwayat_role": [],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
+    }
+  ]
+}
