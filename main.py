@@ -1,7 +1,5 @@
 from pathlib import Path
 import pandas as pd
-import random
-from models.map_models import Season, make_factory_map, make_hospital_map, make_forest_map
 
 from models.matching_models import Room
 from models.skills import (
@@ -61,38 +59,43 @@ def load_skills_csv() -> pd.DataFrame:
     return df
 
 
+def _nilai_positif(nilai):
+    """Angka > 0 dari sel CSV, atau None bila kosong/0 (None = pakai bawaan class skill)."""
+    if pd.isna(nilai) or int(nilai) <= 0:
+        return None
+    return int(nilai)
+
+
 def _buat_instance_skill(row: pd.Series):
-    """Membuat objek Skill dan menimpa atributnya sesuai baris data di skills.csv."""
+    """Membuat objek Skill lalu mengatur atributnya dari satu baris skills.csv lewat configure().
+
+    Atribut yang tidak berlaku untuk jenis skill itu (mis. radius untuk Dash)
+    otomatis diabaikan oleh class skill-nya.
+    """
     kode = str(row["kode_skill"]).strip().upper()
     skill_cls = SKILL_CLASS_MAP.get(kode)
     if not skill_cls:
         raise ValueError(f"Kode skill '{kode}' di {SKILLS_CSV.name} tidak dikenali.")
 
-    skill_obj = skill_cls()
-    skill_obj.name = str(row["nama_skill"]).strip()
-    skill_obj.cooldown = int(row["cooldown"])
+    return skill_cls().configure(
+        name=str(row["nama_skill"]).strip(),
+        cooldown=int(row["cooldown"]),
+        radius=_nilai_positif(row.get("radius")),
+        stun_ticks=_nilai_positif(row.get("stun_ticks")),
+    )
 
-    if pd.notna(row.get("radius")) and int(row["radius"]) > 0 and hasattr(skill_obj, "RADIUS"):
-        skill_obj.RADIUS = int(row["radius"])
 
-    if pd.notna(row.get("stun_ticks")) and int(row["stun_ticks"]) > 0 and hasattr(skill_obj, "STUN_TICKS"):
-        skill_obj.STUN_TICKS = int(row["stun_ticks"])
+def _skill_untuk_role(df_skills: pd.DataFrame, role: str) -> list:
+    """Satu set objek skill baru untuk role tertentu (SURVIVOR / HUNTER)."""
+    baris_role = df_skills[df_skills["role"].str.upper() == role]
+    return [_buat_instance_skill(row) for _, row in baris_role.iterrows()]
 
-    return skill_obj
 
 def terapkan_skill_ke_match(match, df_skills: pd.DataFrame):
     """Memasang skill beserta atribut dari skills.csv ke Hunter dan seluruh Survivor."""
-    hunter_rows = df_skills[df_skills["role"].str.upper() == "HUNTER"]
-    survivor_rows = df_skills[df_skills["role"].str.upper() == "SURVIVOR"]
-
-    hunter_skills = [_buat_instance_skill(row) for _, row in hunter_rows.iterrows()]
-    if hasattr(match.hunter, "skills"):
-        match.hunter.skills = hunter_skills
-
+    match.hunter.skills = _skill_untuk_role(df_skills, "HUNTER")
     for survivor in match.survivors:
-        surv_skills = [_buat_instance_skill(row) for _, row in survivor_rows.iterrows()]
-        if hasattr(survivor, "skills"):
-            survivor.skills = surv_skills
+        survivor.skills = _skill_untuk_role(df_skills, "SURVIVOR")  # tiap survivor punya cooldown sendiri
 
 
 def main():
