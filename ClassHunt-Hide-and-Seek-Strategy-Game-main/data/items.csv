@@ -1,6 +1,0 @@
-kode_item,nama_item,efek,nilai,cooldown,map_specialty,keterangan
-PERBAN,Perban,HEAL,20,30,,Memulihkan HP pemakai
-BATERAI,Baterai Cadangan,COOLDOWN,5,25,,Mempercepat cooldown semua skill pemakai
-KUNCI_INGGRIS,Kunci Inggris Pabrik,GENERATOR,8,20,Pabrik Tua,Mempercepat generator terdekat (pemakai harus dekat generator)
-P3K_RS,Kotak P3K Rumah Sakit,HEAL,35,40,Rumah Sakit,"Pemulihan HP lebih besar, khusus Rumah Sakit"
-LENTERA_HUTAN,Lentera Hutan,COOLDOWN,10,35,Hutan Pinus,"Cooldown skill berkurang lebih banyak, khusus Hutan Pinus"
