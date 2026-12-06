@@ -57,3 +57,17 @@ def make_factory_map() -> GameMap:
     m.impale_points = [(8, 8), (17, 3)]
     m.exit_pos = (19, 19)
     return m
+
+def make_hospital_map() -> GameMap:
+    m = GameMap("Rumah Sakit", 20, 20)
+    m.generators = [Generator(2, 9), Generator(9, 16), Generator(17, 6)]
+    m.impale_points = [(6, 6), (14, 14)]
+    m.exit_pos = (19, 0)
+    return m
+
+def make_forest_map() -> GameMap:
+    m = GameMap("Hutan Pinus", 20, 20)
+    m.generators = [Generator(5, 17), Generator(13, 7), Generator(18, 14)]
+    m.impale_points = [(4, 8), (15, 2)]
+    m.exit_pos = (0, 19)
+    return m

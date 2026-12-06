@@ -2565,3 +2565,520 @@
 [292s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
 [296s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
 [296s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Reandra (Hunter) mengaktifkan Dash!
+[003s] [SKILL] Charlie mengaktifkan Speed Boost selama 3 tick!
+[003s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[003s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[004s] [SKILL] Bob mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[004s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[006s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[008s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[008s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[018s] [SKILL] Charlie mengaktifkan Speed Boost selama 3 tick!
+[018s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[019s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[019s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[021s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[023s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[029s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[030s] [SKILL] Reandra menjadi transparan!
+[033s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[034s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[034s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[035s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[036s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[036s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[039s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[039s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[039s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[043s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[048s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[049s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[050s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[051s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[051s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[054s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[063s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[063s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[066s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[066s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[066s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[066s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[066s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[067s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[067s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[067s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[068s] [SKILL] Reandra menjadi transparan!
+[079s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[081s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[081s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[082s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[082s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[083s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[083s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[091s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[092s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[093s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[096s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[096s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[097s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[098s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[100s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[103s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[104s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[105s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[111s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[111s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[112s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[115s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[116s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[117s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[117s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[121s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[125s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[126s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[126s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[128s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[128s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[129s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[130s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[132s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[141s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[141s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[141s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[142s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[143s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[143s] [SKILL] Reandra menjadi transparan!
+[145s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[145s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[149s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[153s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[154s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[156s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[156s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[156s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[158s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[160s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[165s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[168s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[168s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[171s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[171s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[173s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[174s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[174s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[175s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[179s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[182s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[185s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[188s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[188s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[188s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[189s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[192s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[193s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[193s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[203s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[203s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[204s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[204s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[205s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[208s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[212s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[216s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[218s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[218s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[218s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[218s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[219s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[225s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[228s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[229s] [SKILL] Reandra menjadi transparan!
+[232s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[233s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[233s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[234s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[235s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[241s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[243s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[243s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[245s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[248s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[248s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[248s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[248s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[250s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[258s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[260s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[263s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[263s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[263s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[265s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[267s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[268s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[273s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[273s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[275s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+[278s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[278s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[278s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[281s] [SKILL] Bob menyenter Reandra! Hunter ter-stun 2 tick.
+[282s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[282s] [SKILL] Reandra menjadi transparan!
+[285s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[288s] [SKILL] Putri menyenter Reandra! Hunter ter-stun 2 tick.
+[288s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[293s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[293s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[293s] [SKILL] Eve menyenter Reandra! Hunter ter-stun 2 tick.
+[296s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[297s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[298s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[300s] [SKILL] Frank menyenter Reandra! Hunter ter-stun 2 tick.
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Charlie (Hunter) mengaktifkan Dash!
+[003s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[003s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Charlie menjadi transparan!
+[005s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[005s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[005s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[006s] [SKILL] Bob mengaktifkan Speed Boost selama 3 tick!
+[009s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[010s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[010s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[010s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[010s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[018s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[020s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[020s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[021s] [SKILL] Bob mengaktifkan Speed Boost selama 3 tick!
+[024s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[025s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[034s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[034s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[035s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[035s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[035s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[035s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[035s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[035s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[036s] [SKILL] Bob mengaktifkan Speed Boost selama 3 tick!
+[039s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[041s] [SKILL] Charlie menjadi transparan!
+[045s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[050s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[050s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[051s] [SKILL] Bob mengaktifkan Speed Boost selama 3 tick!
+[052s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[054s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[059s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[060s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[060s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[060s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[061s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[065s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[065s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[065s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[066s] [SKILL] Bob mengaktifkan Speed Boost selama 3 tick!
+[068s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[069s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[075s] [SKILL] Charlie menjadi transparan!
+[080s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[080s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[081s] [SKILL] Bob mengaktifkan Speed Boost selama 3 tick!
+[083s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[084s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[084s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[085s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[087s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[087s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[087s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[088s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[095s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[095s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[096s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[098s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[099s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[108s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[110s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[111s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[111s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[113s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[113s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[114s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[114s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[114s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[115s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[115s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[125s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[128s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[128s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[129s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[131s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[131s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[136s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[136s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[140s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[140s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[140s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[144s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[144s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[146s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[146s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[148s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[151s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[155s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[159s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[161s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[161s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[161s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[163s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[165s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[165s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[166s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[168s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[169s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[170s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[174s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[176s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[176s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[182s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[185s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[186s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[188s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[191s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[191s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[191s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[192s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[192s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[192s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[194s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[197s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[206s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[207s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[208s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[208s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[208s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[211s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[212s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[217s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[219s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[221s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[221s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[221s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[222s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[223s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[223s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[227s] [SKILL] Charlie menjadi transparan!
+[228s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[236s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[236s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[236s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[237s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[238s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[238s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[242s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[244s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[246s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[248s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[251s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[252s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[252s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[252s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[253s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[253s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[261s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[266s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[267s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[267s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[267s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[268s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[268s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[268s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[269s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[271s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[277s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[281s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[282s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[283s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[283s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[284s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[288s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[290s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[296s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[296s] [SKILL] Eve mengaktifkan Speed Boost selama 2 tick!
+[298s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[299s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Charlie (Hunter) mengaktifkan Dash!
+[003s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[003s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[003s] [SKILL] Charlie menjadi transparan!
+[004s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Bob mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[009s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[009s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[009s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[012s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[012s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[018s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[018s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[019s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[019s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[019s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[024s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[033s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[033s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[034s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[034s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[034s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[034s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[034s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[034s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[037s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[037s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[044s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[048s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[049s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[049s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[051s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[051s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[059s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[059s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[062s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[062s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[062s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[063s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[064s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[064s] [SKILL] Frank mengaktifkan Speed Boost selama 3 tick!
+[064s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[067s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[070s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[078s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[079s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[079s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[082s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[084s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[084s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[085s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[087s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[089s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[089s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[094s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[094s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[094s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[097s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[103s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[105s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[109s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[109s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[109s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[109s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[110s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[110s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[112s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[112s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[114s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[124s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[124s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[124s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[125s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[128s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[128s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[128s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[135s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[137s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[137s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[139s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[139s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[139s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[141s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[143s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[143s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[145s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[153s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[154s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[155s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[155s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[158s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[158s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[160s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[162s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[162s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[165s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[169s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[170s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[173s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[173s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[173s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[173s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[178s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[184s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[185s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[185s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[186s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[189s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[189s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[189s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[189s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[192s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[198s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[199s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[200s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[204s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[206s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[206s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[209s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[210s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[214s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[214s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[215s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[218s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[218s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[219s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[221s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[225s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[225s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[226s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[229s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[230s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[234s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[235s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[236s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[239s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[240s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[245s] [SKILL] Frank menyenter Charlie! Hunter ter-stun 2 tick.
+[245s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[245s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[246s] [SKILL] Eve menyenter Charlie! Hunter ter-stun 2 tick.
+[247s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[250s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[250s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[251s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[260s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[260s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[260s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[260s] [SKILL] Eve mengaktifkan Speed Boost selama 3 tick!
+[264s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[265s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[266s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[267s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[275s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.
+[275s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[280s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[284s] [SKILL] Charlie menjadi transparan!
+[286s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[287s] [SKILL] Charlie meng-stun survivor dalam radius 3!
+[290s] [SKILL] Putri menyenter Charlie! Hunter ter-stun 2 tick.
+[290s] [SKILL] Bob menyenter Charlie! Hunter ter-stun 2 tick.
+[291s] [SKILL] Frank mengaktifkan Speed Boost selama 2 tick!
+[293s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[295s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
+[300s] [SKILL] Reandra menyenter Charlie! Hunter ter-stun 2 tick.

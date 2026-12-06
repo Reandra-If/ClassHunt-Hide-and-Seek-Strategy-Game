@@ -2,8 +2,11 @@
   "host": {
     "nickname": "Putri",
     "tier": "SILVER",
-    "stars": 7,
+    "stars": 4,
     "riwayat_role": [
+      "S",
+      "S",
+      "S",
       "S",
       "S",
       "S",
@@ -14,8 +17,11 @@
     {
       "nickname": "Bob",
       "tier": "BRONZE",
-      "stars": 3,
+      "stars": 0,
       "riwayat_role": [
+        "S",
+        "S",
+        "S",
         "S",
         "S"
       ]
@@ -23,12 +29,15 @@
     {
       "nickname": "Charlie",
       "tier": "BRONZE",
-      "stars": 8,
+      "stars": 9,
       "riwayat_role": [
         "S",
         "S",
         "S",
-        "S"
+        "S",
+        "S",
+        "H",
+        "H"
       ]
     },
     {
@@ -43,28 +52,37 @@
     {
       "nickname": "Eve",
       "tier": "BRONZE",
-      "stars": 7,
+      "stars": 4,
       "riwayat_role": [
         "S",
-        "H"
+        "H",
+        "S",
+        "S",
+        "S"
       ]
     },
     {
       "nickname": "Frank",
       "tier": "BRONZE",
-      "stars": 2,
+      "stars": 0,
       "riwayat_role": [
         "H",
+        "S",
+        "S",
+        "S",
         "S"
       ]
     },
     {
       "nickname": "Reandra",
       "tier": "SILVER",
-      "stars": 6,
+      "stars": 5,
       "riwayat_role": [
         "H",
         "S",
+        "S",
+        "S",
+        "H",
         "S",
         "S"
       ]

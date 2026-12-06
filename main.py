@@ -1,5 +1,7 @@
 from pathlib import Path
 import pandas as pd
+import random
+from models.map_models import Season, make_factory_map, make_hospital_map, make_forest_map
 
 from models.matching_models import Room
 from models.skills import (
