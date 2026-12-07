@@ -1,9 +1,7 @@
 import csv
 import random
-from abc import abstractmethod
+from abc import ABC, abstractmethod
 from pathlib import Path
-
-from models.matching_models import Item
 
 ITEMS_CSV = Path(__file__).resolve().parent.parent / "data" / "items.csv"
 
@@ -23,13 +21,15 @@ DEFAULT_ITEMS_DATA = [
 ]
 
 
-class MapItem(Item):
-    """Induk item di dalam match. Menurunkan Item (name, cooldown, map_specialty,
-    is_ultra_rare, upgrade) lalu menambah: kode, nilai, sisa cooldown, dan efek."""
+class MapItem(ABC):
+    """Induk item dari katalog CSV lama."""
 
     def __init__(self, kode: str, name: str, cooldown: int, nilai: int,
                  map_specialty: str = None, keterangan: str = ""):
-        super().__init__(name, cooldown, map_specialty)
+        self.name = name
+        self.cooldown = cooldown
+        self.map_specialty = map_specialty
+        self.is_ultra_rare = False
         self.kode = kode
         self.nilai = nilai
         self.keterangan = keterangan
@@ -49,10 +49,12 @@ class MapItem(Item):
 
     def upgrade(self, coins: int) -> bool:
         """Upgrade ke Ultra Rare (aturan dasar dari Item), lalu efek ikut naik 50%."""
-        if super().upgrade(coins):
-            self.nilai = round(self.nilai * 1.5)
-            return True
-        return False
+        if coins < 100 or self.is_ultra_rare:
+            return False
+        self.is_ultra_rare = True
+        self.cooldown = max(5, self.cooldown - 5)
+        self.nilai = round(self.nilai * 1.5)
+        return True
 
     def use(self, owner, match) -> bool:
         if not self.ready or not self.is_active_on(match.map):

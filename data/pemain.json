@@ -2,7 +2,7 @@
   "host": {
     "nickname": "Putri",
     "tier": "SILVER",
-    "stars": 4,
+    "stars": 1,
     "riwayat_role": [
       "S",
       "S",
@@ -10,35 +10,117 @@
       "S",
       "S",
       "S",
-      "S"
-    ]
+      "S",
+      "S",
+      "H",
+      "H"
+    ],
+    "koin": 1380,
+    "xp": 1840,
+    "total_menang": 2,
+    "total_kalah": 6,
+    "riwayat_map": {
+      "Pabrik Tua": 1,
+      "Ruang Kelas Utama": 2,
+      "Perpustakaan Sekolah": 2,
+      "Laboratorium Komputer": 1,
+      "Lapangan & Koridor": 1,
+      "Kantin & Taman Belakang": 1
+    },
+    "sesi": {
+      "nomor": 3,
+      "maps": [
+        "Perpustakaan Sekolah",
+        "Laboratorium Komputer",
+        "Lapangan & Koridor"
+      ],
+      "urutan_rotasi": [
+        "Kantin & Taman Belakang",
+        "Ruang Kelas Utama",
+        "Perpustakaan Sekolah",
+        "Laboratorium Komputer",
+        "Lapangan & Koridor"
+      ],
+      "rank_awal": "SILVER (3/10 poin)",
+      "hasil": [
+        {
+          "nama": "Perpustakaan Sekolah",
+          "peran": "HUNTER",
+          "menang": false,
+          "poin_rank": -2,
+          "koin": 30,
+          "xp": 40
+        }
+      ],
+      "indeks": 1
+    },
+    "item": {
+      "Kompas Detektor": 0,
+      "Perisai": 1
+    }
   },
   "pemain": [
     {
       "nickname": "Bob",
-      "tier": "BRONZE",
+      "tier": "SILVER",
+      "stars": 2,
+      "riwayat_role": [
+        "S",
+        "S",
+        "H",
+        "S",
+        "S",
+        "H",
+        "H",
+        "S",
+        "S",
+        "S"
+      ],
+      "koin": 4965,
+      "xp": 4995,
+      "total_menang": 5,
+      "total_kalah": 3,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 2,
+        "Perpustakaan Sekolah": 2,
+        "Laboratorium Komputer": 1,
+        "Lapangan & Koridor": 1,
+        "Kantin & Taman Belakang": 1
+      },
+      "sesi": null,
+      "item": {}
+    },
+    {
+      "nickname": "Charlie",
+      "tier": "GOLD",
       "stars": 0,
       "riwayat_role": [
+        "H",
+        "H",
+        "S",
+        "H",
+        "S",
         "S",
         "S",
         "S",
         "S",
         "S"
-      ]
-    },
-    {
-      "nickname": "Charlie",
-      "tier": "BRONZE",
-      "stars": 9,
-      "riwayat_role": [
-        "S",
-        "S",
-        "S",
-        "S",
-        "S",
-        "H",
-        "H"
-      ]
+      ],
+      "koin": 2960,
+      "xp": 2990,
+      "total_menang": 5,
+      "total_kalah": 3,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 2,
+        "Perpustakaan Sekolah": 2,
+        "Laboratorium Komputer": 1,
+        "Lapangan & Koridor": 1,
+        "Kantin & Taman Belakang": 1
+      },
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Diana",
@@ -47,51 +129,120 @@
       "riwayat_role": [
         "S",
         "H"
-      ]
+      ],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Eve",
-      "tier": "BRONZE",
-      "stars": 4,
+      "tier": "SILVER",
+      "stars": 2,
       "riwayat_role": [
         "S",
-        "H",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
         "S",
         "S",
         "S"
-      ]
+      ],
+      "koin": 2830,
+      "xp": 2870,
+      "total_menang": 4,
+      "total_kalah": 4,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 2,
+        "Perpustakaan Sekolah": 2,
+        "Laboratorium Komputer": 1,
+        "Lapangan & Koridor": 1,
+        "Kantin & Taman Belakang": 1
+      },
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Frank",
-      "tier": "BRONZE",
-      "stars": 0,
+      "tier": "SILVER",
+      "stars": 4,
       "riwayat_role": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
         "H",
         "S",
-        "S",
-        "S",
         "S"
-      ]
+      ],
+      "koin": 2920,
+      "xp": 2950,
+      "total_menang": 5,
+      "total_kalah": 3,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 2,
+        "Perpustakaan Sekolah": 2,
+        "Laboratorium Komputer": 1,
+        "Lapangan & Koridor": 1,
+        "Kantin & Taman Belakang": 1
+      },
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Reandra",
       "tier": "SILVER",
-      "stars": 5,
+      "stars": 9,
       "riwayat_role": [
+        "S",
+        "S",
+        "S",
+        "S",
         "H",
         "S",
         "S",
         "S",
-        "H",
         "S",
         "S"
-      ]
+      ],
+      "koin": 2445,
+      "xp": 2495,
+      "total_menang": 3,
+      "total_kalah": 5,
+      "riwayat_map": {
+        "Pabrik Tua": 1,
+        "Ruang Kelas Utama": 2,
+        "Perpustakaan Sekolah": 2,
+        "Laboratorium Komputer": 1,
+        "Lapangan & Koridor": 1,
+        "Kantin & Taman Belakang": 1
+      },
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Nabil",
       "tier": "PLATINUM",
       "stars": 0,
-      "riwayat_role": []
+      "riwayat_role": [],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Gina",
@@ -100,7 +251,14 @@
       "riwayat_role": [
         "S",
         "S"
-      ]
+      ],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Hana",
@@ -109,19 +267,40 @@
       "riwayat_role": [
         "S",
         "S"
-      ]
+      ],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Ivan",
       "tier": "GOLD",
       "stars": 1,
-      "riwayat_role": []
+      "riwayat_role": [],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
     },
     {
       "nickname": "Joko",
       "tier": "GOLD",
       "stars": 3,
-      "riwayat_role": []
+      "riwayat_role": [],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {}
     }
   ]
 }

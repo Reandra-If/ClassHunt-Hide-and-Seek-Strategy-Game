@@ -12,3 +12,29 @@
 [ROLE] Undian hunter dari 6 kandidat [Reandra, Putri, Bob, Charlie, Eve, Frank]: Charlie terpilih sebagai Hunter (0/10).
 === SESI PENENTUAN ROLE ===
 [ROLE] Undian hunter dari 6 kandidat [Putri, Bob, Charlie, Eve, Frank, Reandra]: Charlie terpilih sebagai Hunter (1/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Bob, Charlie, Eve, Frank, Reandra]: Bob terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Bob, Charlie, Eve, Frank, Reandra]: Charlie terpilih sebagai Hunter (2/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Charlie dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 5 kandidat [Putri, Bob, Eve, Frank, Reandra]: Reandra terpilih sebagai Hunter (2/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Charlie dilewati dari undian hunter (3/10)
+[ROLE] Reandra dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 4 kandidat [Putri, Bob, Eve, Frank]: Bob terpilih sebagai Hunter (1/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Charlie dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 5 kandidat [Putri, Bob, Eve, Frank, Reandra]: Bob terpilih sebagai Hunter (2/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Bob dilewati dari undian hunter (3/10)
+[ROLE] Charlie dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 4 kandidat [Putri, Eve, Frank, Reandra]: Frank terpilih sebagai Hunter (1/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Bob dilewati dari undian hunter (3/10)
+[ROLE] Charlie dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 4 kandidat [Putri, Eve, Frank, Reandra]: Putri terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Bob dilewati dari undian hunter (3/10)
+[ROLE] Charlie dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 4 kandidat [Putri, Reandra, Eve, Frank]: Putri terpilih sebagai Hunter (1/10).
