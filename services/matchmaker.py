@@ -105,22 +105,17 @@ class Matchmaker:
         game_map=None,
         on_log=None,
         must_include: Room = None,
+        controlled_name: str = None,
+        item_user: dict = None,
     ) -> Match | None:
         matched_entries = self._find_match_entries(must_include)
         if not matched_entries:
             return None
 
-        matched_ids = {id(e) for e in matched_entries}
-        self.queue = [e for e in self.queue if id(e) not in matched_ids]
-
         selected_players = [m for entry in matched_entries for m in entry["room"].members]
         rng = random.Random(seed)
         hunter_player, role_logs = pick_hunter(selected_players, rng=rng)
 
-        self.last_matched_players = selected_players
-        self.last_role_logs = role_logs
-
-        print("[MATCHMAKER] 6 Pemain ditemukan! Semua pemain menekan 'READY'.")
         names = [p.nickname for p in selected_players]
         match = Match(
             player_names=names,
@@ -129,7 +124,15 @@ class Matchmaker:
             verbose=verbose,
             hunter_name=hunter_player.nickname,
             on_log=on_log,
+            controlled_name=controlled_name,
+            item_user=item_user,
         )
+
+        matched_ids = {id(e) for e in matched_entries}
+        self.queue = [e for e in self.queue if id(e) not in matched_ids]
+        self.last_matched_players = selected_players
+        self.last_role_logs = role_logs
+        print("[MATCHMAKER] 6 Pemain ditemukan! Semua pemain menekan 'READY'.")
 
         formatted_role_logs = [f"[000s] {line}" for line in role_logs]
         match.logs = formatted_role_logs + match.logs

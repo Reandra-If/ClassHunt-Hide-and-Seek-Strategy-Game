@@ -2,16 +2,16 @@
 
 Proyek: Hide and Seek (game + people matching), Python OOP.
 Cakupan: bagian Reandra (login, room, matchmaking, role, GUI awal).
-Status: **sudah diimplementasikan dan diuji** (29 tes otomatis lulus). Detail uji di bagian 7.
+Status Bagian 1: **sudah diimplementasikan dan diuji**. Detail uji Bagian 1 ada di bagian 7. Fitur setelah Bagian 1 dirangkum di bagian 9.
 
-Cara menjalankan (dari folder `hide_and_seek_game/`):
+Cara menjalankan dari root proyek di PowerShell atau CMD
 
 | Perintah | Fungsi |
 |---|---|
-| `pip install -r requirements.txt` | Memasang `customtkinter` dan `pandas` |
-| `python run_gui.py` | Menjalankan GUI (login, lobby, match) |
-| `python main.py` | Menjalankan simulasi versi konsol |
-| `python -m unittest discover -s tests -v` | Menjalankan tes otomatis (tes GUI dilewati bila tidak ada layar) |
+| `py -m pip install -r requirements.txt` | Memasang `customtkinter` dan `pandas` |
+| `py run_gui.py` | Menjalankan GUI (login, lobby, match, toko) |
+| `py main.py` | Menjalankan simulasi versi konsol |
+| `py -m unittest discover -s tests -v` | Menjalankan tes otomatis (tes GUI dilewati bila tidak ada layar) |
 
 ---
 
@@ -19,7 +19,7 @@ Cara menjalankan (dari folder `hide_and_seek_game/`):
 
 | No | Aturan | Di mana diterapkan |
 |---|---|---|
-| 1 | Satu rank per akun, dipakai untuk survivor dan hunter | `RankSystem` tidak diubah |
+| 1 | Satu rank per akun, dipakai untuk survivor dan hunter | `RankSystem` |
 | 2 | Selisih tier **terendah ke tertinggi** dalam satu room ≤ 1, untuk mabar maupun solo | `Room.can_accept` |
 | 3 | Gabungan 6 pemain dalam satu match juga selisih tier ≤ 1 | `Matchmaker._find_match_entries` |
 | 4 | Semua anggota satu room selalu masuk match yang sama (tidak dipecah) | `Matchmaker` (room diperlakukan sebagai satu paket) |
@@ -31,11 +31,11 @@ Cara menjalankan (dari folder `hide_and_seek_game/`):
 | 10 | Login hanya dengan nickname yang sudah terdaftar (tanpa password, tanpa pendaftaran). Tidak peka huruf besar-kecil | `App.handle_login` |
 | 11 | Pemain yang menekan "Cari Match" **pasti ikut** match yang ditampilkan | `process_queue(must_include=...)` (perbaikan, lihat bagian 5) |
 
-Yang dibandingkan adalah **tier** (Bronze sampai Diamond), bukan jumlah bintang.
+Matchmaking membandingkan **tier** (Bronze sampai Diamond). Setiap tier memuat 10 poin rank.
 
 ---
 
-## 2. Perubahan per file
+## 2. Perubahan per file pada Bagian 1
 
 ### 2.1 Diganti atau ditambah di file lama
 
@@ -93,7 +93,7 @@ Yang dibandingkan adalah **tier** (Bronze sampai Diamond), bukan jumlah bintang.
 - **Alasan:** riwayat milik pemain, bukan milik match. Disimpan sebagai field opsional `riwayat_role` di `pemain.json`, jadi tidak perlu migrasi data.
 
 ### 3.6 Match digerakkan per tick lewat `after()`
-- **Metode:** halaman match memanggil `match.step()` tiap 40 ms lewat `after()`. Tombol "Percepat ke Hasil" menjalankan sisa tick sekaligus.
+- **Metode:** halaman match memanggil `match.step()` lewat `after()` setiap detik. Tombol "Percepat ke Hasil" menjalankan sisa tick sekaligus.
 - **Alasan:** `Match.step()` sudah ada dan ringan. Tutorial CustomTkinter ("Long Tasks without Freezing") menyarankan `after()` untuk pembaruan berkala dan thread untuk pekerjaan berat. Thread tidak diperlukan dan `after()` lebih aman karena hanya main thread yang menyentuh widget.
 
 ### 3.7 Struktur GUI
@@ -105,11 +105,11 @@ Yang dibandingkan adalah **tier** (Bronze sampai Diamond), bukan jumlah bintang.
 ## 4. Alur lengkap (GUI)
 
 1. **Login:** nickname dicek ke `pemain.json`. Tidak terdaftar atau kosong: border merah dan pesan error.
-2. **Lobby:** tampil rank, bintang, dan hitungan hunter. Teman ditambah lewat dropdown (diberi label "Cocok" atau "Selisih >1"), tiap penambahan dicek aturan rank.
-3. **Cari Match:** room pemain masuk antrean, pemain terdaftar lain mengantre sebagai room solo (bot). Matchmaker mencari kombinasi 6 pemain yang **memuat room pemain**.
+2. **Lobby:** tampil tier, poin rank, koin, XP, jumlah menang/kalah, hitungan hunter, item, dan daftar map session. Aturan rank dicek saat menambahkan teman dari dropdown.
+3. **Cari Match:** app menyiapkan map aktif dan memasukkan room pemain ke antrean. Pemain terdaftar lain mengantre sebagai room solo. Matchmaker mencari kombinasi 6 pemain yang **memuat room pemain**.
 4. **Role:** `pick_hunter` menentukan hunter. Keputusan dicatat di log.
-5. **Match:** berjalan per tick. Peran, waktu, jumlah generator, dan log tampil di layar.
-6. **Selesai:** rank naik/turun, role dicatat, data disimpan ke `pemain.json`, `riwayat_match.csv`, `log_skill.txt`, dan `log_role.txt`.
+5. **Match:** canvas menampilkan peta dan posisi pemain. HUD menampilkan waktu, kondisi karakter, skill, dan item. Gunakan WASD untuk gerak, 1/2/3 untuk skill, dan Q/E/R untuk item.
+6. **Selesai:** reward, rank, dan peran keenam pemain disimpan. Pengguna dapat lanjut ke map berikutnya atau kembali ke lobby untuk membuka toko. Map ketiga menampilkan bonus dan ringkasan session.
 
 Bila tidak ada kombinasi yang cocok, pemain mendapat pesan jelas dan tetap di lobby.
 
@@ -140,7 +140,7 @@ Bila tidak ada kombinasi yang cocok, pemain mendapat pesan jelas dan tetap di lo
 
 ---
 
-## 7. Hasil uji
+## 7. Hasil uji Bagian 1
 
 **29 tes otomatis lulus** (`tests/test_bagian1.py`). Tanpa layar, 23 tes jalan dan 6 tes GUI dilewati. Semua tes yang menyentuh data memakai folder sementara, jadi `data/` tidak pernah tertimpa.
 
@@ -164,3 +164,12 @@ Batasan uji: GUI hanya diuji di CustomTkinter 6.0.0, padahal `requirements.txt` 
 3. Batas "3 dari 10" adalah plafon yang diubah lewat konstanta, bukan jaminan minimal jadi hunter.
 4. Bila tidak ada kombinasi yang cocok, pemain tinggal di lobby dan mencoba lagi (belum ada waktu tunggu atau pelonggaran rank).
 5. Dengan data contoh, pemain Platinum (Nabil) belum bisa mendapat match karena rentang Platinum + Gold hanya berisi 4 pemain. Menambah pemain contoh di rentang itu akan mengatasinya.
+
+## 9. Map, session, kontrol, reward, dan toko
+
+- Session memuat tiga map unik dari katalog lima map. Dua map yang tersisa diprioritaskan pada session berikutnya. Matchmaking dan undian hunter berjalan lagi pada setiap map. Pabrik Tua dipakai simulasi konsol dan data awal.
+- Map berupa grid dengan dinding dan titik penting yang dapat dijangkau dari spawn hunter. Pemain memasukkan langkah dengan WASD, sedangkan bot memakai BFS. Hunter bot mengabaikan survivor di tempat sembunyi sampai bersebelahan.
+- Setiap tick berlangsung satu detik, dengan batas 600 detik per map. Bonus rank durasi berlaku untuk kemenangan pada detik ke-600. Setiap survivor yang menyumbang progres mendapat kredit saat generator itu selesai.
+- Toko menjual enam item sesuai peran. Item dibeli pada level 0, lalu dapat ditingkatkan ke level 3. Level dan map specialty mengurangi cooldown. Pemakaian item dicatat dengan penanda `[ITEM]` di log penggunaan, sedangkan statistik skill membaca penanda `[SKILL]`.
+- `pemain.json` menyimpan saldo, XP, rekap menang/kalah, inventaris, dan kemajuan session. Berkas lama terbaca dengan nilai awal untuk field tambahan. Riwayat CSV menambahkan nomor session dan indeks map, keduanya bernilai 0 untuk simulasi konsol dan data awal.
+- `tests/test_map_session.py` mencakup rotasi, layout, gerak, hiding spot, dan skill manual. `tests/test_reward_rank.py` mencakup reward, rank, toko, efek item, dan penyimpanan melalui direktori sementara.

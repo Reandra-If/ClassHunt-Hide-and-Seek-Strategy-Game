@@ -23,6 +23,7 @@ class LobbyPage(ctk.CTkFrame):
         on_remove_friend,
         on_start_search,
         on_logout,
+        on_open_shop,
     ):
         super().__init__(master, fg_color="transparent")
         self.get_state = get_state
@@ -69,7 +70,10 @@ class LobbyPage(ctk.CTkFrame):
             text_color=("gray10", "gray95"),
             command=self.on_logout,
         )
-        logout_btn.grid(row=0, column=1, rowspan=2, padx=16, pady=12)
+        logout_btn.grid(row=0, column=2, rowspan=2, padx=(6, 16), pady=12)
+        ctk.CTkButton(top_bar, text="Toko Item", command=on_open_shop, width=104).grid(
+            row=0, column=1, rowspan=2, padx=6, pady=12,
+        )
 
         content = ctk.CTkFrame(self, fg_color="transparent")
         content.grid(row=1, column=0, padx=20, pady=6, sticky="nsew")
@@ -188,6 +192,11 @@ class LobbyPage(ctk.CTkFrame):
         )
         self.search_btn.grid(row=5, column=0, padx=16, pady=(12, 16), sticky="ew")
 
+        self.session_label = ctk.CTkLabel(side_panel, text="", justify="left", anchor="w")
+        self.session_label.grid(row=6, column=0, padx=16, pady=(0, 8), sticky="ew")
+        self.items_label = ctk.CTkLabel(side_panel, text="", justify="left", anchor="w", wraplength=320)
+        self.items_label.grid(row=7, column=0, padx=16, pady=(0, 16), sticky="ew")
+
     def on_show(self):
         self.status_label.configure(text="")
         self.refresh()
@@ -204,10 +213,23 @@ class LobbyPage(ctk.CTkFrame):
         self.profile_title.configure(text=f"Pemain: {user.nickname}")
         self.profile_detail.configure(
             text=(
-                f"Rank: {user.rank_system}   |   "
-                f"Hunter {HUNTER_WINDOW} match terakhir: {user.hunter_count()}/{MAX_HUNTER}"
+                f"{user.rank_system} · {user.rank_system.poin_total()} poin rank · "
+                f"{user.koin} koin · {user.xp} XP\n"
+                f"{user.total_menang} menang · {user.total_kalah} kalah · "
+                f"Hunter {HUNTER_WINDOW} match terakhir {user.hunter_count()}/{MAX_HUNTER}"
             )
         )
+        sesi = state["session"]
+        maps = [
+            f"{i + 1}. {nama}" + (
+                " · aktif" if i == sesi.indeks else " · selesai" if i < sesi.indeks else ""
+            )
+            for i, nama in enumerate(sesi.maps)
+        ]
+        self.session_label.configure(text="\n".join([f"Session #{sesi.nomor}", *maps]))
+        inventaris = ", ".join(f"{nama} (Lv. {level})" for nama, level in user.inventaris.items())
+        self.items_label.configure(text=f"Item dimiliki\n{inventaris or 'Belum ada'}")
+        self.search_btn.configure(text="Lanjutkan Session" if sesi.indeks else "Cari Match (6 Pemain)")
 
         members = room.members
         self.room_header.configure(

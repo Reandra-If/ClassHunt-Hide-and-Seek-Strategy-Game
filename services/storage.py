@@ -1,8 +1,12 @@
 import json
+from dataclasses import asdict
 from pathlib import Path
+from tempfile import NamedTemporaryFile
+
 import pandas as pd
 from models.enums import RankTier, State
 from models.matching_models import RankSystem, RoomPlayer
+from models.session_models import GameSession
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 PEMAIN_JSON = DATA / "pemain.json"
@@ -10,7 +14,8 @@ SKILL_TXT = DATA / "log_skill.txt"
 ROLE_TXT = DATA / "log_role.txt"
 LOG_TXT = SKILL_TXT  # Alias kompatibilitas
 RIWAYAT_CSV = DATA / "riwayat_match.csv"
-KOLOM = ["match_id", "map", "hunter", "pemenang", "durasi_detik", "survivor_kabur"]
+KOLOM_SESSION = ["session_id", "map_index"]
+KOLOM = ["match_id", "map", "hunter", "pemenang", "durasi_detik", "survivor_kabur", *KOLOM_SESSION]
 
 
 def _ensure_data_dir():
@@ -38,6 +43,13 @@ def _to_player(d: dict) -> RoomPlayer:
         d["nickname"],
         RankSystem(RankTier[tier_name], stars),
         recent_roles=riwayat_role,
+        koin=d.get("koin", 0),
+        xp=d.get("xp", 0),
+        total_menang=d.get("total_menang", 0),
+        total_kalah=d.get("total_kalah", 0),
+        riwayat_map=d.get("riwayat_map"),
+        sesi=GameSession.dari_dict(d["sesi"]) if d.get("sesi") else None,
+        inventaris=d.get("item"),
     )
 
 
@@ -47,6 +59,13 @@ def _to_dict(p: RoomPlayer) -> dict:
         "tier": p.rank_system.tier.name,
         "stars": p.rank_system.stars,
         "riwayat_role": list(p.recent_roles),
+        "koin": p.koin,
+        "xp": p.xp,
+        "total_menang": p.total_menang,
+        "total_kalah": p.total_kalah,
+        "riwayat_map": dict(p.riwayat_map),
+        "sesi": {**asdict(p.sesi), "indeks": p.sesi.indeks} if p.sesi is not None else None,
+        "item": dict(p.inventaris),
     }
 
 
@@ -104,17 +123,23 @@ def find_player_by_nickname(nickname: str) -> RoomPlayer | None:
 
 
 def save_players(host: RoomPlayer, others: list):
-    """Menyimpan pembaruan rank, bintang, & riwayat role pemain ke pemain.json dengan mode 'w'."""
+    """Mengganti pemain.json setelah seluruh data baru berhasil ditulis."""
     _ensure_data_dir()
     data = {
         "host": _to_dict(host),
         "pemain": [_to_dict(p) for p in others],
     }
+    sementara = None
     try:
-        with open(PEMAIN_JSON, "w", encoding="utf-8") as f:
+        with NamedTemporaryFile(
+            mode="w", encoding="utf-8", dir=PEMAIN_JSON.parent, delete=False,
+        ) as f:
+            sementara = Path(f.name)
             json.dump(data, f, indent=2, ensure_ascii=False)
-    except OSError as e:
-        print(f"[ERROR] Gagal menyimpan {PEMAIN_JSON.name}: {e}")
+        sementara.replace(PEMAIN_JSON)
+    finally:
+        if sementara is not None:
+            sementara.unlink(missing_ok=True)
 
 
 def save_all_players(all_players: list[RoomPlayer], default_host_nickname: str = None):
@@ -181,10 +206,14 @@ def _deteksi_jenis_skill(baris: str) -> str:
     return "Lainnya"
 
 
-def write_skill_log(lines: list, header: str = "=== SESI PENGGUNAAN SKILL ===", overwrite: bool = False) -> int:
-    """Menyaring baris bertanda [SKILL] dari match.logs dan menyimpannya ke log_skill.txt."""
+def write_skill_log(lines: list, header: str = "=== SESI PENGGUNAAN SKILL ===",
+                    overwrite: bool = False, sertakan_item: bool = False) -> int:
+    """Menyimpan penggunaan skill dan, bila diminta, item ke log_skill.txt."""
     _ensure_data_dir()
-    skill_lines = [line.strip() for line in lines if "[SKILL]" in line]
+    skill_lines = [
+        line.strip() for line in lines
+        if "[SKILL]" in line or (sertakan_item and "[ITEM]" in line)
+    ]
     if not skill_lines:
         return 0
 
@@ -242,7 +271,7 @@ def read_skill_log(n: int = 5) -> list:
             sisa_baris = f.readlines()
         catatan_skill = [
             b.rstrip("\n") for b in sisa_baris
-            if b.strip() and not b.startswith("===")
+            if "[SKILL]" in b
         ]
         return catatan_skill[-n:] if n else catatan_skill
     except FileNotFoundError:
@@ -293,7 +322,7 @@ def summarize_skill_logs() -> dict:
 
 
 def write_log(lines):
-    return write_skill_log(lines)
+    return write_skill_log(lines, sertakan_item=True)
 
 
 def read_log(n: int = 3):
@@ -303,7 +332,7 @@ def read_log(n: int = 3):
 def read_history() -> pd.DataFrame:
     """Membaca data riwayat match dari CSV menjadi DataFrame menggunakan pd.read_csv()."""
     try:
-        return pd.read_csv(RIWAYAT_CSV)
+        return _isi_kolom_session(pd.read_csv(RIWAYAT_CSV))
     except (FileNotFoundError, pd.errors.EmptyDataError):
         return pd.DataFrame(columns=KOLOM)
     except OSError as e:
@@ -311,10 +340,16 @@ def read_history() -> pd.DataFrame:
         return pd.DataFrame(columns=KOLOM)
 
 
+def _isi_kolom_session(df: pd.DataFrame) -> pd.DataFrame:
+    for kolom in KOLOM_SESSION:
+        df[kolom] = df[kolom].fillna(0).astype(int) if kolom in df else 0
+    return df
+
+
 def save_bulk_history(records: list, overwrite: bool = False) -> bool:
     """Menyimpan banyak data riwayat match sekaligus (List of Dicts) ke CSV via DataFrame.to_csv()."""
     _ensure_data_dir()
-    df_baru = pd.DataFrame(records, columns=KOLOM)
+    df_baru = _isi_kolom_session(pd.DataFrame(records, columns=KOLOM))
     try:
         if overwrite or not RIWAYAT_CSV.exists():
             df_gabung = df_baru
@@ -329,7 +364,7 @@ def save_bulk_history(records: list, overwrite: bool = False) -> bool:
         return False
 
 
-def add_history(match):
+def add_history(match, session_id: int = 0, map_index: int = 0):
     """Menambahkan 1 baris hasil pertandingan terbaru ke riwayat_match.csv."""
     _ensure_data_dir()
     df = read_history()
@@ -340,6 +375,8 @@ def add_history(match):
         "pemenang": match.winner,
         "durasi_detik": match.time,
         "survivor_kabur": sum(s.state == State.ESCAPED for s in match.survivors),
+        "session_id": session_id,
+        "map_index": map_index,
     }
     try:
         pd.concat([df, pd.DataFrame([row])], ignore_index=True).to_csv(RIWAYAT_CSV, index=False)

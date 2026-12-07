@@ -1,4 +1,3 @@
-from pathlib import Path
 import pandas as pd
 
 from models.matching_models import Room
@@ -11,17 +10,14 @@ from models.skills import (
     InvisibleSkill,
 )
 from services.matchmaker import Matchmaker
+from services.session_manager import proses_hasil_match
 from services.storage import (
     DATA,
     PEMAIN_JSON,
     load_players,
-    save_players,
     read_players_summary,
-    write_log,
-    write_role_log,
     read_log,
     read_history,
-    add_history,
 )
 from data_awal import generate_pemain_json
 
@@ -135,22 +131,17 @@ def main():
         winner = match.run()
         print(f"\nHASIL AKHIR: Pemenang Match adalah {winner}!")
 
-        print("\nUPDATE RANK & ROLE PLAYERS:")
+        hasil = proses_hasil_match(
+            match, matchmaker.last_matched_players, [host, *calon_anggota], host.nickname,
+            role_logs=matchmaker.last_role_logs,
+        )
+        print("\nRANK, PERAN, DAN REWARD PEMAIN")
         for p in matchmaker.last_matched_players:
-            adalah_hunter = (p.nickname == match.hunter.name)
-            menang = (winner == "HUNTER") if adalah_hunter else (winner == "SURVIVOR")
-            if menang:
-                p.rank_system.add_win()
-            else:
-                p.rank_system.add_loss()
-            p.record_role("H" if adalah_hunter else "S")
-            peran = "Hunter" if adalah_hunter else "Survivor"
-            print(f"{p.nickname} ({peran}): New Rank -> {p.rank_system} | Hunter 10 match: {p.hunter_count()}/3")
-
-        save_players(host, calon_anggota)
-        write_log(match.logs)
-        write_role_log(matchmaker.last_role_logs)
-        add_history(match)
+            h = hasil.pemain[p.nickname]
+            print(
+                f"{p.nickname} ({h.peran}) | Rank {h.rank_awal} menjadi {h.rank_akhir} "
+                f"({h.perubahan_poin:+} poin) | +{h.reward.koin} koin dan +{h.reward.xp} XP"
+            )
 
         print("\nRingkasan Pemain (JSON):", read_players_summary())
         print("\nRiwayat match terakhir (CSV):\n", read_history().tail(3).to_string(index=False))

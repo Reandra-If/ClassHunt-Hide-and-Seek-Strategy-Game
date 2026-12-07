@@ -82,6 +82,8 @@ def generate_csv_dan_txt_awal(force_reset: bool = False):
             "pemenang": m.winner,
             "durasi_detik": m.time,
             "survivor_kabur": sum(s.state == State.ESCAPED for s in m.survivors),
+            "session_id": 0,
+            "map_index": 0,
         })
         semua_log_skill.extend(line for line in m.logs if "[SKILL]" in line)
 

@@ -1,4 +1,6 @@
 from models.enums import RankTier
+from models.item_models import Item
+from models.session_models import GameSession
 
 HUNTER_WINDOW = 10
 MAX_HUNTER = 3
@@ -9,39 +11,25 @@ class RankSystem:
 
     def __init__(self, tier: RankTier = RankTier.BRONZE, stars: int = 0):
         self.tier = tier
-        self.stars = stars
+        self.stars = min(stars, self.STARS_PER_RANK - 1)
 
-    def add_win(self):
-        self.stars += 1
-        if self.stars >= self.STARS_PER_RANK:
-            if self.tier.value < RankTier.DIAMOND.value:
-                self.tier = RankTier(self.tier.value + 1)
-                self.stars = 0
+    def poin_total(self) -> int:
+        return (self.tier.value - 1) * self.STARS_PER_RANK + self.stars
 
-    def add_loss(self):
-        if self.stars > 0:
-            self.stars -= 1
-        elif self.tier.value > RankTier.BRONZE.value:
-            self.tier = RankTier(self.tier.value - 1)
-            self.stars = self.STARS_PER_RANK - 1
+    def _ubah_poin(self, perubahan: int):
+        maksimum = RankTier.DIAMOND.value * self.STARS_PER_RANK - 1
+        total = max(0, min(maksimum, self.poin_total() + perubahan))
+        tingkat, self.stars = divmod(total, self.STARS_PER_RANK)
+        self.tier = RankTier(tingkat + 1)
+
+    def add_win(self, poin: int = 1):
+        self._ubah_poin(poin)
+
+    def add_loss(self, poin: int = 1):
+        self._ubah_poin(-poin)
 
     def __repr__(self):
-        return f"{self.tier.name} ({self.stars}★)"
-
-
-class Item:
-    def __init__(self, name: str, cooldown: int, map_specialty: str = None):
-        self.name = name
-        self.cooldown = cooldown
-        self.is_ultra_rare = False
-        self.map_specialty = map_specialty
-
-    def upgrade(self, coins: int) -> bool:
-        if coins >= 100 and not self.is_ultra_rare:
-            self.is_ultra_rare = True
-            self.cooldown = max(5, self.cooldown - 5)
-            return True
-        return False
+        return f"{self.tier.name} ({self.stars}/10 poin)"
 
 
 class Character:
@@ -58,10 +46,25 @@ class RoomPlayer:
         rank_system: RankSystem,
         character: Character = None,
         recent_roles: list = None,
+        *,
+        koin: int = 0,
+        xp: int = 0,
+        total_menang: int = 0,
+        total_kalah: int = 0,
+        riwayat_map: dict = None,
+        sesi: GameSession = None,
+        inventaris: dict = None,
     ):
         self.nickname = nickname
         self.rank_system = rank_system
         self.character = character
+        self.koin = koin
+        self.xp = xp
+        self.total_menang = total_menang
+        self.total_kalah = total_kalah
+        self.riwayat_map = dict(riwayat_map or {})
+        self.sesi = sesi
+        self.inventaris = dict(inventaris or {})
         self.recent_roles = []
         if recent_roles:
             for r in recent_roles[-HUNTER_WINDOW:]:

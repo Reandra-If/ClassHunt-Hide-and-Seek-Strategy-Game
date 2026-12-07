@@ -14,12 +14,24 @@ class Skill(ABC):
         if self.remaining > 0:
             self.remaining -= 1
 
+    def configure(self, *, name: str, cooldown: int, radius=None, stun_ticks=None):
+        self.name = name
+        self.cooldown = cooldown
+        if radius is not None and hasattr(self, "RADIUS"):
+            self.RADIUS = radius
+        if stun_ticks is not None and hasattr(self, "STUN_TICKS"):
+            self.STUN_TICKS = stun_ticks
+        return self
+
     def use(self, owner, match) -> bool:
-        if self.ready:
-            if self.activate(owner, match):
-                self.remaining = self.cooldown
-                return True
-        return False
+        if not self.ready or not self.activate(owner, match):
+            return False
+        self.remaining = self.cooldown
+        self._catat_penggunaan(owner, match)
+        return True
+
+    def _catat_penggunaan(self, owner, match):
+        owner.stat.skill += 1
 
     @abstractmethod
     def activate(self, owner, match) -> bool:
@@ -39,13 +51,15 @@ class SpeedSkill(Skill):
 
 
 class HealSkill(Skill):
+    RADIUS = 2
+
     def __init__(self):
         super().__init__("Heal", cooldown=30)
 
     def activate(self, owner, match) -> bool:
         target = None
         for s in match.survivors:
-            if s != owner and s.state.name == "FREE" and owner.distance_to(s) <= 2 and s.hp < s.MAX_HP:
+            if s != owner and s.state.name == "FREE" and owner.distance_to(s) <= self.RADIUS and s.hp < s.MAX_HP:
                 target = s
                 break
         if target:
@@ -58,6 +72,7 @@ class HealSkill(Skill):
 
 
 class FlashlightSkill(Skill):
+    RADIUS = 3
     STUN_TICKS = 2
 
     def __init__(self):
@@ -65,8 +80,8 @@ class FlashlightSkill(Skill):
 
     def activate(self, owner, match) -> bool:
         hunter = match.hunter
-        if owner.distance_to(hunter) <= 3 and hunter.invisible_ticks == 0:
-            hunter.stunned_ticks = self.STUN_TICKS
+        if owner.distance_to(hunter) <= self.RADIUS and hunter.invisible_ticks == 0:
+            hunter.stunned_ticks = max(hunter.stunned_ticks, self.STUN_TICKS)
             if match.verbose:
                 match.log(f"[SKILL] {owner.name} menyenter {hunter.name}! Hunter ter-stun {self.STUN_TICKS} tick.")
             return True
@@ -86,6 +101,7 @@ class DashSkill(Skill):
 
 class StunSkill(Skill):
     RADIUS = 3
+    STUN_TICKS = 3
 
     def __init__(self):
         super().__init__("Hunter Stun", cooldown=20)
@@ -94,7 +110,7 @@ class StunSkill(Skill):
         hit_any = False
         for s in match.free_survivors():
             if owner.distance_to(s) <= self.RADIUS:
-                s.stunned_ticks = 3
+                s.stunned_ticks = max(s.stunned_ticks, self.STUN_TICKS)
                 hit_any = True
         if hit_any and match.verbose:
             match.log(f"[SKILL] {owner.name} meng-stun survivor dalam radius {self.RADIUS}!")
