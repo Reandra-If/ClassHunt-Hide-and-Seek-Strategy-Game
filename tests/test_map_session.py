@@ -17,6 +17,23 @@ def match_uji(peran="SURVIVOR", peta=None, inventaris=None):
 
 
 class TestRotasiDanMap(unittest.TestCase):
+    def test_spawn_survivor_cukup_jauh_dari_hunter_di_semua_map(self):
+        for nama in (*KatalogMap.ROTASI, "Pabrik Tua"):
+            peta = KatalogMap.buat(nama)
+            for posisi in peta.spawn_hider:
+                self.assertGreaterEqual(peta.jarak_jalur(posisi, peta.spawn_seeker),
+                                        GameMap.MIN_JARAK_SPAWN, f"{nama} {posisi}")
+
+    def test_layout_dengan_spawn_survivor_terlalu_dekat_ditolak(self):
+        with self.assertRaises(ValueError):
+            GameMap.dari_layout("Dekat", "uji", """
+##########
+#hhhhhS..#
+#.G....I.#
+#.....E..#
+##########
+""")
+
     def test_lima_session_dan_rotasi_berulang_tanpa_map_ganda(self):
         maps = list(KatalogMap.ROTASI)
         rotasi = RotasiMap()
@@ -72,6 +89,18 @@ class TestKontrol(unittest.TestCase):
             self.assertEqual(self.user.posisi, posisi)
         self.assertFalse(self.match.antre_gerak("X"))
 
+    def test_antrean_dibatasi_dan_arah_terbaru_menang(self):
+        for _ in range(20):
+            self.match.antre_gerak("D")
+        self.match.antre_gerak("W")
+        self.assertEqual(len(self.user._antrean), self.user.batas_antrean)
+        self.match.step()
+        self.assertEqual(self.user.posisi, (4, 3))
+        self.match.step()
+        self.assertEqual(self.user.posisi, (4, 2))
+        self.match.step()
+        self.assertEqual(self.user.posisi, (4, 2))
+
     def test_dinding_dan_batas_menahan_pemain(self):
         self.user.x, self.user.y = 0, 0
         self.match.map.obstacles = {(1, 0)}
@@ -84,11 +113,13 @@ class TestKontrol(unittest.TestCase):
         self.assertEqual(self.user.posisi, (0, 1))
 
     def test_antrean_dikonsumsi_sesuai_kecepatan_survivor_dan_hunter(self):
-        for _ in range(4):
+        for _ in range(2):
             self.match.antre_gerak("D")
         self.match.step()
         self.assertEqual(self.user.posisi, (4, 3))
         self.assertTrue(self.match.gunakan_skill(0)[0])
+        for _ in range(3):
+            self.match.antre_gerak("D")
         self.match.step()
         self.assertEqual(self.user.posisi, (6, 3))
         self.match.step()
@@ -99,11 +130,13 @@ class TestKontrol(unittest.TestCase):
         hunter.x, hunter.y = 0, 5
         for s in match.survivors:
             s.stunned_ticks = 10
-        for _ in range(6):
+        for _ in range(4):
             match.antre_gerak("D")
         match.step()
         self.assertEqual(hunter.posisi, (2, 5))
         self.assertTrue(match.gunakan_skill(0)[0])
+        for _ in range(4):
+            match.antre_gerak("D")
         match.step()
         self.assertEqual(hunter.posisi, (6, 5))
 

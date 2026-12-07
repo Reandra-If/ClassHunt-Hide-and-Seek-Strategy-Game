@@ -80,9 +80,9 @@ class TestMatchmaker(unittest.TestCase):
     def test_kombinasi_yang_tidak_sah(self):
         mm, m = jalankan(room_dari([(4, "SILVER"), (3, "SILVER")]))
         self.assertIsNone(m)
-        self.assertEqual(len(mm.queue), 2)            # tidak ada room yang dipotong / dibuang
+        self.assertEqual(len(mm.queue), 2)            
         _, m = jalankan(room_dari([(3, "BRONZE"), (3, "GOLD")]))
-        self.assertIsNone(m)                          # selisih 2 tier
+        self.assertIsNone(m)                        
 
     def test_room_terpakai_keluar_antrean_sisanya_tetap(self):
         mm, m = jalankan(room_dari([(2, "SILVER")] * 4))
@@ -116,7 +116,7 @@ class TestMatchmaker(unittest.TestCase):
                 lv = [p.rank_level for p in mm.last_matched_players]
                 self.assertEqual(len(set(nama)), 6)
                 self.assertLessEqual(max(lv) - min(lv), 1)
-                for k, (jumlah, _) in enumerate(spec):      # room tidak terpecah
+                for k, (jumlah, _) in enumerate(spec):     
                     ikut = [f"r{k}_{j}" in nama for j in range(jumlah)]
                     self.assertTrue(all(ikut) or not any(ikut), f"room {k} terpecah, seed={seed}")
 
@@ -130,7 +130,7 @@ class TestMustInclude(unittest.TestCase):
 
     def test_tanpa_must_include_bot_bisa_bermain_tanpa_pemain(self):
         mm, m = jalankan([self.platinum] + self.lain)
-        self.assertIsNotNone(m)                                   # perilaku lama (penyebab bug)
+        self.assertIsNotNone(m)                                  
         self.assertNotIn("Nabil", [p.nickname for p in mm.last_matched_players])
 
     def test_dengan_must_include_tidak_ada_match_bila_room_tidak_cocok(self):
@@ -157,7 +157,7 @@ class TestMustInclude(unittest.TestCase):
         room = Room(a); room.add_member(b)
         a.rank_system.add_loss(); b.rank_system.add_win()
         mm = Matchmaker()
-        mm.queue.append({"room": room, "joined_time": 0})        # dipaksa masuk antrean
+        mm.queue.append({"room": room, "joined_time": 0})        
         self.assertIsNone(mm._find_match_entries(room))
 
 
@@ -210,7 +210,7 @@ class TestRolePicker(unittest.TestCase):
 
 
 DATA_UJI = {
-    "host": {"nickname": "Putri", "tier": "SILVER", "stars": 8},     # sengaja tanpa riwayat_role (file lama)
+    "host": {"nickname": "Putri", "tier": "SILVER", "stars": 8},     
     "pemain": [
         {"nickname": "Bob", "tier": "BRONZE", "stars": 4},
         {"nickname": "Charlie", "tier": "BRONZE", "stars": 9},
@@ -302,7 +302,7 @@ class TestGUI(DataSementara):
         self.assertTrue(self.app.handle_login("putri")[0])
 
     def test_bug_pemain_tanpa_lawan_cocok_tidak_dapat_match_palsu(self):
-        self.app.handle_login("Nabil")                 # Platinum: hanya 4 pemain Platinum/Gold
+        self.app.handle_login("Nabil")                 
         ok, pesan = self.cari()
         self.assertFalse(ok)
         self.assertIsNone(self.app.active_match)
@@ -320,13 +320,13 @@ class TestGUI(DataSementara):
         self.assertFalse(self.app.handle_add_friend("Nabil")[0])
         self.assertTrue(self.app.handle_add_friend("Reandra")[0])
         self.assertTrue(self.app.handle_add_friend("Diana")[0])
-        self.assertFalse(self.app.handle_add_friend("Charlie")[0])   # Bronze vs Gold
+        self.assertFalse(self.app.handle_add_friend("Charlie")[0])   
 
     def test_room_dengan_selisih_rank_tidak_sah_diberi_pesan_jelas(self):
         self.app.handle_login("Putri")
-        self.app.handle_add_friend("Reandra")                         # Silver + Silver: sah
-        self.app.room.members[0].rank_system.tier = RankTier.BRONZE   # simulasi rank berubah setelah match
-        self.app.room.members[1].rank_system.tier = RankTier.GOLD     # Bronze vs Gold: selisih 2
+        self.app.handle_add_friend("Reandra")                        
+        self.app.room.members[0].rank_system.tier = RankTier.BRONZE   
+        self.app.room.members[1].rank_system.tier = RankTier.GOLD     
         ok, pesan = self.cari()
         self.assertFalse(ok)
         self.assertIn("lebih dari 1 tier", pesan)
@@ -345,7 +345,7 @@ class TestGUI(DataSementara):
         peserta = [p.nickname for p in self.app.matched_players]
         for nama in peserta:
             self.assertEqual(len(byn[nama]["riwayat_role"]), 1, nama)
-        self.assertEqual(sum(byn[n]["riwayat_role"] == ["H"] for n in peserta), 1)   # tepat 1 hunter
+        self.assertEqual(sum(byn[n]["riwayat_role"] == ["H"] for n in peserta), 1)   
         self.assertTrue(os.path.exists(storage.ROLE_TXT))
         self.assertTrue(os.path.exists(storage.RIWAYAT_CSV))
 
