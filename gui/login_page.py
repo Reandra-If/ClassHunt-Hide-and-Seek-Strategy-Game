@@ -223,7 +223,7 @@ class LoginPage(ctk.CTkFrame):
             text_color=tema.BRIGHT,
         ).grid(row=2, column=0, pady=(2, 0))
         ctk.CTkLabel(
-            kolom, text="Sembunyi, cari, dan bertahan di sekolahmu",
+            kolom, text="Silahkan masukan username akun anda",
             font=ctk.CTkFont(size=14), text_color=tema.MUTED,
         ).grid(row=3, column=0, pady=(6, 0))
 
@@ -247,24 +247,11 @@ class LoginPage(ctk.CTkFrame):
         )
         self.login_btn.grid(row=5, column=0, pady=(12, 0), padx=60)
 
-        self.pilih_btn = ctk.CTkButton(
-            kolom, text="Pilih dari akun terdaftar  ▾", width=460, height=52,
-            corner_radius=16, font=ctk.CTkFont(size=14, weight="bold"),
-            command=self._toggle_panel,
-        )
-        self.pilih_btn.grid(row=6, column=0, pady=(12, 0), padx=60)
-
-        # ---------- panel akun terdaftar ----------
-        self.panel = ctk.CTkFrame(kolom, corner_radius=16, fg_color=tema.PANEL_DEEP,
-                                  width=460, border_width=1, border_color=tema.BORDER_SOFT)
-        self._isi_chips()
-        # (panel belum di-grid; muncul saat tombol ditekan)
-
         # ---------- panel daftar pemain baru (nickname belum terdaftar) ----------
         self.daftar_panel = ctk.CTkFrame(kolom, corner_radius=16, fg_color=tema.PANEL_DEEP,
                                          width=460, border_width=1, border_color=tema.AMBER)
         ctk.CTkLabel(
-            self.daftar_panel, text="MAAF, AKUN INI BELUM TERDAFTAR — SILAKAN DAFTAR",
+            self.daftar_panel, text="MAAF, AKUN INI BELUM TERDAFTAR, SILAKAN DAFTAR",
             font=ctk.CTkFont(size=11, weight="bold"), text_color=tema.AMBER,
             anchor="w", wraplength=420, justify="left",
         ).grid(row=0, column=0, padx=14, pady=(10, 2), sticky="ew")
@@ -286,26 +273,7 @@ class LoginPage(ctk.CTkFrame):
             kolom, text="", font=ctk.CTkFont(size=12), text_color=tema.DANGER,
             anchor="w", wraplength=460, justify="left",
         )
-        self.error_label.grid(row=9, column=0, padx=60, pady=(8, 0), sticky="ew")
-
-        # ---------- footer ----------
-        footer = ctk.CTkFrame(kolom, fg_color="transparent")
-        footer.grid(row=10, column=0, pady=(26, 16), sticky="ew")
-        footer.grid_columnconfigure(0, weight=1)
-        akun = self.get_akun()
-        ctk.CTkLabel(
-            footer,
-            text="Akun terdaftar: " + ", ".join(p.nickname for p in akun),
-            font=ctk.CTkFont(size=12), text_color=tema.MUTED, wraplength=460,
-            justify="center",
-        ).grid(row=0, column=0)
-        ctk.CTkLabel(
-            footer,
-            text="Login cukup nickname (tanpa kata sandi) — nama harus terdaftar "
-                 "di pemain.json dan tidak case-sensitive.",
-            font=ctk.CTkFont(size=11), text_color=tema.FAINT, wraplength=460,
-            justify="center",
-        ).grid(row=1, column=0, pady=(6, 0))
+        self.error_label.grid(row=7, column=0, padx=60, pady=(8, 0), sticky="ew")
 
         # ---------- overlay transisi setelah login sukses ----------
         self.overlay = ctk.CTkFrame(self, fg_color=tema.BG, corner_radius=0)
@@ -343,64 +311,12 @@ class LoginPage(ctk.CTkFrame):
                        fill=tema.ON_WHITE, width=max(2, ukuran // 11), capstyle="round")
         return cv
 
-    def _isi_chips(self):
-        for w in self.panel.winfo_children():
-            w.destroy()
-        ctk.CTkLabel(
-            self.panel, text="  AKUN TERDAFTAR — KLIK UNTUK MENGISI NICKNAME",
-            font=ctk.CTkFont(size=11, weight="bold"), text_color=tema.FAINT, anchor="w",
-        ).grid(row=0, column=0, columnspan=3, padx=14, pady=(12, 4), sticky="ew")
-        for i, p in enumerate(self.get_akun()):
-            fg, bg = tema.warna_tier(p.rank_system.tier.name)
-            chip = ctk.CTkFrame(self.panel, corner_radius=12, fg_color=tema.PANEL,
-                                border_width=1, border_color=tema.BORDER_SOFT,
-                                cursor="hand2")
-            chip.grid(row=1 + i // 3, column=i % 3, padx=6, pady=5, sticky="ew")
-            ctk.CTkLabel(
-                chip, text=p.nickname[0].upper(), width=28, height=28,
-                corner_radius=14, fg_color=tema.ACCENT_DIM, text_color=tema.BRIGHT,
-                font=ctk.CTkFont(size=12, weight="bold"),
-            ).grid(row=0, column=0, padx=(10, 6), pady=8)
-            info = ctk.CTkFrame(chip, fg_color="transparent")
-            info.grid(row=0, column=1, padx=(0, 10), pady=8, sticky="w")
-            ctk.CTkLabel(info, text=p.nickname, font=ctk.CTkFont(size=13, weight="bold"),
-                         text_color=tema.TEXT, anchor="w").grid(row=0, column=0, sticky="w")
-            ctk.CTkLabel(info, text=p.rank_system.tier.name,
-                         font=ctk.CTkFont(size=10, weight="bold"), fg_color=bg,
-                         text_color=fg, corner_radius=9, padx=8, pady=1).grid(
-                row=1, column=0, sticky="w", pady=(2, 0))
-            ctk.CTkLabel(info, text=f"{p.rank_system.stars}★",
-                         font=ctk.CTkFont(size=10), text_color=tema.MUTED).grid(
-                row=1, column=1, sticky="w", padx=(6, 0), pady=(2, 0))
-            for wdg in (chip, *chip.winfo_children(), *self._anak(info)):
-                wdg.bind("<Button-1>", lambda _e, nama=p.nickname: self._pilih_akun(nama))
-
-    @staticmethod
-    def _anak(frame):
-        for w in frame.winfo_children():
-            yield w
-            yield from LoginPage._anak(w)
-
-    def _pilih_akun(self, nama: str):
-        self.nickname_entry.delete(0, "end")
-        self.nickname_entry.insert(0, nama)
-        self.error_label.configure(text="")
-        self._sembunyikan_daftar()
-        self.nickname_entry.configure(border_color=tema.ACCENT)
-        self.animasi.naik_energi()
-        self._toggle_panel(tutup=True)
-        self.nickname_entry.focus_set()
-
-    def _toggle_panel(self, tutup=False):
-        tampil = self.panel.winfo_ismapped()
-        if tutup or tampil:
-            self.panel.grid_remove()
-        else:
-            self.panel.grid(row=7, column=0, padx=60, pady=(12, 0))
-
     # ---------- daftar pemain baru → simpan ke pemain.json ----------
-    def _saat_ketik(self, _e=None):
+    def _saat_ketik(self, event=None):
         self.animasi.naik_energi()
+        # Enter tidak dianggap "mengetik": panel daftar tetap tampil setelah Enter
+        if event is not None and getattr(event, "keysym", "") in ("Return", "KP_Enter"):
+            return
         self._sembunyikan_daftar()
 
     def _sembunyikan_daftar(self):
@@ -411,11 +327,11 @@ class LoginPage(ctk.CTkFrame):
         """Tampilkan penawaran daftar untuk nickname yang belum terdaftar."""
         self.daftar_info.configure(
             text=f'Nickname "{nickname}" akan didaftarkan sebagai BRONZE 0★, langsung '
-                 f"disimpan ke pemain.json lalu masuk lobby — lain kali tinggal "
-                 f"login tanpa daftar ulang."
+                 f"disimpan ke pemain.json lalu masuk lobby. Lain kali tinggal login "
+                 f"tanpa daftar ulang. Tekan tombol Daftar atau Enter lagi."
         )
         self.daftar_btn.configure(text=f'Daftar "{nickname}" sekarang')
-        self.daftar_panel.grid(row=8, column=0, padx=60, pady=(12, 0), sticky="ew")
+        self.daftar_panel.grid(row=6, column=0, padx=60, pady=(12, 0), sticky="ew")
 
     def _daftar_sekarang(self):
         if self._masuk or self.on_daftar is None:
@@ -427,6 +343,7 @@ class LoginPage(ctk.CTkFrame):
         if not ok:
             self.nickname_entry.configure(border_color=self.BORDER_SALAH)
             self.error_label.configure(text=pesan)
+            self._sembunyikan_daftar()      # supaya Enter berikutnya mencoba login lagi
             self.animasi.naik_energi()
             return
         # pemain baru tersimpan di pemain.json → langsung masuk seperti login biasa
@@ -445,9 +362,7 @@ class LoginPage(ctk.CTkFrame):
         self.nickname_entry.delete(0, "end")
         self.nickname_entry.configure(border_color=self.BORDER_BIASA)
         self.error_label.configure(text="")
-        self._isi_chips()               # segarkan chips — pemain baru ikut muncul
         self._sembunyikan_daftar()
-        self.panel.grid_remove()
         self.animasi.pasang()
         self.nickname_entry.focus_set()
 
@@ -461,6 +376,10 @@ class LoginPage(ctk.CTkFrame):
 
     def _handle_submit(self, event=None):
         if self._masuk:
+            return
+        # panel daftar sedang tampil dan tombol Enter ditekan → langsung daftarkan
+        if event is not None and self.daftar_panel.winfo_ismapped():
+            self._daftar_sekarang()
             return
         nickname = self.nickname_entry.get().strip()
         ok, pesan = self.on_login(nickname)
@@ -483,7 +402,6 @@ class LoginPage(ctk.CTkFrame):
         self._masuk = True
         self.nickname_entry.configure(border_color=self.BORDER_BIASA)
         self.error_label.configure(text="")
-        self.panel.grid_remove()
         self._sembunyikan_daftar()
         self.focus_set()
         self.animasi.ledakan()

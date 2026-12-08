@@ -133,13 +133,13 @@ class App(ctk.CTk):
         if not cleaned:
             return False, "Nickname tidak boleh kosong."
         if any(p.nickname.lower() == cleaned.lower() for p in self.all_players):
-            return False, f"Nickname '{cleaned}' sudah terdaftar — langsung Masuk saja."
+            return False, f"Nickname '{cleaned}' sudah terdaftar, langsung Masuk saja."
 
         baru = RoomPlayer(cleaned, RankSystem(RankTier.BRONZE, 0))
         try:
             add_player_to_json(baru)               # pemain.json makin bertambah
         except ValueError:
-            return False, f"Nickname '{cleaned}' sudah terdaftar — langsung Masuk saja."
+            return False, f"Nickname '{cleaned}' sudah terdaftar, langsung Masuk saja."
         except OSError as e:
             return False, f"Gagal menyimpan ke pemain.json: {e}"
 
