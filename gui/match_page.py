@@ -3,6 +3,7 @@ from collections import defaultdict
 
 import customtkinter as ctk
 
+from gui import tema
 from models.enums import State
 
 
@@ -47,29 +48,36 @@ class MatchPage(ctk.CTkFrame):
         self.grid_columnconfigure(0, weight=1)
         self.grid_rowconfigure(1, weight=1)
 
-        header = ctk.CTkFrame(self, corner_radius=12)
+        header = ctk.CTkFrame(self, corner_radius=16, border_width=1,
+                              border_color=tema.BORDER_SOFT)
         header.grid(row=0, column=0, padx=20, pady=(16, 8), sticky="ew")
         header.grid_columnconfigure(0, weight=1)
 
-        self.session_label = ctk.CTkLabel(header, font=ctk.CTkFont(size=20, weight="bold"))
-        self.session_label.grid(row=0, column=0, padx=16, pady=(8, 0), sticky="w")
-        self.role_banner = ctk.CTkLabel(header, font=ctk.CTkFont(size=14, weight="bold"))
-        self.role_banner.grid(row=1, column=0, padx=16, pady=(0, 8), sticky="w")
-        self.timer_label = ctk.CTkLabel(header, font=ctk.CTkFont(size=13))
-        self.timer_label.grid(row=0, column=1, padx=16, pady=(8, 0), sticky="e")
-        self.skip_btn = ctk.CTkButton(header, text="Percepat ke Hasil", command=self._skip_to_end)
-        self.skip_btn.grid(row=1, column=1, padx=16, pady=(0, 8), sticky="e")
+        self.session_label = ctk.CTkLabel(header, font=ctk.CTkFont(size=19, weight="bold"),
+                                          text_color=tema.BRIGHT)
+        self.session_label.grid(row=0, column=0, padx=16, pady=(10, 0), sticky="w")
+        self.role_banner = ctk.CTkLabel(header, font=ctk.CTkFont(size=13, weight="bold"),
+                                        text_color=tema.AMBER)
+        self.role_banner.grid(row=1, column=0, padx=16, pady=(2, 10), sticky="w")
+        self.timer_label = ctk.CTkLabel(header, font=ctk.CTkFont(size=12), text_color=tema.MUTED)
+        self.timer_label.grid(row=0, column=1, padx=16, pady=(12, 0), sticky="e")
+        self.skip_btn = ctk.CTkButton(header, text="Percepat ke Hasil", command=self._skip_to_end,
+                                      height=34, corner_radius=17, fg_color="transparent",
+                                      border_width=1, border_color=tema.BORDER,
+                                      text_color=tema.MUTED, hover_color=tema.HOVER_PANEL)
+        self.skip_btn.grid(row=1, column=1, padx=16, pady=(0, 10), sticky="e")
 
         content = ctk.CTkFrame(self, fg_color="transparent")
         content.grid(row=1, column=0, padx=20, pady=4, sticky="nsew")
         content.grid_columnconfigure(0, weight=1)
         content.grid_rowconfigure(0, weight=1)
 
-        map_frame = ctk.CTkFrame(content, corner_radius=12)
+        map_frame = ctk.CTkFrame(content, corner_radius=16, border_width=1,
+                                 border_color=tema.BORDER_SOFT)
         map_frame.grid(row=0, column=0, padx=(0, 8), sticky="nsew")
         map_frame.grid_columnconfigure(0, weight=1)
         map_frame.grid_rowconfigure(0, weight=1)
-        self.canvas = tk.Canvas(map_frame, bg="#172333", highlightthickness=0, takefocus=True,
+        self.canvas = tk.Canvas(map_frame, bg=tema.BG_DEEP, highlightthickness=0, takefocus=True,
                                 width=400, height=160)
         self.canvas.grid(row=0, column=0, padx=10, pady=(10, 0), sticky="nsew")
         self.canvas.bind("<Configure>", lambda event: self._draw_current_map())
@@ -77,45 +85,56 @@ class MatchPage(ctk.CTkFrame):
             map_frame, text="Perabot/tembok · penghalang     Semak bergaris hijau · tempat sembunyi     "
                             "Kilat · generator (centang = selesai)     Segitiga ungu · titik tancap     "
                             "Pintu · keluar (hijau = terbuka, merah = terkunci)     J · jebakan",
-            font=ctk.CTkFont(size=11), wraplength=570,
+            font=ctk.CTkFont(size=11), wraplength=570, text_color=tema.FAINT,
         )
         legenda.grid(row=1, column=0, padx=10, pady=(2, 8), sticky="ew")
 
-        hud = ctk.CTkFrame(content, corner_radius=12, width=330)
+        hud = ctk.CTkFrame(content, corner_radius=16, width=330, border_width=1,
+                           border_color=tema.BORDER_SOFT)
         hud.grid(row=0, column=1, sticky="nsew")
         hud.grid_columnconfigure(0, weight=1)
         hud.grid_rowconfigure(4, weight=1)
         self.kontrol_label = ctk.CTkLabel(hud, text="W A S D · Gerak", anchor="w",
-                                          font=ctk.CTkFont(size=14, weight="bold"))
-        self.kontrol_label.grid(row=0, column=0, padx=12, pady=(8, 0), sticky="ew")
+                                          font=ctk.CTkFont(size=14, weight="bold"),
+                                          text_color=tema.BRIGHT)
+        self.kontrol_label.grid(row=0, column=0, padx=12, pady=(10, 0), sticky="ew")
         self.ability_label = ctk.CTkLabel(
             hud, justify="left", anchor="w", font=ctk.CTkFont(size=12),
+            text_color=tema.MUTED,
         )
         self.ability_label.grid(row=1, column=0, padx=12, sticky="ew")
-        self.feedback_label = ctk.CTkLabel(hud, text="", justify="left", anchor="w", wraplength=290)
+        self.feedback_label = ctk.CTkLabel(hud, text="", justify="left", anchor="w", wraplength=290,
+                                           font=ctk.CTkFont(size=12))
         self.feedback_label.grid(row=2, column=0, padx=12, pady=2, sticky="ew")
 
-        ctk.CTkLabel(hud, text="Log Pertandingan", font=ctk.CTkFont(size=14, weight="bold")).grid(
-            row=3, column=0, padx=12, pady=(2, 0), sticky="w",
+        ctk.CTkLabel(hud, text="Log Pertandingan", font=ctk.CTkFont(size=14, weight="bold"),
+                     text_color=tema.BRIGHT).grid(
+            row=3, column=0, padx=12, pady=(4, 0), sticky="w",
         )
         self.log_box = ctk.CTkTextbox(hud, width=310, height=52, state="disabled", wrap="word",
                                       font=ctk.CTkFont(family="Consolas", size=11))
-        self.log_box.grid(row=4, column=0, padx=12, pady=(2, 10), sticky="nsew")
+        self.log_box.grid(row=4, column=0, padx=12, pady=(4, 12), sticky="nsew")
 
-        footer = ctk.CTkFrame(self, corner_radius=12)
+        footer = ctk.CTkFrame(self, corner_radius=16, border_width=1,
+                              border_color=tema.BORDER_SOFT)
         footer.grid(row=2, column=0, padx=20, pady=(6, 14), sticky="ew")
         footer.grid_columnconfigure(0, weight=1)
         self.result_label = self._label_footer(footer, 0)
         self.action_label = self._label_footer(footer, 1)
         self.action_label.grid_remove()
-        self.next_btn = ctk.CTkButton(footer, text="Lanjut ke Map berikutnya", command=self._handle_next)
+        self.next_btn = ctk.CTkButton(footer, text="Lanjut ke Map berikutnya", command=self._handle_next,
+                                      height=40, font=ctk.CTkFont(size=13, weight="bold"))
         self.next_btn.grid(row=0, column=1, padx=12, pady=(8, 3), sticky="ew")
-        self.back_btn = ctk.CTkButton(footer, text="Kembali ke Lobby", command=self.on_back_to_lobby)
+        self.back_btn = ctk.CTkButton(footer, text="Kembali ke Lobby", command=self.on_back_to_lobby,
+                                      height=40, corner_radius=20, fg_color=tema.WHITE,
+                                      hover_color="#DCE8FF", text_color=tema.ON_WHITE,
+                                      font=ctk.CTkFont(size=13, weight="bold"))
         self.back_btn.grid(row=1, column=1, padx=12, pady=(3, 8), sticky="ew")
 
     @staticmethod
     def _label_footer(footer, row):
-        label = ctk.CTkLabel(footer, text="", wraplength=670, justify="left", anchor="w")
+        label = ctk.CTkLabel(footer, text="", wraplength=670, justify="left", anchor="w",
+                             text_color=tema.TEXT)
         label.grid(row=row, column=0, padx=14, pady=6, sticky="ew")
         return label
 
@@ -126,7 +145,7 @@ class MatchPage(ctk.CTkFrame):
         self.next_btn.grid_remove()
         self.action_label.grid_remove()
         self.skip_btn.configure(text="Percepat ke Hasil", state="normal")
-        self.result_label.configure(text="Pertandingan sedang berlangsung...", text_color=("gray20", "gray85"))
+        self.result_label.configure(text="Pertandingan sedang berlangsung...", text_color=tema.MUTED)
         self.feedback_label.configure(text="")
 
         ctx = self.get_match_context()
@@ -163,7 +182,7 @@ class MatchPage(ctk.CTkFrame):
         self.log_box.configure(state="disabled")
 
     def show_feedback(self, berhasil: bool, pesan: str):
-        warna = ("#1a6c40", "#54d18a") if berhasil else ("#a22931", "#ff8c86")
+        warna = tema.HIJAU if berhasil else tema.GELAP
         self.feedback_label.configure(text=pesan, text_color=warna)
         if berhasil:
             self._update_status_bar(self.get_match_context()["match"])
@@ -446,7 +465,7 @@ class MatchPage(ctk.CTkFrame):
 
         self._finalized = True
         self.skip_btn.configure(state="disabled")
-        self.result_label.configure(text=ringkasan, text_color=("gray16", "gray90"))
+        self.result_label.configure(text=ringkasan, text_color=tema.BRIGHT)
         self.back_btn.grid()
         if not ctx["user"].sesi.selesai:
             self.next_btn.grid()
@@ -459,5 +478,5 @@ class MatchPage(ctk.CTkFrame):
     def _handle_next(self):
         ok, pesan = self.on_next_map()
         if not ok:
-            self.action_label.configure(text=pesan, text_color=("#a22931", "#ff8c86"))
+            self.action_label.configure(text=pesan, text_color=tema.GELAP)
             self.action_label.grid()

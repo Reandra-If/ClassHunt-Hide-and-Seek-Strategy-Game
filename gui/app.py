@@ -1,11 +1,15 @@
+import os
+
 import customtkinter as ctk
 
-from models.matching_models import MAX_HUNTER, Room, RoomPlayer
+from models.enums import RankTier
+from models.matching_models import MAX_HUNTER, RankSystem, Room, RoomPlayer
 from models.map_models import KatalogMap
 from services.matchmaker import Matchmaker
 from services.session_manager import SessionManager, proses_hasil_match
-from services.storage import load_players, save_all_players
+from services.storage import add_player_to_json, load_players, save_all_players
 from services.toko import beli_item, upgrade_item
+from gui import tema
 from gui.login_page import LoginPage
 from gui.lobby_page import LobbyPage
 from gui.match_page import MatchPage
@@ -15,12 +19,15 @@ from gui.toko_page import TokoPage
 class App(ctk.CTk):
     def __init__(self):
         super().__init__()
-        ctk.set_appearance_mode("System")
-        ctk.set_default_color_theme("blue")
+        # setup ala tutorial CustomTkinter: mode tampilan + tema kustom + font tersedia
+        ctk.set_appearance_mode("Dark")
+        ctk.set_default_color_theme(os.path.join(os.path.dirname(__file__), "tema_classhunt.json"))
+        tema.pastikan_familia(self)
 
         self.title("ClassHunt — Hide and Seek")
         self.geometry("1120x760")
-        self.minsize(920, 640)
+        self.minsize(980, 660)
+        self.configure(fg_color=tema.BG)
 
         self.grid_rowconfigure(0, weight=1)
         self.grid_columnconfigure(0, weight=1)
@@ -43,7 +50,9 @@ class App(ctk.CTk):
         self.frames["login"] = LoginPage(
             self,
             on_login=self.handle_login,
-            get_sample_nicknames=self.get_sample_nicknames,
+            get_akun=lambda: self.all_players,
+            on_enter_lobby=lambda: self.show_frame("lobby"),
+            on_daftar=self.handle_daftar,
         )
         self.frames["lobby"] = LobbyPage(
             self,
@@ -77,18 +86,21 @@ class App(ctk.CTk):
         self.show_frame("login")
 
     def show_frame(self, name: str):
-        if self.current_page == "match" and name != "match":
-            self.frames["match"].on_hide()
+        target = self.frames[name]
+        if self.current_page != name:
+            for frame in self.frames.values():
+                if frame is not target and hasattr(frame, "on_hide"):
+                    frame.on_hide()
         self.current_page = name
         for frame in self.frames.values():
             frame.grid_remove()
-        target = self.frames[name]
         target.grid()
         if hasattr(target, "on_show"):
             target.on_show()
 
-    def get_sample_nicknames(self) -> list[str]:
-        return [p.nickname for p in self.all_players]
+    def get_akun(self) -> list:
+        """Semua pemain terdaftar (RoomPlayer) — dipakai halaman login untuk chips akun."""
+        return list(self.all_players)
 
     def handle_login(self, nickname: str) -> tuple[bool, str]:
         cleaned = nickname.strip()
@@ -102,13 +114,40 @@ class App(ctk.CTk):
                 break
 
         if found is None:
-            return False, f"Nickname '{cleaned}' tidak terdaftar di pemain.json."
+            return False, f"Nickname '{cleaned}' belum memiliki akun, silakan daftar."
 
         self.current_user = found
         self.room = Room(host=found)
         self.active_match = None
-        self.show_frame("lobby")
+        # halaman login yang memicu perpindahan (animasi dulu, baru masuk lobby)
         return True, "Berhasil masuk."
+
+    def handle_daftar(self, nickname: str) -> tuple[bool, str]:
+        """Daftarkan pemain baru: disimpan ke pemain.json lalu langsung dipakai main.
+
+        Setiap pemain baru membuat daftar di pemain.json makin bertambah,
+        dan pemain yang sudah terdaftar bisa main lagi tanpa daftar ulang.
+        Pemain baru mulai dari BRONZE 0★ (rank naik/turun lewat hasil match).
+        """
+        cleaned = nickname.strip()
+        if not cleaned:
+            return False, "Nickname tidak boleh kosong."
+        if any(p.nickname.lower() == cleaned.lower() for p in self.all_players):
+            return False, f"Nickname '{cleaned}' sudah terdaftar — langsung Masuk saja."
+
+        baru = RoomPlayer(cleaned, RankSystem(RankTier.BRONZE, 0))
+        try:
+            add_player_to_json(baru)               # pemain.json makin bertambah
+        except ValueError:
+            return False, f"Nickname '{cleaned}' sudah terdaftar — langsung Masuk saja."
+        except OSError as e:
+            return False, f"Gagal menyimpan ke pemain.json: {e}"
+
+        self.all_players.append(baru)
+        self.current_user = baru
+        self.room = Room(host=baru)
+        self.active_match = None
+        return True, f"Pemain '{cleaned}' (BRONZE 0★) tersimpan di pemain.json."
 
     def handle_logout(self):
         self.current_user = None
