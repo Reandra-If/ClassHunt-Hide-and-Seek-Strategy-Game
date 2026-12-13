@@ -1,10 +1,12 @@
 import os
+import sys
 
 import customtkinter as ctk
 
 from models.enums import RankTier
 from models.matching_models import MAX_HUNTER, RankSystem, Room, RoomPlayer
 from models.map_models import KatalogMap
+from services.audio import PengelolaMusik
 from services.matchmaker import Matchmaker
 from services.session_manager import SessionManager, proses_hasil_match
 from services.storage import add_player_to_json, load_players, save_all_players
@@ -16,9 +18,16 @@ from gui.match_page import MatchPage
 from gui.toko_page import TokoPage
 
 
+# lagu yang diputar di tiap halaman; halaman yang tidak tercantum (login) tanpa musik
+MUSIK_HALAMAN = {"lobby": "lobby", "toko": "lobby", "match": "game"}
+
+
 class App(ctk.CTk):
-    def __init__(self):
+    def __init__(self, musik=None):
         super().__init__()
+        self.musik = musik if musik is not None else PengelolaMusik()
+        if "pygame" in getattr(self.musik.pemutar, "alasan", ""):
+            print(f"[musik] {self.musik.pemutar.alasan}", file=sys.stderr)
         # setup ala tutorial CustomTkinter: mode tampilan + tema kustom + font tersedia
         ctk.set_appearance_mode("Dark")
         ctk.set_default_color_theme(os.path.join(os.path.dirname(__file__), "tema_classhunt.json"))
@@ -62,6 +71,7 @@ class App(ctk.CTk):
             on_start_search=self.handle_start_search,
             on_logout=self.handle_logout,
             on_open_shop=lambda: self.show_frame("toko"),
+            musik=self.musik,
         )
         self.frames["match"] = MatchPage(
             self,
@@ -69,6 +79,7 @@ class App(ctk.CTk):
             on_match_finished=self.handle_match_finished,
             on_back_to_lobby=lambda: self.show_frame("lobby"),
             on_next_map=self.handle_next_map,
+            musik=self.musik,
         )
         self.frames["toko"] = TokoPage(
             self,
@@ -76,6 +87,7 @@ class App(ctk.CTk):
             on_buy=self.handle_buy_item,
             on_upgrade=self.handle_upgrade_item,
             on_back=lambda: self.show_frame("lobby"),
+            musik=self.musik,
         )
 
         for frame in self.frames.values():
@@ -97,6 +109,11 @@ class App(ctk.CTk):
         target.grid()
         if hasattr(target, "on_show"):
             target.on_show()
+        self.musik.putar(MUSIK_HALAMAN.get(name))
+
+    def destroy(self):
+        self.musik.tutup()
+        super().destroy()
 
     def get_akun(self) -> list:
         """Semua pemain terdaftar (RoomPlayer) — dipakai halaman login untuk chips akun."""
@@ -265,6 +282,9 @@ class App(ctk.CTk):
             self.frames["match"].show_feedback(*match.gunakan_skill(int(key) - 1))
         elif key in ("Q", "E", "R"):
             self.frames["match"].show_feedback(*match.gunakan_item(("Q", "E", "R").index(key)))
+        elif key == "M":
+            hidup = self.musik.toggle()
+            self.frames["match"].show_feedback(True, "Musik dinyalakan." if hidup else "Musik dimatikan.")
         else:
             return None
         return "break"

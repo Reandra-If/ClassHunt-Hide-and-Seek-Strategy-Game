@@ -4,6 +4,7 @@ from collections import defaultdict
 import customtkinter as ctk
 
 from gui import tema
+from gui.tombol_musik import TombolMusik
 from models.enums import State
 
 
@@ -35,7 +36,8 @@ class MatchPage(ctk.CTkFrame):
     WARNA_HUNTER = "#ff7569"
     WARNA_KAMU = "#fff2ae"
 
-    def __init__(self, master, get_match_context, on_match_finished, on_back_to_lobby, on_next_map):
+    def __init__(self, master, get_match_context, on_match_finished, on_back_to_lobby, on_next_map,
+                 musik=None):
         super().__init__(master, fg_color="transparent")
         self.get_match_context = get_match_context
         self.on_match_finished = on_match_finished
@@ -66,6 +68,9 @@ class MatchPage(ctk.CTkFrame):
                                       border_width=1, border_color=tema.BORDER,
                                       text_color=tema.MUTED, hover_color=tema.HOVER_PANEL)
         self.skip_btn.grid(row=1, column=1, padx=16, pady=(0, 10), sticky="e")
+        if musik is not None:
+            self.tombol_musik = TombolMusik(header, musik)
+            self.tombol_musik.grid(row=0, column=2, rowspan=2, padx=(0, 16), pady=10)
 
         content = ctk.CTkFrame(self, fg_color="transparent")
         content.grid(row=1, column=0, padx=20, pady=4, sticky="nsew")

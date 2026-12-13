@@ -1,6 +1,7 @@
 import customtkinter as ctk
 
 from gui import tema
+from gui.tombol_musik import TombolMusik
 from models.enums import RankTier
 from models.matching_models import HUNTER_WINDOW, MAX_HUNTER, Room
 
@@ -33,6 +34,7 @@ class LobbyPage(ctk.CTkFrame):
         on_start_search,
         on_logout,
         on_open_shop,
+        musik=None,
     ):
         super().__init__(master, fg_color="transparent")
         self.get_state = get_state
@@ -81,12 +83,15 @@ class LobbyPage(ctk.CTkFrame):
             top_bar, text="Toko Item", width=110, height=36,
             font=ctk.CTkFont(size=13, weight="bold"), command=on_open_shop,
         ).grid(row=0, column=3, rowspan=2, padx=6, pady=12)
+        if musik is not None:
+            self.tombol_musik = TombolMusik(top_bar, musik)
+            self.tombol_musik.grid(row=0, column=4, rowspan=2, padx=6, pady=12)
         ctk.CTkButton(
             top_bar, text="Logout", width=92, height=36, corner_radius=18,
             fg_color="transparent", border_width=1, border_color=tema.BORDER,
             text_color=tema.MUTED, hover_color=tema.HOVER_PANEL,
             font=ctk.CTkFont(size=13, weight="bold"), command=self.on_logout,
-        ).grid(row=0, column=4, rowspan=2, padx=(6, 14), pady=12)
+        ).grid(row=0, column=5, rowspan=2, padx=(6, 14), pady=12)
 
         # ---------- konten dua kolom ----------
         content = ctk.CTkFrame(self, fg_color="transparent")

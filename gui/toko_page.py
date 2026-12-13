@@ -1,6 +1,7 @@
 import customtkinter as ctk
 
 from gui import tema
+from gui.tombol_musik import TombolMusik
 from models.item_models import Item, KatalogItem
 
 
@@ -8,12 +9,13 @@ class TokoPage(ctk.CTkFrame):
     """Toko item (desain baru): kartu ber-aksen, pip level, chip cooldown,
     tombol beli hijau / upgrade amber, dan status transaksi sementara."""
 
-    def __init__(self, master, get_user, on_buy, on_upgrade, on_back):
+    def __init__(self, master, get_user, on_buy, on_upgrade, on_back, musik=None):
         super().__init__(master, fg_color="transparent")
         self.get_user = get_user
         self.on_buy = on_buy
         self.on_upgrade = on_upgrade
         self.baris = {}
+        self._musik = musik
         self._toast_job = None
         self.level_maks = len(Item.BIAYA_UPGRADE)
 
@@ -62,7 +64,10 @@ class TokoPage(ctk.CTkFrame):
             border_color=tema.BORDER, text_color=tema.MUTED,
             hover_color=tema.HOVER_PANEL,
             font=ctk.CTkFont(size=13, weight="bold"),
-        ).grid(row=0, column=3, rowspan=2, padx=(0, 16), pady=12)
+        ).grid(row=0, column=3, rowspan=2, padx=(0, 16 if self._musik is None else 8), pady=12)
+        if self._musik is not None:
+            self.tombol_musik = TombolMusik(header, self._musik)
+            self.tombol_musik.grid(row=0, column=4, rowspan=2, padx=(0, 16), pady=12)
 
     def _buat_daftar(self):
         daftar = ctk.CTkScrollableFrame(self)  # warna dari tema_classhunt.json
