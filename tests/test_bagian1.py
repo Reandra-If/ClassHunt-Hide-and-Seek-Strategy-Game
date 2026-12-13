@@ -9,6 +9,8 @@ import sys
 import tempfile
 import unittest
 
+os.environ.setdefault("CLASSHUNT_MUSIK", "off")  # tes GUI tidak boleh memutar suara
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
