@@ -238,11 +238,21 @@ class Hunter(Player):
 
 
 class KontrolKeyboard:
+    TICK_ANTREAN = 2  
+
     def __init__(self, *args):
         super().__init__(*args)
         self._antrean = deque()
 
+    @property
+    def batas_antrean(self) -> int:
+        return max(1, self.speed) * self.TICK_ANTREAN
+
     def antre_gerak(self, arah: Arah):
+        """Menambah satu langkah. Bila antrean penuh, langkah tertua dibuang agar arah
+        terbaru tetap responsif dan karakter berhenti segera setelah tombol dilepas."""
+        while len(self._antrean) >= self.batas_antrean:
+            self._antrean.popleft()
         self._antrean.append(arah)
 
     def gerak_keyboard(self, match):

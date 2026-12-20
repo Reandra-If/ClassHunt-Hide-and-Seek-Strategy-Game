@@ -27,6 +27,8 @@ class Generator:
 
 
 class GameMap:
+    MIN_JARAK_SPAWN = 8  
+
     def __init__(self, name: str, width: int = 20, height: int = 20, tema: str = ""):
         self.name = name
         self.width = width
@@ -71,6 +73,17 @@ class GameMap:
     def langkah_berikutnya(self, asal, tujuan):
         return self._jalur_ke(tujuan).get(asal, asal)
 
+    def jarak_jalur(self, asal, tujuan):
+        """Jumlah langkah terpendek antar dua petak (memperhitungkan dinding), None bila tak terjangkau."""
+        arah_pulang = self._jalur_ke(tujuan)
+        if asal not in arah_pulang:
+            return None
+        langkah = 0
+        while asal != tujuan:
+            asal = arah_pulang[asal]
+            langkah += 1
+        return langkah
+
     def validasi(self) -> bool:
         titik = [
             self.spawn_seeker, *self.spawn_hider, self.exit_pos, *self.impale_points,
@@ -80,6 +93,8 @@ class GameMap:
         return (
             self.width > 0 and self.height > 0
             and len(set(self.spawn_hider)) >= 5
+            and all((self.jarak_jalur(p, self.spawn_seeker) or 0) >= self.MIN_JARAK_SPAWN
+                    for p in self.spawn_hider)
             and self.spawn_seeker not in self.spawn_hider
             and bool(self.generators) and bool(self.impale_points)
             and all(p in terjangkau for p in titik)
@@ -124,16 +139,16 @@ class GameMap:
 def make_classroom_map() -> GameMap:
     return GameMap.dari_layout("Ruang Kelas Utama", "Meja dan lemari", """
 ##################
-#h.....H.........#
-#..###..###..##..#
+#h.....H....h....#
+#..###h.###..##..#
 #.....G..........#
 #..###..###..##..#
-#............I...#
+#..h.........I...#
 #..###..###.G##..#
 #............H...#
 #..###..###..##.h#
-#G.....S..h......#
-#....h.....h...IE#
+#G.....S.........#
+#..............IE#
 ##################
 """)
 
@@ -159,7 +174,7 @@ def make_library_map() -> GameMap:
 def make_computer_lab_map() -> GameMap:
     return GameMap.dari_layout("Laboratorium Komputer", "Meja komputer dan kabel", """
 ######################
-#..........Hh.h......#
+#..........H........h#
 #..######S.######....#
 #..................I.#
 #....######..######..#
@@ -167,7 +182,7 @@ def make_computer_lab_map() -> GameMap:
 #..######..######....#
 #....................#
 #....######..######..#
-#.G..................#
+#.G.................h#
 #..######h.######....#
 #.h.............H..I.#
 #......h...G...G....E#
@@ -178,19 +193,19 @@ def make_computer_lab_map() -> GameMap:
 def make_courtyard_map() -> GameMap:
     return GameMap.dari_layout("Lapangan & Koridor", "Lapangan terbuka dan lorong", """
 ########################
-#........#..........h..#
+#h.......#..........h..#
 #........#.###########.#
-#........#.#.G.......#.#
-#..G.....#.#.H.......#.#
 #........#.#.........#.#
+#........#.#.H.......#.#
+#G.......#.#.........#.#
 #........h...#######.#.#
-#........#.#.........#.#
+#......G.#.#.........#.#
 #........#.#.........#.#
 #..S.....#.#.........#.#
-#....I...#.#........G#.#
+#....I...#.#.........#.#
 #........#.###.#######.#
-#....h...#.....h....h..#
-#........#..H....I....E#
+#........#.....h....h..#
+#........#..H.G..I....E#
 ########################
 """)
 
@@ -198,16 +213,16 @@ def make_courtyard_map() -> GameMap:
 def make_canteen_map() -> GameMap:
     return GameMap.dari_layout("Kantin & Taman Belakang", "Meja kantin dan tanaman", """
 #######################
-#h................h...#
+#h....................#
 #..###..###..###.S##..#
-#........G............#
-#.G###..###..###..##..#
-#...............I.....#
+#.....................#
+#..###.G###..###..##..#
+#G..............I.....#
 #..###..###h.###..##..#
 #.....................#
 #####.######.######.###
-#....H..G..#.......H..#
-#...###....#..###.....#
+#....H.....#.......H.h#
+#...###....#..###G....#
 #..........#..........#
 #..###...........###..#
 #.............h.......#
@@ -219,10 +234,10 @@ def make_canteen_map() -> GameMap:
 def make_factory_map() -> GameMap:
     return GameMap.dari_layout("Pabrik Tua", "Mesin dan lorong pabrik", """
 ####################
-#h...h.............#
+#h...h......G......#
 #......######......#
-#..G...#.......I...#
-#......#..###......#
+#......#.......I...#
+#......#..###...G..#
 #......#..#........#
 #h.....#..#..####..#
 #.........#........#
@@ -230,12 +245,12 @@ def make_factory_map() -> GameMap:
 #......###.........#
 #h........S........#
 #..####........##..#
-#.........##.......#
-#..H......##..G....#
+#..G......##.......#
+#..H......##.......#
 #....###...........#
 #....#......###....#
 #....#.............#
-#..h...G........H..#
+#..h............H..#
 #................E.#
 ####################
 """)

@@ -173,3 +173,11 @@ Batasan uji: GUI hanya diuji di CustomTkinter 6.0.0, padahal `requirements.txt` 
 - Toko menjual enam item sesuai peran. Item dibeli pada level 0, lalu dapat ditingkatkan ke level 3. Level dan map specialty mengurangi cooldown. Pemakaian item dicatat dengan penanda `[ITEM]` di log penggunaan, sedangkan statistik skill membaca penanda `[SKILL]`.
 - `pemain.json` menyimpan saldo, XP, rekap menang/kalah, inventaris, dan kemajuan session. Berkas lama terbaca dengan nilai awal untuk field tambahan. Riwayat CSV menambahkan nomor session dan indeks map, keduanya bernilai 0 untuk simulasi konsol dan data awal.
 - `tests/test_map_session.py` mencakup rotasi, layout, gerak, hiding spot, dan skill manual. `tests/test_reward_rank.py` mencakup reward, rank, toko, efek item, dan penyimpanan melalui direktori sementara.
+
+## 10. Musik latar
+
+- Dua lagu tema orisinal (disintesis lewat kode, bebas hak cipta) disimpan di `assets/musik/`: `lobby_theme.wav` (hangat, C mayor, 96 BPM) dipakai di lobby dan toko, `game_theme.wav` (tegang, D minor, 126 BPM) dipakai saat pertandingan. Halaman login tanpa musik. Keduanya dirancang agar loop mulus.
+- `services/audio.py` (`PengelolaMusik`) memutar lagu berulang dan memilih pemutar otomatis: pygame (`pip install pygame-ce`, ada volume dan fade), lalu `winsound` di Windows, lalu diam. Tanpa pemutar, game tetap berjalan normal dan tombol musik menampilkan "Musik: tidak ada".
+- Tombol **Musik** ada di header lobby, match, dan toko. Saat pertandingan, tombol **M** menyalakan atau mematikan musik. Mematikan musik berlaku sampai game ditutup.
+- `CLASSHUNT_MUSIK=off` mematikan musik sepenuhnya; tes memakainya agar tidak bersuara. `python assets/musik/buat_musik.py` (butuh numpy) membuat ulang kedua lagu.
+- `tests/test_audio.py` mencakup logika pemutaran, tombol M, perpindahan halaman, dan pemutar pygame dengan driver audio palsu.
