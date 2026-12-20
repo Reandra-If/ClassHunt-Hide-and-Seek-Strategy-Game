@@ -1,178 +1,89 @@
 import math
 import random
 import tkinter as tk
+from time import monotonic
+from tkinter import font as tkfont
 
 import customtkinter as ctk
 
 from gui import tema
 
 
-def _campur(a: str, b: str, t: float) -> str:
-    """Campur warna hex a->b sebesar t (0-1), meniru helper desain HTML."""
-    x = [int(a[i:i + 2], 16) for i in (1, 3, 5)]
-    y = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
-    return "#%02x%02x%02x" % tuple(round(v + (w - v) * t) for v, w in zip(x, y))
+class JudulClassHunt(tk.Canvas):
+    """Judul bergaya arkade dengan cahaya dan partikel yang bergerak."""
 
+    KUNING = "#FFE16B"
+    MERAH = "#FF6C57"
 
-class KacaPembesarPartikel(tk.Canvas):
-    """Animasi partikel menyusun kaca pembesar (dari desain login HTML).
-
-    Partikel menyebar lalu menyusun bentuk, bergetar pelan, "hidup" saat
-    nickname diketik (energi), menghindar dari kursor, dan meledak saat
-    login sukses. Semua hanya menggambar di canvas — tidak menyentuh logika.
-    """
-
-    INTERVAL_MS = 40
-    BRIGHT = "#EEF5FF"
-    DIM = "#2F4C9A"
-    ACC = "#5CC8FF"
-    AMBER = "#FFB020"
-
-    def __init__(self, master, tinggi=240, **kw):
-        super().__init__(master, highlightthickness=0, bd=0,
-                         bg=tema.BG, height=tinggi, **kw)
-        self._frag = []
-        self._mode = "pasang"
+    def __init__(self, master, tinggi=224):
+        super().__init__(master, width=580, height=tinggi, bg=tema.BG, bd=0,
+                         highlightthickness=0)
+        keluarga = {nama.lower(): nama for nama in tkfont.families(self)}
+        self._font = next((keluarga[n] for n in ("archivo black", "impact", "bahnschrift")
+                           if n in keluarga), "TkDefaultFont")
+        self._job = None
         self._mulai = 0.0
         self._energi = 0.0
-        self._mouse = (-9999.0, -9999.0)
-        self._job = None
-        self._ukuran = None
-        self.bind("<Configure>", self._saat_ukur)
-        self.bind("<Motion>", self._gerak_mouse)
-        self.bind("<Leave>", lambda _e: setattr(self, "_mouse", (-9999.0, -9999.0)))
-        self._saat_ukur()
-
-    # ---------- bangun bentuk target ----------
-    def _saat_ukur(self, _e=None):
-        """Bangun ulang bentuk hanya bila ukuran canvas benar-benar berubah,
-        supaya buka-tutup panel di halaman tidak memicu animasi ulang."""
-        ukur = (self.winfo_width(), self.winfo_height())
-        if ukur != self._ukuran and ukur[0] > 2:
-            self.pasang()
+        self._ledak = None
+        acak = random.Random(17)
+        self._bintang = [
+            (acak.uniform(-0.46, 0.46), acak.uniform(-0.43, 0.43), acak.random() * math.tau)
+            for _ in range(30)
+        ]
 
     def pasang(self):
-        lebar = max(self.winfo_width(), 1)
-        tinggi = max(self.winfo_height(), 1)
-        if lebar <= 2 or tinggi <= 2:
-            return
-        acak = random.Random(20260212)
-        cx, cy = lebar / 2, tinggi * 0.44
-        R = min(lebar * 0.30, tinggi * 0.37, 108)
-        frag = []
+        self.berhenti()
+        self._mulai = monotonic()
+        self._ledak = None
+        self._energi = 0.0
+        self._loop()
 
-        def tambah(tx, ty, sudut):
-            u = acak.random()
-            if u < 0.52:
-                warna = _campur(self.DIM, self.BRIGHT, 0.25 + acak.random() * 0.65)
-            elif u < 0.90:
-                warna = _campur(self.ACC, self.BRIGHT, acak.random())
-            else:
-                warna = self.AMBER
-            frag.append({
-                "sx": acak.uniform(0, lebar), "sy": acak.uniform(0, tinggi),
-                "tx": tx, "ty": ty, "ang": sudut + (acak.random() - 0.5) * 0.7,
-                "len": 6 + acak.random() * 8, "warna": warna,
-                "alpha": 0.0, "delay": acak.random() * 0.85,
-                "phase": acak.random() * math.tau,
-                "speed": 0.6 + acak.random() * 0.9,
-                "amp": 0.8 + acak.random() * 1.6,
-                "x": 0.0, "y": 0.0, "vx": 0.0, "vy": 0.0,
-            })
-
-        n_ring = max(120, int(150 * (R / 90)))
-        for i in range(n_ring):
-            th = (i / n_ring) * math.tau + (acak.random() - 0.5) * 0.05
-            rr = R + (acak.random() - 0.5) * 5
-            tambah(cx + math.cos(th) * rr, cy + math.sin(th) * rr, th + math.pi / 2)
-        h0x, h0y = cx + math.cos(math.pi / 4) * R, cy + math.sin(math.pi / 4) * R
-        n_hand = max(34, int(42 * (R / 90)))
-        L = R * 1.05
-        for i in range(n_hand):
-            t = i / max(n_hand - 1, 1)
-            perp = (acak.random() - 0.5) * 5
-            tambah(h0x + math.cos(math.pi / 4) * t * L + math.cos(-math.pi / 4) * perp,
-                   h0y + math.sin(math.pi / 4) * t * L + math.sin(-math.pi / 4) * perp,
-                   math.pi / 4)
-        for _ in range(12):
-            a = acak.random() * math.tau
-            rr = math.sqrt(acak.random()) * R * 0.72
-            tambah(cx + math.cos(a) * rr, cy + math.sin(a) * rr, acak.random() * math.pi)
-
-        self._frag = frag
-        self._mode = "pasang"
-        self._ukuran = (self.winfo_width(), self.winfo_height())
-        self._mulai = self._kini()
-        if self._job is None:
-            self._job = self.after(self.INTERVAL_MS, self._loop)
-
-    # ---------- kontrol eksternal ----------
     def naik_energi(self):
-        self._energi = min(1.0, self._energi + 0.3)
+        self._energi = min(1.0, self._energi + 0.35)
 
     def ledakan(self):
-        if self._mode != "ledak":
-            cx = self.winfo_width() / 2
-            cy = self.winfo_height() * 0.44
-            acak = random.Random()
-            for f in self._frag:
-                dx, dy = f["x"] - cx, f["y"] - cy
-                d = math.hypot(dx, dy) or 1.0
-                v = 2.6 + acak.random() * 5.2
-                f["vx"], f["vy"] = dx / d * v, dy / d * v
-            self._mode = "ledak"
+        self._ledak = monotonic()
 
     def berhenti(self):
         if self._job is not None:
             self.after_cancel(self._job)
             self._job = None
 
-    # ---------- loop gambar ----------
-    def _kini(self) -> float:
-        return float(self.tk.call("clock", "milliseconds"))
-
-    def _gerak_mouse(self, event):
-        self._mouse = (event.x, event.y)
-
     def _loop(self):
-        self._job = None
-        lebar = self.winfo_width()
-        tinggi = self.winfo_height()
-        if lebar <= 2 or tinggi <= 2:
-            self._job = self.after(self.INTERVAL_MS, self._loop)
-            return
-        t = (self._kini() - self._mulai) / 1000.0
-        self._energi *= 0.94
+        kini = monotonic()
+        t = kini - self._mulai
+        lebar, tinggi = self.winfo_width(), self.winfo_height()
+        cx, cy = lebar / 2, tinggi / 2
+        skala = min(lebar / 580, tinggi / 224)
+        self._energi *= 0.90
         self.delete("all")
-        for f in self._frag:
-            if self._mode == "pasang":
-                k = min(1.0, max(0.0, (t - f["delay"]) / 0.9))
-                e = 1 - (1 - k) ** 3
-                f["alpha"] = e
-                wob = 1 + self._energi * 2.4
-                wx = math.sin(t * f["speed"] + f["phase"]) * f["amp"] * wob
-                wy = math.cos(t * f["speed"] * 0.9 + f["phase"] * 1.3) * f["amp"] * wob
-                dx, dy = f["tx"] - self._mouse[0], f["ty"] - self._mouse[1]
-                d = math.hypot(dx, dy)
-                if 0.1 < d < 64:
-                    p = (64 - d) / 64 * 14
-                    wx += dx / d * p
-                    wy += dy / d * p
-                f["x"] = f["sx"] + (f["tx"] + wx - f["sx"]) * e
-                f["y"] = f["sy"] + (f["ty"] + wy - f["sy"]) * e
-            else:
-                f["x"] += f["vx"]
-                f["y"] += f["vy"]
-                f["vx"] *= 0.985
-                f["vy"] *= 0.985
-                f["alpha"] = max(0.0, f["alpha"] - 0.016)
-            if f["alpha"] <= 0:
-                continue
-            dx = math.cos(f["ang"]) * f["len"] / 2
-            dy = math.sin(f["ang"]) * f["len"] / 2
-            self.create_line(f["x"] - dx, f["y"] - dy, f["x"] + dx, f["y"] + dy,
-                             fill=f["warna"], width=2, capstyle="round")
-        self._job = self.after(self.INTERVAL_MS, self._loop)
+
+        for i, (dx, dy, fase) in enumerate(self._bintang):
+            pulsa = (1 + math.sin(t * 2.6 + fase)) / 2
+            ledak = 1.0 if self._ledak is None else 1 + (kini - self._ledak) * 3.5
+            x = cx + dx * lebar * ledak
+            y = cy + (dy * tinggi + math.sin(t + fase) * 8) * ledak
+            warna = self.KUNING if i % 3 else self.MERAH
+            cerah = 0.18 + 0.52 * pulsa + 0.25 * self._energi
+            r = (1.5 + 3 * pulsa) * skala
+            self.create_polygon(x, y - r, x + r, y, x, y + r, x - r, y,
+                                fill=tema.campur(warna, tema.BG, cerah))
+
+        muncul = 1 - max(0, 1 - t / 0.55) ** 3
+        ayun = math.sin(t * 2.4) * 3 - (1 - muncul) * 42 - self._energi * 5
+        for teks, y, ukuran, warna, bayangan in (
+            ("ClassHunt", cy - 27 * skala, 86, self.KUNING, "#B03822"),
+            ("Hide and Seek", cy + 43 * skala, 43, self.MERAH, "#791D36"),
+        ):
+            font = (self._font, -max(1, round(ukuran * skala)), "bold")
+            y += ayun * skala
+            for dx, dy in ((-3, 2), (3, 2), (0, 7)):
+                self.create_text(cx + dx * skala, y + dy * skala, text=teks,
+                                 fill=tema.campur(bayangan, tema.BG, muncul), font=font)
+            self.create_text(cx, y, text=teks, font=font,
+                             fill=tema.campur(warna, tema.BG, muncul))
+
+        self._job = self.after(33, self._loop)
 
 
 class LoginPage(ctk.CTkFrame):
@@ -190,7 +101,8 @@ class LoginPage(ctk.CTkFrame):
         self._masuk = False
         self._job_progres = None
 
-        self.grid_rowconfigure(1, weight=1)
+        self.grid_rowconfigure(0, weight=1)
+        self.grid_rowconfigure(2, weight=1)
         self.grid_columnconfigure(0, weight=1)
         self.grid_columnconfigure(2, weight=1)
 
@@ -198,24 +110,8 @@ class LoginPage(ctk.CTkFrame):
         kolom.grid(row=1, column=1, padx=24, sticky="nsew")
         kolom.grid_columnconfigure(0, weight=1)
 
-        # ---------- bar atas: logo ClassHunt ----------
-        atas = ctk.CTkFrame(kolom, fg_color="transparent")
-        atas.grid(row=0, column=0, sticky="ew", pady=(18, 0))
-        atas.grid_columnconfigure(1, weight=1)
-        self._logo(atas).grid(row=0, column=0, sticky="w")
-        ctk.CTkLabel(
-            atas, text="ClassHunt", font=ctk.CTkFont(size=17, weight="bold"),
-            text_color=tema.BRIGHT,
-        ).grid(row=0, column=1, padx=(10, 0), sticky="w")
-        ctk.CTkLabel(
-            atas, text="GUI  ·  Bagian 1", font=ctk.CTkFont(size=11),
-            text_color=tema.FAINT, fg_color=tema.PANEL_DEEP, corner_radius=12,
-            padx=10, pady=4,
-        ).grid(row=0, column=2, sticky="e")
-
-        # ---------- panggung animasi partikel ----------
-        self.animasi = KacaPembesarPartikel(kolom, tinggi=236)
-        self.animasi.grid(row=1, column=0, pady=(6, 0), sticky="ew")
+        self.animasi = JudulClassHunt(kolom)
+        self.animasi.grid(row=1, column=0, pady=(18, 0), sticky="ew")
 
         # ---------- judul ----------
         ctk.CTkLabel(
@@ -279,7 +175,8 @@ class LoginPage(ctk.CTkFrame):
         self.overlay = ctk.CTkFrame(self, fg_color=tema.BG, corner_radius=0)
         ov_box = ctk.CTkFrame(self.overlay, fg_color="transparent")
         ov_box.place(relx=0.5, rely=0.44, anchor="center")
-        self._logo(ov_box, ukuran=52).grid(row=0, column=0, pady=(0, 16))
+        ctk.CTkLabel(ov_box, text="ClassHunt", text_color=JudulClassHunt.KUNING,
+                     font=ctk.CTkFont(size=34, weight="bold")).grid(row=0, column=0, pady=(0, 16))
         self.ov_nama = ctk.CTkLabel(
             ov_box, text="", font=ctk.CTkFont(size=24, weight="bold"),
             text_color=tema.BRIGHT,
@@ -295,21 +192,6 @@ class LoginPage(ctk.CTkFrame):
         self.ov_progres.grid(row=3, column=0, pady=(20, 0))
         self.ov_progres.set(0)
         # (overlay belum di-place; muncul saat login sukses)
-
-    # ---------- pembantu tampilan ----------
-    def _logo(self, parent, ukuran=30):
-        """Chip logo amber dengan kaca pembesar digambar langsung."""
-        cv = tk.Canvas(parent, width=ukuran, height=ukuran, highlightthickness=0,
-                       bd=0, bg=tema.BG)
-        cv.create_rectangle(0, 0, ukuran, ukuran, fill=tema.AMBER, width=0)
-        m = ukuran * 0.26
-        r = ukuran * 0.20
-        cv.create_oval(m, m, m + 2 * r, m + 2 * r, outline=tema.ON_WHITE, width=max(2, ukuran // 11))
-        hx = m + 2 * r * 0.71
-        hy = m + 2 * r * 0.71
-        cv.create_line(hx, hy, hx + ukuran * 0.22, hy + ukuran * 0.22,
-                       fill=tema.ON_WHITE, width=max(2, ukuran // 11), capstyle="round")
-        return cv
 
     # ---------- daftar pemain baru → simpan ke pemain.json ----------
     def _saat_ketik(self, event=None):
@@ -411,11 +293,15 @@ class LoginPage(ctk.CTkFrame):
         )
         self.ov_nama.configure(text=f"Selamat datang, {akun.nickname}")
         self.ov_tier.configure(text=f"{akun.rank_system} — membuka lobby…")
+        self._job_progres = self.after(240, self._mulai_overlay)
+
+    def _mulai_overlay(self):
+        self.animasi.berhenti()
         self.overlay.place(relx=0, rely=0, relwidth=1, relheight=1)
-        self.ov_progres.set(0)
         self._animasi_progres(0.0)
 
     def _animasi_progres(self, nilai: float):
+        self._job_progres = None
         self.ov_progres.set(min(nilai, 1.0))
         if nilai >= 1.0:
             self.overlay.place_forget()

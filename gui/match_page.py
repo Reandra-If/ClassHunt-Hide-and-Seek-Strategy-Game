@@ -1,9 +1,13 @@
+import math
+import re
 import tkinter as tk
 from collections import defaultdict
+from time import monotonic
 
 import customtkinter as ctk
 
 from gui import tema
+from gui.match_hud import AnimasiKejadian, KontrolPertandingan, StatusPertandingan
 from gui.tombol_musik import TombolMusik
 from models.enums import State
 
@@ -45,6 +49,8 @@ class MatchPage(ctk.CTkFrame):
         self.on_next_map = on_next_map
         self._after_id = None
         self._focus_id = None
+        self._animasi_id = None
+        self._waktu_tick = 0.0
         self._finalized = False
 
         self.grid_columnconfigure(0, weight=1)
@@ -61,16 +67,16 @@ class MatchPage(ctk.CTkFrame):
         self.role_banner = ctk.CTkLabel(header, font=ctk.CTkFont(size=13, weight="bold"),
                                         text_color=tema.AMBER)
         self.role_banner.grid(row=1, column=0, padx=16, pady=(2, 10), sticky="w")
-        self.timer_label = ctk.CTkLabel(header, font=ctk.CTkFont(size=12), text_color=tema.MUTED)
-        self.timer_label.grid(row=0, column=1, padx=16, pady=(12, 0), sticky="e")
+        self.status = StatusPertandingan(header)
+        self.status.grid(row=0, column=1, rowspan=2, padx=(8, 14), pady=8)
         self.skip_btn = ctk.CTkButton(header, text="Percepat ke Hasil", command=self._skip_to_end,
                                       height=34, corner_radius=17, fg_color="transparent",
                                       border_width=1, border_color=tema.BORDER,
                                       text_color=tema.MUTED, hover_color=tema.HOVER_PANEL)
-        self.skip_btn.grid(row=1, column=1, padx=16, pady=(0, 10), sticky="e")
+        self.skip_btn.grid(row=0, column=2, rowspan=2, padx=(0, 8 if musik is not None else 16), pady=8, sticky="e")
         if musik is not None:
             self.tombol_musik = TombolMusik(header, musik)
-            self.tombol_musik.grid(row=0, column=2, rowspan=2, padx=(0, 16), pady=10)
+            self.tombol_musik.grid(row=0, column=3, rowspan=2, padx=(0, 16), pady=8)
 
         content = ctk.CTkFrame(self, fg_color="transparent")
         content.grid(row=1, column=0, padx=20, pady=4, sticky="nsew")
@@ -98,27 +104,17 @@ class MatchPage(ctk.CTkFrame):
                            border_color=tema.BORDER_SOFT)
         hud.grid(row=0, column=1, sticky="nsew")
         hud.grid_columnconfigure(0, weight=1)
-        hud.grid_rowconfigure(4, weight=1)
-        self.kontrol_label = ctk.CTkLabel(hud, text="W A S D · Gerak", anchor="w",
-                                          font=ctk.CTkFont(size=14, weight="bold"),
-                                          text_color=tema.BRIGHT)
-        self.kontrol_label.grid(row=0, column=0, padx=12, pady=(10, 0), sticky="ew")
-        self.ability_label = ctk.CTkLabel(
-            hud, justify="left", anchor="w", font=ctk.CTkFont(size=12),
-            text_color=tema.MUTED,
-        )
-        self.ability_label.grid(row=1, column=0, padx=12, sticky="ew")
-        self.feedback_label = ctk.CTkLabel(hud, text="", justify="left", anchor="w", wraplength=290,
+        hud.grid_rowconfigure(3, weight=1)
+        self.kontrol = KontrolPertandingan(hud)
+        self.kontrol.grid(row=0, column=0, padx=10, pady=(10, 0), sticky="ew")
+        self.feedback_label = ctk.CTkLabel(hud, text="", justify="left", anchor="w", wraplength=286,
                                            font=ctk.CTkFont(size=12))
-        self.feedback_label.grid(row=2, column=0, padx=12, pady=2, sticky="ew")
+        self.feedback_label.grid(row=1, column=0, padx=12, pady=2, sticky="ew")
 
-        ctk.CTkLabel(hud, text="Log Pertandingan", font=ctk.CTkFont(size=14, weight="bold"),
-                     text_color=tema.BRIGHT).grid(
-            row=3, column=0, padx=12, pady=(4, 0), sticky="w",
-        )
-        self.log_box = ctk.CTkTextbox(hud, width=310, height=52, state="disabled", wrap="word",
-                                      font=ctk.CTkFont(family="Consolas", size=11))
-        self.log_box.grid(row=4, column=0, padx=12, pady=(4, 12), sticky="nsew")
+        ctk.CTkLabel(hud, text="Kejadian Pertandingan", font=ctk.CTkFont(size=14, weight="bold"),
+                     text_color=tema.BRIGHT).grid(row=2, column=0, padx=12, pady=(4, 2), sticky="w")
+        self.kejadian = AnimasiKejadian(hud)
+        self.kejadian.grid(row=3, column=0, padx=10, pady=(0, 10), sticky="nsew")
 
         footer = ctk.CTkFrame(self, corner_radius=16, border_width=1,
                               border_color=tema.BORDER_SOFT)
@@ -156,17 +152,19 @@ class MatchPage(ctk.CTkFrame):
         ctx = self.get_match_context()
         match = ctx["match"]
         self.session_label.configure(text=ctx["session_label"])
-        self.log_box.configure(state="normal")
-        self.log_box.delete("1.0", "end")
-        self.log_box.insert("end", "\n".join(match.logs) + "\n")
-        self.log_box.see("end")
-        self.log_box.configure(state="disabled")
-        self._update_status_bar(match)
+        self._waktu_tick = monotonic()
+        self.kontrol.reset()
+        self.kejadian.mulai(match, self._waktu_tick)
+        self._perbarui_peta(match)
+        self._animasi_id = self.after_idle(self._gambar_animasi)
         self._focus_id = self.after_idle(self._fokus_canvas)
         self._after_id = self.after(self.TICK_INTERVAL_MS, self._tick_loop)
 
     def on_hide(self):
         self._cancel_timer()
+        if self._animasi_id is not None:
+            self.after_cancel(self._animasi_id)
+            self._animasi_id = None
         if self._focus_id is not None:
             self.after_cancel(self._focus_id)
             self._focus_id = None
@@ -180,42 +178,47 @@ class MatchPage(ctk.CTkFrame):
         if self.winfo_ismapped():
             self.canvas.focus_set()
 
-    def append_log(self, line: str):
-        self.log_box.configure(state="normal")
-        self.log_box.insert("end", line + "\n")
-        self.log_box.see("end")
-        self.log_box.configure(state="disabled")
+    def catat_kejadian(self, baris: str):
+        self.kejadian.catat(baris)
+
+    def animasikan_tombol(self, tombol: str, diterima: bool):
+        self.kontrol.tekan(tombol, diterima)
 
     def show_feedback(self, berhasil: bool, pesan: str):
-        warna = tema.HIJAU if berhasil else tema.GELAP
-        self.feedback_label.configure(text=pesan, text_color=warna)
         if berhasil:
-            self._update_status_bar(self.get_match_context()["match"])
+            self.feedback_label.configure(text="")
+            self._perbarui_peta(self.get_match_context()["match"])
+        else:
+            pesan = re.sub(r" \(\d+ tick\)(?=\.$)", "", pesan)
+            self.feedback_label.configure(text=pesan, text_color=tema.DANGER)
 
-    def _update_status_bar(self, match):
-        selesai = sum(g.done for g in match.map.generators)
-        kabur = sum(s.state == State.ESCAPED for s in match.survivors)
-        self.timer_label.configure(
-            text=f"{match.time:03d} / {match.TIME_LIMIT} detik · Generator {selesai}/{len(match.map.generators)}"
-                 f" · Kabur {kabur}/{len(match.survivors)}"
-        )
+    def _gambar_animasi(self):
+        self._animasi_id = None
+        match = self.get_match_context()["match"]
+        if match is None:
+            return
+        kini = monotonic()
+        fase_tick = min(1, (kini - self._waktu_tick) * 1000 / self.TICK_INTERVAL_MS)
+        if match.winner is not None:
+            fase_tick = 0
+        self.status.gambar(match, kini, fase_tick)
+        self.kontrol.gambar(match, kini, fase_tick)
+        self.kejadian.gambar(match, kini)
+        pulsa = 0.7 + 0.3 * (1 + math.sin(kini * 6)) / 2
+        self.canvas.itemconfigure("generator_aktif", outline=tema.campur("#ffda7c", tema.PANEL, pulsa))
+        self.canvas.itemconfigure("pintu_terbuka", outline=tema.campur("#79e2a8", tema.PANEL, pulsa))
+        self._animasi_id = self.after(40, self._gambar_animasi)
+
+    def _perbarui_peta(self, match):
         pemain = match.controlled_player
-        detail = pemain.ROLE + " · " + pemain.name
+        detail = pemain.ROLE.title() + " · " + pemain.name
         if pemain is not match.hunter:
-            kondisi = {State.FREE: f"{pemain.hp} HP", State.IMPALED: f"Ditancap ({pemain.impale_timer} detik)",
+            kondisi = {State.FREE: f"{pemain.hp} HP", State.IMPALED: "Ditancap",
                        State.DEAD: "Tumbang", State.ESCAPED: "Sudah kabur"}
             detail += " · " + kondisi[pemain.state]
         if pemain.stunned_ticks:
-            detail += f" · Stun ({pemain.stunned_ticks} tick)"
-        if match.palang_ticks:
-            detail += f" · Pintu terkunci ({match.palang_ticks} tick)"
+            detail += " · Terkena stun"
         self.role_banner.configure(text=detail)
-        slot = [*zip("123", pemain.skills), *zip("QER", pemain.items)]
-        baris = [f"{key}   {aksi.name} · {'Siap' if aksi.ready else f'{aksi.remaining} tick'}"
-                 for key, aksi in slot]
-        if not pemain.items:
-            baris.append("Q E R   Tidak ada item untuk peran ini")
-        self.ability_label.configure(text="\n".join(baris))
         self._draw_map(match)
 
     def _draw_current_map(self):
@@ -341,7 +344,8 @@ class MatchPage(ctk.CTkFrame):
             warna = "#79e2a8" if gen.done else "#ffda7c"
             x1, y1, x2, y2 = kotak(gen.x, gen.y)
             canvas.create_rectangle(x1 + ukuran * 0.08, y1 + ukuran * 0.08, x2 - ukuran * 0.08, y2 - ukuran * 0.08,
-                                    fill="#111c2a", outline=warna, width=2)
+                                    fill="#111c2a", outline=warna, width=2,
+                                    tags=("generator_aktif",) if not gen.done else ())
             if gen.done:
                 canvas.create_line(x1 + ukuran * 0.26, y1 + ukuran * 0.46, x1 + ukuran * 0.43, y1 + ukuran * 0.64,
                                    x1 + ukuran * 0.76, y1 + ukuran * 0.26, fill=warna, width=3)
@@ -357,7 +361,9 @@ class MatchPage(ctk.CTkFrame):
         ex1, ey1, ex2, ey2 = kotak(*peta.exit_pos)
         warna_pintu = "#79e2a8" if match.pintu_terbuka else "#ff8c86"
         canvas.create_rectangle(ex1 + ukuran * 0.16, ey1 + ukuran * 0.08, ex2 - ukuran * 0.16, ey2 - ukuran * 0.08,
-                                fill="#16222e" if not match.pintu_terbuka else "#1f4a38", outline=warna_pintu, width=3)
+                                fill="#16222e" if not match.pintu_terbuka else "#1f4a38",
+                                outline=warna_pintu, width=3,
+                                tags=("pintu_terbuka",) if match.pintu_terbuka else ())
         canvas.create_oval(ex2 - ukuran * 0.38, (ey1 + ey2) / 2 - ukuran * 0.05,
                            ex2 - ukuran * 0.28, (ey1 + ey2) / 2 + ukuran * 0.05, fill=warna_pintu, width=0)
         for posisi in match.jebakan:
@@ -427,8 +433,10 @@ class MatchPage(ctk.CTkFrame):
                             canvas.create_oval(ex - r * 0.10, ey - r * 0.10, ex + r * 0.10, ey + r * 0.16,
                                                fill="#172333", width=0)
                 if p.state == State.IMPALED:
-                    canvas.create_text(cx, cy + r + ukuran * 0.20, text=str(p.impale_timer), fill="#e4b4f3",
-                                       font=("TkDefaultFont", max(7, int(ukuran * 0.30)), "bold"))
+                    jari = r + 4
+                    canvas.create_arc(cx - jari, cy - jari, cx + jari, cy + jari, start=90,
+                                      extent=min(359.9, 360 * p.impale_timer / p.IMPALE_SECONDS),
+                                      style="arc", outline="#e4b4f3", width=2)
             if pemain_user in pemain:
                 mx = (x1 + x2) / 2
                 canvas.create_polygon(mx - 5, y1 - 7, mx + 5, y1 - 7, mx, y1 - 1, fill=self.WARNA_KAMU, outline="")
@@ -441,7 +449,8 @@ class MatchPage(ctk.CTkFrame):
         if match is None:
             return
         match.step()
-        self._update_status_bar(match)
+        self._waktu_tick = monotonic()
+        self._perbarui_peta(match)
         if match.winner is None:
             self._after_id = self.after(self.TICK_INTERVAL_MS, self._tick_loop)
         else:
@@ -454,13 +463,14 @@ class MatchPage(ctk.CTkFrame):
             return
         while match.winner is None:
             match.step()
-        self._update_status_bar(match)
-        self._finish_match()
+        self._perbarui_peta(match)
+        self._finish_match(percepat=True)
 
-    def _finish_match(self):
+    def _finish_match(self, percepat=False):
         if self._finalized:
             return
         ctx = self.get_match_context()
+        self.kejadian.selesai(ctx["match"], monotonic(), percepat)
         try:
             ringkasan = self.on_match_finished(ctx["match"])
         except OSError as e:

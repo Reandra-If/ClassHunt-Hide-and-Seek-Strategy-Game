@@ -1,6 +1,9 @@
+import tkinter as tk
+
 import customtkinter as ctk
 
 from gui import tema
+from gui.gambar import muat_gambar
 from gui.tombol_musik import TombolMusik
 from models.item_models import Item, KatalogItem
 
@@ -85,10 +88,11 @@ class TokoPage(ctk.CTkFrame):
         kartu.grid(row=i, column=0, padx=6, pady=6, sticky="ew")
         kartu.grid_columnconfigure(1, weight=1)
 
-        # garis aksen warna peran di tepi kiri kartu
-        ctk.CTkFrame(kartu, width=6, corner_radius=3, fg_color=aksen).grid(
-            row=0, column=0, rowspan=4, padx=(10, 0), pady=12, sticky="ns",
-        )
+        ilustrasi = muat_gambar(kartu, nama.lower().replace(" ", "-"), skala=2)
+        pratinjau = tk.Label(kartu, image=ilustrasi, bd=0, bg=tema.PANEL_DEEP,
+                             highlightthickness=1, highlightbackground=aksen)
+        pratinjau.image = ilustrasi
+        pratinjau.grid(row=0, column=0, rowspan=4, padx=(14, 0), pady=12)
 
         judul = ctk.CTkFrame(kartu, fg_color="transparent")
         judul.grid(row=0, column=1, padx=(14, 8), pady=(12, 0), sticky="w")

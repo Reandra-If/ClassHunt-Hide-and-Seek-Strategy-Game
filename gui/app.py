@@ -235,7 +235,7 @@ class App(ctk.CTk):
         sesi_lama = user.sesi
         sesi = SessionManager.mulai_atau_lanjut(user)
         match = mm.process_queue(
-            verbose=True, on_log=match_page.append_log, must_include=self.room,
+            verbose=True, on_log=match_page.catat_kejadian, must_include=self.room,
             game_map=KatalogMap.buat(sesi.map_aktif), controlled_name=user.nickname,
             item_user=user.inventaris,
         )
@@ -275,18 +275,22 @@ class App(ctk.CTk):
         match = self.active_match
         if self.current_page != "match" or match is None or match.winner is not None:
             return None
+        halaman = self.frames["match"]
         key = event.keysym.upper()
         if key in ("W", "A", "S", "D"):
-            match.antre_gerak(key)
+            halaman.animasikan_tombol(key, match.antre_gerak(key))
+            return "break"
         elif key in ("1", "2", "3"):
-            self.frames["match"].show_feedback(*match.gunakan_skill(int(key) - 1))
+            hasil = match.gunakan_skill(int(key) - 1)
         elif key in ("Q", "E", "R"):
-            self.frames["match"].show_feedback(*match.gunakan_item(("Q", "E", "R").index(key)))
+            hasil = match.gunakan_item("QER".index(key))
         elif key == "M":
-            hidup = self.musik.toggle()
-            self.frames["match"].show_feedback(True, "Musik dinyalakan." if hidup else "Musik dimatikan.")
+            self.musik.toggle()  # teks tombol Musik ikut berubah lewat pendengar
+            return "break"
         else:
             return None
+        halaman.animasikan_tombol(key, hasil[0])
+        halaman.show_feedback(*hasil)
         return "break"
 
     def handle_next_map(self) -> tuple[bool, str]:

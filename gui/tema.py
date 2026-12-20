@@ -28,7 +28,7 @@ GELAP = ("#a22931", "#ff8c86")      # pasangan pesan gagal
 HIJAU = ("#1a6c40", "#54d18a")      # pasangan pesan sukses
 
 
-def _campur(depan: str, belakang: str, alpha: float) -> str:
+def campur(depan: str, belakang: str, alpha: float) -> str:
     """Campur dua warna hex; alpha=0 -> belakang, alpha=1 -> depan."""
     f = [int(depan[i:i + 2], 16) for i in (1, 3, 5)]
     b = [int(belakang[i:i + 2], 16) for i in (1, 3, 5)]
@@ -49,7 +49,7 @@ _DASAR_TIER = {
 def warna_tier(tier_name: str) -> tuple[str, str]:
     """Warna (teks, latar) lencana untuk nama tier, mis. 'GOLD'."""
     dasar = _DASAR_TIER.get(str(tier_name).upper(), MUTED)
-    return dasar, _campur(dasar, PANEL, 0.16)
+    return dasar, campur(dasar, PANEL, 0.16)
 
 
 def warna_aksen(nama: str) -> str:

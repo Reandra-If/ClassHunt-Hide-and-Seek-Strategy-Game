@@ -1483,3 +1483,338 @@
 [170s] [SKILL] Bob mengaktifkan Speed Boost selama 2 tick!
 [171s] [SKILL] Ivan menjadi transparan!
 [173s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Reandra (Hunter) mengaktifkan Dash!
+[002s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[002s] [SKILL] Charlie mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[005s] [SKILL] Nabil menyenter Reandra! Hunter ter-stun 2 tick.
+[005s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[020s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[024s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[030s] [SKILL] Reandra menjadi transparan!
+[031s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[032s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[032s] [SKILL] Diana mengaktifkan Speed Boost selama 3 tick!
+[035s] [SKILL] Charlie menyenter Reandra! Hunter ter-stun 2 tick.
+[035s] [SKILL] Diana menyenter Reandra! Hunter ter-stun 2 tick.
+[035s] [SKILL] Nabil menyenter Reandra! Hunter ter-stun 2 tick.
+[035s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[035s] [SKILL] Gina menyenter Reandra! Hunter ter-stun 2 tick.
+[044s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[048s] [SKILL] Diana mengaktifkan Speed Boost selama 2 tick!
+[048s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[050s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[051s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[060s] [SKILL] Diana menyenter Reandra! Hunter ter-stun 2 tick.
+[060s] [SKILL] Gina menyenter Reandra! Hunter ter-stun 2 tick.
+[063s] [SKILL] Diana mengaktifkan Speed Boost selama 2 tick!
+[063s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[064s] [SKILL] Reandra meng-stun survivor dalam radius 3!
+[070s] [SKILL] Reandra menjadi transparan!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[003s] [SKILL] Diana menyenter Nabil! Hunter ter-stun 2 tick.
+[003s] [SKILL] Diana mengaktifkan Speed Boost selama 3 tick!
+[005s] [SKILL] Nabil menjadi transparan!
+[006s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[015s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[016s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[016s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[017s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[017s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[020s] [SKILL] Diana mengaktifkan Speed Boost selama 2 tick!
+[026s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[031s] [SKILL] Diana menyenter Nabil! Hunter ter-stun 2 tick.
+[031s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[031s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[035s] [SKILL] Diana mengaktifkan Speed Boost selama 2 tick!
+[042s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[042s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[046s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[046s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[046s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[051s] [SKILL] Diana mengaktifkan Speed Boost selama 2 tick!
+[057s] [SKILL] Diana menyenter Nabil! Hunter ter-stun 2 tick.
+[061s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[061s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[066s] [SKILL] Diana mengaktifkan Speed Boost selama 2 tick!
+[066s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[070s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[070s] [SKILL] Charlie mengaktifkan Speed Boost selama 3 tick!
+[071s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[071s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[076s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[076s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[078s] [SKILL] Nabil menjadi transparan!
+[083s] [SKILL] Diana menyenter Nabil! Hunter ter-stun 2 tick.
+[083s] [SKILL] Diana mengaktifkan Speed Boost selama 2 tick!
+[085s] [SKILL] Charlie mengaktifkan Speed Boost selama 3 tick!
+[086s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[091s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[091s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[003s] [SKILL] Nabil menjadi transparan!
+[004s] [SKILL] Hana mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[005s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[008s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[009s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[009s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[019s] [SKILL] Charlie mengaktifkan Speed Boost selama 3 tick!
+[019s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[020s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[023s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[023s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[023s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[025s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[026s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[034s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[034s] [SKILL] Charlie mengaktifkan Speed Boost selama 3 tick!
+[034s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[034s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[035s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[038s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[046s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[050s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[050s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[053s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[053s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[055s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[055s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[059s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[059s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[061s] [SKILL] Nabil menjadi transparan!
+[065s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[066s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[070s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[071s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[074s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[078s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[080s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[080s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[084s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[085s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[086s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[086s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[088s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[092s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[097s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[100s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[101s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[105s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[002s] [SKILL] Gina mengaktifkan Speed Boost selama 3 tick!
+[002s] [SKILL] Nabil menjadi transparan!
+[003s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[007s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[013s] [SKILL] Hana mengaktifkan Speed Boost selama 3 tick!
+[013s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[014s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[017s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[023s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[028s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[030s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[030s] [SKILL] Charlie mengaktifkan Speed Boost selama 3 tick!
+[030s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[030s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[032s] [SKILL] Nabil menjadi transparan!
+[040s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[040s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[043s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[043s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[045s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[045s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[046s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[055s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[055s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[055s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[058s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[060s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[060s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[065s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[067s] [SKILL] Nabil menjadi transparan!
+[068s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[072s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[072s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[073s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[075s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[077s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[080s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[080s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[087s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[088s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[092s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[092s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[092s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[094s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[098s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[102s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[105s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[105s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[107s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[107s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[107s] [SKILL] Nabil menjadi transparan!
+[108s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[117s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[117s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[121s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[122s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[122s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[123s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[128s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[132s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[132s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[137s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[137s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[140s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[142s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[143s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[147s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[148s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[150s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[154s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[155s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[156s] [SKILL] Nabil menjadi transparan!
+[162s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[163s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[163s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[167s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[168s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[169s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[170s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[171s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[175s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[177s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[182s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[184s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[185s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[188s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[191s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[195s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[195s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[195s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[199s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[200s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[200s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[201s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[202s] [SKILL] Nabil menjadi transparan!
+[211s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[215s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[219s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[219s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[220s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[220s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[220s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[220s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[225s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[230s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[231s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[235s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[235s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[239s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[245s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[245s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[250s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[251s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[252s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[253s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[254s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[255s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[258s] [SKILL] Nabil menjadi transparan!
+[262s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[265s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[267s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[269s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[270s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[270s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[273s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[278s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[280s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[282s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[284s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[286s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[287s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[293s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[297s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[297s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[300s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[302s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[303s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[303s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[303s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[305s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[307s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[312s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[313s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[317s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[325s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[325s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[327s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[327s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[328s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[328s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[330s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[332s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[332s] [SKILL] Nabil menjadi transparan!
+[334s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[340s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[342s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[347s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[349s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[351s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[353s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[353s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[353s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[355s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[355s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[357s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[357s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[362s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[365s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[370s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[372s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[377s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[377s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[380s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+[382s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[382s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[385s] [SKILL] Nabil menjadi transparan!
+[387s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[394s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[394s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[394s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[395s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[395s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[398s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[402s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[408s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[409s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[411s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[411s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[412s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[417s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[418s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[422s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[423s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[424s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[425s] [SKILL] Nabil menjadi transparan!
+[426s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[427s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[432s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[433s] [SKILL] Hana menyenter Nabil! Hunter ter-stun 2 tick.
+[436s] [SKILL] Gina menyenter Nabil! Hunter ter-stun 2 tick.
+[438s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[441s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[442s] [SKILL] Charlie mengaktifkan Speed Boost selama 2 tick!
+[442s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[447s] [SKILL] Gina mengaktifkan Speed Boost selama 2 tick!
+[448s] [SKILL] Charlie menyenter Nabil! Hunter ter-stun 2 tick.
+[448s] [SKILL] Reandra menyenter Nabil! Hunter ter-stun 2 tick.
+[456s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[457s] [SKILL] Hana mengaktifkan Speed Boost selama 2 tick!
+[457s] [SKILL] Nabil menjadi transparan!
+[458s] [SKILL] Nabil meng-stun survivor dalam radius 3!
+[462s] [SKILL] Nabil (Hunter) mengaktifkan Dash!

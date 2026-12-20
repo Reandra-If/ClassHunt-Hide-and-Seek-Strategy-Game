@@ -43,3 +43,11 @@
 [ROLE] Undian hunter dari 6 kandidat [Putri, Reandra, Diana, Charlie, Nabil, Gina]: Nabil terpilih sebagai Hunter (0/10).
 === SESI PENENTUAN ROLE ===
 [ROLE] Undian hunter dari 6 kandidat [Putri, Reandra, Diana, Charlie, Nabil, Gina]: Charlie terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Charlie, Diana, Reandra, Nabil, Gina]: Reandra terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Charlie, Diana, Reandra, Nabil, Gina]: Nabil terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Charlie, Reandra, Nabil, Gina, Hana]: Nabil terpilih sebagai Hunter (1/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Charlie, Reandra, Nabil, Gina, Hana]: Nabil terpilih sebagai Hunter (2/10).

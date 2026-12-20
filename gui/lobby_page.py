@@ -1,6 +1,9 @@
+import tkinter as tk
+
 import customtkinter as ctk
 
 from gui import tema
+from gui.gambar import muat_gambar
 from gui.tombol_musik import TombolMusik
 from models.enums import RankTier
 from models.matching_models import HUNTER_WINDOW, MAX_HUNTER, Room
@@ -13,15 +16,6 @@ def _tier_range_text(room) -> str:
     low = RankTier(room.lowest_rank_level).name
     high = RankTier(room.highest_rank_level).name
     return low if low == high else f"{low}–{high}"
-
-
-def _avatar(parent, ukuran=30):
-    """Lingkaran avatar dengan inisial; label dikembalikan agar teksnya bisa diganti."""
-    return ctk.CTkLabel(
-        parent, text="", width=ukuran, height=ukuran, corner_radius=ukuran // 2,
-        fg_color=tema.ACCENT_DIM, text_color=tema.BRIGHT,
-        font=ctk.CTkFont(size=ukuran // 2 - 2, weight="bold"),
-    )
 
 
 class LobbyPage(ctk.CTkFrame):
@@ -43,9 +37,15 @@ class LobbyPage(ctk.CTkFrame):
         self.on_start_search = on_start_search
         self.on_logout = on_logout
 
-        self._option_to_nickname: dict[str, str] = {}
+        self._kandidat = {}
+        self._potret = {
+            (peran, ukuran): muat_gambar(self, peran, 192 // ukuran)
+            for peran in ("survivor", "hunter")
+            for ukuran in (32, 48)
+        }
+        self._potret_kosong = tk.PhotoImage(master=self, width=32, height=32)
         self.slot_labels: list[ctk.CTkLabel] = []
-        self.slot_avas: list[ctk.CTkLabel] = []
+        self.slot_avas: list[tk.Label] = []
         self.slot_badges: list[ctk.CTkLabel] = []
         self.kick_buttons: list[ctk.CTkButton | None] = []
 
@@ -58,7 +58,7 @@ class LobbyPage(ctk.CTkFrame):
         top_bar.grid(row=0, column=0, padx=20, pady=(18, 10), sticky="ew")
         top_bar.grid_columnconfigure(1, weight=1)
 
-        self.profile_ava = _avatar(top_bar, 34)
+        self.profile_ava = tk.Label(top_bar, bd=0, bg=tema.PANEL_DEEP, highlightthickness=1)
         self.profile_ava.grid(row=0, column=0, rowspan=2, padx=(14, 10), pady=12)
 
         self.profile_title = ctk.CTkLabel(
@@ -125,8 +125,9 @@ class LobbyPage(ctk.CTkFrame):
             slot_box.grid(row=idx + 2, column=0, padx=16, pady=4, sticky="ew")
             slot_box.grid_columnconfigure(1, weight=1)
 
-            ava = _avatar(slot_box, 30)
-            ava.grid(row=0, column=0, padx=(10, 8), pady=10)
+            ava = tk.Label(slot_box, image=self._potret_kosong, bd=0, bg=tema.PANEL_DEEP,
+                           highlightthickness=1, highlightbackground=tema.BORDER_SOFT)
+            ava.grid(row=0, column=0, padx=(10, 8), pady=8)
             self.slot_avas.append(ava)
 
             lbl = ctk.CTkLabel(
@@ -174,10 +175,17 @@ class LobbyPage(ctk.CTkFrame):
         )
         invite_desc.grid(row=1, column=0, padx=16, pady=(0, 12), sticky="w")
 
+        pilihan = ctk.CTkFrame(side_panel, fg_color="transparent")
+        pilihan.grid(row=2, column=0, padx=16, pady=(0, 10), sticky="ew")
+        pilihan.grid_columnconfigure(1, weight=1)
+        self.friend_ava = tk.Label(pilihan, image=self._potret_kosong, bd=0,
+                                   bg=tema.PANEL_DEEP, highlightthickness=1)
+        self.friend_ava.grid(row=0, column=0, padx=(0, 8))
         self.friend_menu = ctk.CTkOptionMenu(
-            side_panel, values=["(Tidak ada pemain tersedia)"], height=38,
+            pilihan, values=["(Tidak ada pemain tersedia)"], height=38,
+            command=self._tampilkan_kandidat,
         )
-        self.friend_menu.grid(row=2, column=0, padx=16, pady=(0, 10), sticky="ew")
+        self.friend_menu.grid(row=0, column=1, sticky="ew")
 
         self.add_friend_btn = ctk.CTkButton(
             side_panel, text="Tambah ke Room", height=38,
@@ -222,7 +230,7 @@ class LobbyPage(ctk.CTkFrame):
             return
 
         fg, bg = tema.warna_tier(user.rank_system.tier.name)
-        self.profile_ava.configure(text=user.nickname[0].upper())
+        self._tampilkan_avatar(self.profile_ava, user, 48)
         self.profile_title.configure(text=f"Pemain: {user.nickname}")
         self.profile_badge.configure(text=user.rank_system.tier.name, text_color=fg, fg_color=bg)
         self.profile_detail.configure(
@@ -262,7 +270,7 @@ class LobbyPage(ctk.CTkFrame):
                 m = members[idx]
                 fg_m, bg_m = tema.warna_tier(m.rank_system.tier.name)
                 role_tag = " [HOST]" if idx == 0 else " [PARTY]"
-                self.slot_avas[idx].configure(text=m.nickname[0].upper())
+                self._tampilkan_avatar(self.slot_avas[idx], m)
                 self.slot_labels[idx].configure(
                     text=f"Slot {idx + 1}:{role_tag} {m.nickname} — "
                          f"({m.rank_system.stars}/10 poin · H: {m.hunter_count()}/{MAX_HUNTER})",
@@ -274,7 +282,7 @@ class LobbyPage(ctk.CTkFrame):
                 if idx > 0 and self.kick_buttons[idx] is not None:
                     self.kick_buttons[idx].grid()
             else:
-                self.slot_avas[idx].configure(text="")
+                self._tampilkan_avatar(self.slot_avas[idx], None)
                 self.slot_labels[idx].configure(
                     text=f"Slot {idx + 1}: (Kosong — diisi saat matchmaking)",
                     text_color=tema.FAINT,
@@ -283,30 +291,42 @@ class LobbyPage(ctk.CTkFrame):
                 if idx > 0 and self.kick_buttons[idx] is not None:
                     self.kick_buttons[idx].grid_remove()
 
-        self._option_to_nickname.clear()
+        self._kandidat.clear()
         if candidates and len(members) < Room.MAX_SLOTS:
             options = []
             for p in candidates:
                 status_rank = "Cocok" if room.can_accept(p) else "Selisih >1"
                 label = f"{p.nickname} — {p.rank_system} [{status_rank}]"
-                self._option_to_nickname[label] = p.nickname
+                self._kandidat[label] = p
                 options.append(label)
             self.friend_menu.configure(values=options, state="normal")
             self.friend_menu.set(options[0])
+            self._tampilkan_kandidat(options[0])
             self.add_friend_btn.configure(state="normal")
         else:
             empty_label = "(Room sudah penuh)" if len(members) >= Room.MAX_SLOTS else "(Tidak ada pemain lain)"
             self.friend_menu.configure(values=[empty_label], state="disabled")
             self.friend_menu.set(empty_label)
+            self._tampilkan_kandidat(empty_label)
             self.add_friend_btn.configure(state="disabled")
+
+    def _tampilkan_avatar(self, widget, pemain, ukuran=32):
+        if pemain is None:
+            widget.configure(image=self._potret_kosong, highlightbackground=tema.BORDER_SOFT)
+            return
+        peran = "hunter" if pemain.recent_roles[-1:] == ["H"] else "survivor"
+        warna = tema.DANGER if peran == "hunter" else tema.ACCENT
+        widget.configure(image=self._potret[peran, ukuran], highlightbackground=warna)
+
+    def _tampilkan_kandidat(self, pilihan):
+        self._tampilkan_avatar(self.friend_ava, self._kandidat.get(pilihan))
 
     # ---------- aksi ----------
     def _handle_add_friend(self):
-        selected_label = self.friend_menu.get()
-        nickname = self._option_to_nickname.get(selected_label)
-        if not nickname:
+        pemain = self._kandidat.get(self.friend_menu.get())
+        if pemain is None:
             return
-        ok, message = self.on_add_friend(nickname)
+        ok, message = self.on_add_friend(pemain.nickname)
         self.status_label.configure(text=message, text_color=tema.OK if ok else tema.DANGER)
         self.refresh()
 
