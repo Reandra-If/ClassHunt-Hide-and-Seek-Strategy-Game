@@ -65,4 +65,7 @@
 [ROLE] Undian hunter dari 5 kandidat [Putri, Hana Mahendra, Kirana Kusuma, Vino Kusuma, Naila Kusuma]: Naila Kusuma terpilih sebagai Hunter (0/10).
 === SESI PENENTUAN ROLE ===
 [ROLE] Nabil dilewati dari undian hunter (3/10)
-[ROLE] Undian hunter dari 5 kandidat [Putri, Laras Ramadhan, Sinta Ramadhan, Vino Kusuma, Utami Kusuma]: Vino Kusuma terpilih sebagai Hunter (0/10).
+[ROLE] Undian hunter dari 5 kandidat [Putri, Fajar Permana, Putri Ramadhan, Citra Ramadhan, Zahra Permana]: Putri terpilih sebagai Hunter (1/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Nabil dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 5 kandidat [Putri, Yoga Permana, Omar Ramadhan, Taufik Ramadhan, Eka Ramadhan]: Eka Ramadhan terpilih sebagai Hunter (0/10).

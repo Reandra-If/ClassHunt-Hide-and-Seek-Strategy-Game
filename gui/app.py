@@ -282,11 +282,14 @@ class App(ctk.CTk):
         halaman = self.frames["match"]
         key = event.keysym.upper()
         if key in ("W", "A", "S", "D"):
+            self.musik.klik()
             halaman.animasikan_tombol(key, match.antre_gerak(key))
             return "break"
         elif key in ("1", "2", "3"):
+            self.musik.klik()
             hasil = match.gunakan_skill(int(key) - 1)
         elif key in ("Q", "E", "R"):
+            self.musik.klik()
             hasil = match.gunakan_item("QER".index(key))
         elif key == "M":
             self.musik.klik()

@@ -17,4 +17,5 @@ match_id,map,hunter,pemenang,durasi_detik,survivor_kabur,session_id,map_index
 16,Ruang Kelas Utama,Putri,SURVIVOR,143,4,2,3
 17,Perpustakaan Sekolah,Fajar Mahendra,SURVIVOR,86,3,3,1
 18,Laboratorium Komputer,Naila Kusuma,SURVIVOR,85,3,3,2
-19,Lapangan & Koridor,Vino Kusuma,HUNTER,454,0,3,3
+19,Ruang Kelas Utama,Putri,HUNTER,389,0,1,1
+20,Perpustakaan Sekolah,Eka Ramadhan,HUNTER,220,0,1,2

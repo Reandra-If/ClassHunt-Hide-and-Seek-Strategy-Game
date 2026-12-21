@@ -7,7 +7,6 @@ from tkinter import font as tkfont
 import customtkinter as ctk
 
 from gui import tema
-from gui.pesan import tampilkan_pesan
 from gui.auth_dialogs import DialogRegistrasi, DialogResetPassword, popup_password_salah
 from gui.tombol_musik import TombolMusik
 
@@ -205,7 +204,7 @@ class LoginPage(ctk.CTkFrame):
         self.nickname_entry.delete(0, "end")
         self.nickname_entry.insert(0, username)
         self.password_entry.delete(0, "end")
-        tampilkan_pesan(self.error_label, "")
+        self.error_label.configure(text="")
         self.password_entry.focus_set()
 
     def _buka_daftar(self):
@@ -232,7 +231,7 @@ class LoginPage(ctk.CTkFrame):
         self.nickname_entry.delete(0, "end")
         self.password_entry.delete(0, "end")
         self.nickname_entry.configure(border_color=self.BORDER_BIASA)
-        tampilkan_pesan(self.error_label, "")
+        self.error_label.configure(text="")
         self.animasi.pasang()
         self.nickname_entry.focus_set()
 
@@ -257,20 +256,20 @@ class LoginPage(ctk.CTkFrame):
         ok, pesan = self.on_login(nickname, password)
         if not ok:
             self.nickname_entry.configure(border_color=self.BORDER_SALAH)
-            tampilkan_pesan(self.error_label, pesan)
+            self.error_label.configure(text=pesan)
             self.animasi.naik_energi()
             if pesan == "Password salah.":
                 popup_password_salah(self.winfo_toplevel(), nickname, self._buka_reset)
             return
 
         # sukses → partikel meledak + overlay selamat datang, lalu masuk lobby
-        tampilkan_pesan(self.error_label, "")
+        self.error_label.configure(text="")
         self._sukses_masuk(nickname)
 
     def _sukses_masuk(self, nickname: str):
         self._masuk = True
         self.nickname_entry.configure(border_color=self.BORDER_BIASA)
-        tampilkan_pesan(self.error_label, "")
+        self.error_label.configure(text="")
         self.focus_set()
         self.animasi.ledakan()
 

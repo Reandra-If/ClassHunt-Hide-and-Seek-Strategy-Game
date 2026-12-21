@@ -2081,177 +2081,219 @@
 [081s] [SKILL] Vino Kusuma mengaktifkan Speed Boost selama 2 tick!
 [082s] [SKILL] Hana Mahendra menyenter Naila Kusuma! Hunter ter-stun 2 tick.
 === SESI PENGGUNAAN SKILL ===
-[001s] [SKILL] Vino Kusuma (Hunter) mengaktifkan Dash!
-[002s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
-[002s] [SKILL] Vino Kusuma menjadi transparan!
-[003s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[007s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[013s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 3 tick!
-[013s] [SKILL] Vino Kusuma (Hunter) mengaktifkan Dash!
-[014s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[018s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[023s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[028s] [SKILL] Vino Kusuma (Hunter) mengaktifkan Dash!
-[030s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[030s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 3 tick!
-[030s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[030s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 3 tick!
-[043s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[043s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[044s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[044s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[045s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[045s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 3 tick!
-[046s] [SKILL] Vino Kusuma menjadi transparan!
-[047s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[055s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[056s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[058s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[059s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[060s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[060s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 3 tick!
-[067s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[071s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[072s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[073s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[074s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[075s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[075s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[080s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[085s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[087s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[088s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[090s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[090s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[093s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[096s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[097s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[103s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[105s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[105s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[107s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[111s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[111s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[113s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[118s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[120s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[121s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[122s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[126s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[127s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[131s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[133s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[135s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[136s] [SKILL] Vino Kusuma menjadi transparan!
-[141s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[141s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[142s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[146s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[147s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[148s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[150s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[150s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[156s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[163s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[163s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[165s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[165s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[166s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[168s] [SKILL] Vino Kusuma menjadi transparan!
-[170s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[174s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[174s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[178s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[178s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[181s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[181s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[183s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[190s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[194s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[194s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[194s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[196s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[198s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[199s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[199s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[206s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[209s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[209s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[210s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[215s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[216s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[219s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[224s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[224s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[224s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[224s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[230s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[231s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[231s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[233s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[239s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[239s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[244s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[246s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[248s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[249s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[249s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[251s] [SKILL] Vino Kusuma menjadi transparan!
-[252s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[256s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[256s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[259s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[261s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[264s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[269s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[271s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[271s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[272s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[274s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[276s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[280s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[285s] [SKILL] Vino Kusuma menjadi transparan!
-[286s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[288s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[288s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[290s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[291s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[292s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[303s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[305s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[305s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[305s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[305s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[305s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[306s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[312s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[315s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[318s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[320s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[320s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[321s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[330s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[330s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[330s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[332s] [SKILL] Vino Kusuma menjadi transparan!
-[333s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[333s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[336s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[337s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[340s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[342s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[351s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[352s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[353s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[353s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[356s] [SKILL] Nabil menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[359s] [SKILL] Sinta Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[364s] [SKILL] Laras Ramadhan menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[364s] [SKILL] Laras Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[366s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
-[367s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
-[373s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
-[375s] [SKILL] Utami Kusuma menyenter Vino Kusuma! Hunter ter-stun 2 tick.
-[376s] [SKILL] Sinta Ramadhan mengaktifkan Speed Boost selama 2 tick!
-[383s] [SKILL] Vino Kusuma (Hunter) mengaktifkan Dash!
-[393s] [SKILL] Vino Kusuma meng-stun survivor dalam radius 3!
+[001s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[002s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[002s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 3 tick!
+[002s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[002s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[005s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[005s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 3 tick!
+[017s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 3 tick!
+[020s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[024s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[028s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[031s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[032s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[032s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 3 tick!
+[032s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[032s] [SKILL] Putri menjadi transparan!
+[035s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[037s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[037s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[044s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[047s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[048s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[048s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[050s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[051s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[053s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[063s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[064s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[066s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[068s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[068s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[068s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[068s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[070s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[072s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[074s] [SKILL] Putri menjadi transparan!
+[078s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[079s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[083s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[083s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[084s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[093s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[098s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[100s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[100s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[101s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[102s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[102s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[104s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[105s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[113s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[115s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[118s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[120s] [SKILL] Putri menjadi transparan!
+[124s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[126s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[126s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[127s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[128s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[130s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[135s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[138s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[141s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[143s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[143s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[143s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[145s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[152s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[155s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[156s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[157s] [SKILL] Putri menjadi transparan!
+[158s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[162s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[162s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[163s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[166s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[171s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[177s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[178s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[178s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[186s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[187s] [SKILL] Putri menjadi transparan!
+[188s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[192s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[196s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[196s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[196s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[198s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[198s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[202s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[203s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[206s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[211s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[211s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[215s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[220s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[220s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[220s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[221s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[223s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[225s] [SKILL] Putri menjadi transparan!
+[226s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[226s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[227s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[231s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[232s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[235s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[242s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[242s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[242s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[245s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[246s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[249s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[250s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[251s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[252s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[257s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[257s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[257s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[260s] [SKILL] Putri menjadi transparan!
+[266s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[267s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[270s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[271s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[272s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[272s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[273s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[274s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[277s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[281s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[282s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[287s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[293s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[294s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[295s] [SKILL] Fajar Permana menyenter Putri! Hunter ter-stun 2 tick.
+[296s] [SKILL] Putri Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[296s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[298s] [SKILL] Putri menjadi transparan!
+[299s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[303s] [SKILL] Citra Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[307s] [SKILL] Citra Ramadhan menyenter Putri! Hunter ter-stun 2 tick.
+[308s] [SKILL] Putri Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[310s] [SKILL] Zahra Permana mengaktifkan Speed Boost selama 2 tick!
+[315s] [SKILL] Zahra Permana menyenter Putri! Hunter ter-stun 2 tick.
+[317s] [SKILL] Fajar Permana mengaktifkan Speed Boost selama 2 tick!
+[319s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[320s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Eka Ramadhan (Hunter) mengaktifkan Dash!
+[003s] [SKILL] Omar Ramadhan mengaktifkan Speed Boost selama 3 tick!
+[003s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 3 tick!
+[003s] [SKILL] Eka Ramadhan menjadi transparan!
+[004s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Eka Ramadhan meng-stun survivor dalam radius 3!
+[008s] [SKILL] Putri menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[008s] [SKILL] Taufik Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[014s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[016s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 3 tick!
+[018s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[021s] [SKILL] Eka Ramadhan (Hunter) mengaktifkan Dash!
+[022s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[022s] [SKILL] Yoga Permana menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[024s] [SKILL] Eka Ramadhan meng-stun survivor dalam radius 3!
+[031s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 3 tick!
+[033s] [SKILL] Taufik Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[033s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[034s] [SKILL] Putri menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[037s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[044s] [SKILL] Eka Ramadhan meng-stun survivor dalam radius 3!
+[048s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[048s] [SKILL] Yoga Permana menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[048s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 3 tick!
+[052s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[058s] [SKILL] Taufik Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[059s] [SKILL] Putri menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[063s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[063s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 3 tick!
+[064s] [SKILL] Eka Ramadhan meng-stun survivor dalam radius 3!
+[073s] [SKILL] Yoga Permana menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[076s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[078s] [SKILL] Omar Ramadhan mengaktifkan Speed Boost selama 3 tick!
+[078s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[078s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 2 tick!
+[080s] [SKILL] Omar Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[083s] [SKILL] Taufik Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[084s] [SKILL] Putri menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[086s] [SKILL] Eka Ramadhan meng-stun survivor dalam radius 3!
+[093s] [SKILL] Omar Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[093s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[093s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 2 tick!
+[095s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[099s] [SKILL] Yoga Permana menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[105s] [SKILL] Omar Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[107s] [SKILL] Eka Ramadhan meng-stun survivor dalam radius 3!
+[111s] [SKILL] Putri menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[111s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[111s] [SKILL] Taufik Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[111s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[111s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 2 tick!
+[113s] [SKILL] Omar Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[124s] [SKILL] Yoga Permana menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[126s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[126s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[126s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 2 tick!
+[127s] [SKILL] Eka Ramadhan meng-stun survivor dalam radius 3!
+[133s] [SKILL] Omar Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[133s] [SKILL] Omar Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[136s] [SKILL] Putri menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[136s] [SKILL] Taufik Ramadhan menyenter Eka Ramadhan! Hunter ter-stun 2 tick.
+[138s] [SKILL] Eka Ramadhan menjadi transparan!
+[141s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[141s] [SKILL] Taufik Ramadhan mengaktifkan Speed Boost selama 2 tick!
+[141s] [SKILL] Yoga Permana mengaktifkan Speed Boost selama 2 tick!
+[147s] [SKILL] Eka Ramadhan meng-stun survivor dalam radius 3!
+[151s] [SKILL] Eka Ramadhan (Hunter) mengaktifkan Dash!

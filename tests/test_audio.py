@@ -153,10 +153,6 @@ class TestMusikDiGUI(bagian1.DataSementara):
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertTrue(app.handle_start_search()[0])
         self.assertEqual(pemutar.log[-1][:2], ("putar", "game_theme.wav"))
-        pemutar.log.clear()
-        for tombol in "wasd123qer":
-            app.handle_key_press(SimpleNamespace(keysym=tombol))
-        self.assertNotIn(("efek", "klik.wav"), pemutar.log)  # tombol permainan senyap
         self.assertEqual(app.handle_key_press(SimpleNamespace(keysym="m")), "break")
         self.assertEqual(pemutar.log[-1], ("henti",))
         self.assertIn(("efek", "klik.wav"), pemutar.log)
