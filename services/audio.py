@@ -1,4 +1,4 @@
-"""Musik latar ClassHunt: lagu tema lobby dan pertandingan, diputar berulang.
+"""Audio ClassHunt: lagu tema login, lobby, dan pertandingan, serta efek suara tombol (butuh pygame).
 
 Pemutar dipilih otomatis: pygame (volume + fade) -> winsound (hanya Windows, tanpa volume) -> diam.
 Bila tidak ada pemutar yang bisa dipakai, game tetap jalan normal tanpa suara dan tanpa error.
@@ -11,7 +11,11 @@ from pathlib import Path
 FOLDER_MUSIK = Path(__file__).resolve().parent.parent / "assets" / "musik"
 
 
+EFEK_KLIK = "klik.wav"
+VOLUME_EFEK = 0.7
+
 LAGU = {
+    "login": ("login_theme.wav", 1.0),
     "lobby": ("lobby_theme.wav", 1.0),
     "game": ("game_theme.wav", 0.85),
 }
@@ -27,6 +31,9 @@ class _PemutarKosong:
         self.alasan = alasan
 
     def putar(self, path, volume):
+        pass
+
+    def efek(self, path, volume):
         pass
 
     def henti(self):
@@ -49,6 +56,14 @@ class _PemutarPygame:
 
         self._mixer = pygame.mixer
         self._mixer.init()
+        self._efek = {}
+
+    def efek(self, path, volume):
+        suara = self._efek.get(path)
+        if suara is None:
+            suara = self._efek[path] = self._mixer.Sound(str(path))
+        suara.set_volume(volume)
+        suara.play()
 
     def putar(self, path, volume):
         self._mixer.music.load(str(path))
@@ -76,6 +91,9 @@ class _PemutarWinsound:
 
     def putar(self, path, volume):
         self._ws.PlaySound(str(path), self._ws.SND_FILENAME | self._ws.SND_ASYNC | self._ws.SND_LOOP)
+
+    def efek(self, path, volume):
+        pass  # winsound hanya bisa satu suara; efek akan memutus musik
 
     def henti(self):
         self._ws.PlaySound(None, self._ws.SND_PURGE)
@@ -147,6 +165,13 @@ class PengelolaMusik:
             self._lagu_berbunyi = nama
         except Exception:
             self._lagu_berbunyi = None  
+
+    def klik(self):
+        """Bunyi tombol. Tetap terdengar walau musik dimatikan; CLASSHUNT_MUSIK=off mematikan semuanya."""
+        try:
+            self.pemutar.efek(self.folder / EFEK_KLIK, VOLUME_EFEK)
+        except Exception:
+            pass
 
     def _hentikan_bunyi(self):
         if self._lagu_berbunyi is not None:

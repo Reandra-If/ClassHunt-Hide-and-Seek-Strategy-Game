@@ -2047,3 +2047,36 @@
 [084s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
 [085s] [SKILL] Laras Mahendra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
 [085s] [SKILL] Laras Mahendra mengaktifkan Speed Boost selama 2 tick!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Naila Kusuma (Hunter) mengaktifkan Dash!
+[003s] [SKILL] Naila Kusuma menjadi transparan!
+[004s] [SKILL] Vino Kusuma mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Naila Kusuma meng-stun survivor dalam radius 3!
+[013s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[013s] [SKILL] Vino Kusuma menyenter Naila Kusuma! Hunter ter-stun 2 tick.
+[019s] [SKILL] Hana Mahendra mengaktifkan Speed Boost selama 3 tick!
+[019s] [SKILL] Vino Kusuma mengaktifkan Speed Boost selama 2 tick!
+[024s] [SKILL] Nabil menyenter Naila Kusuma! Hunter ter-stun 2 tick.
+[024s] [SKILL] Hana Mahendra menyenter Naila Kusuma! Hunter ter-stun 2 tick.
+[027s] [SKILL] Naila Kusuma meng-stun survivor dalam radius 3!
+[031s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[034s] [SKILL] Hana Mahendra mengaktifkan Speed Boost selama 3 tick!
+[034s] [SKILL] Vino Kusuma mengaktifkan Speed Boost selama 2 tick!
+[035s] [SKILL] Naila Kusuma menjadi transparan!
+[040s] [SKILL] Vino Kusuma menyenter Naila Kusuma! Hunter ter-stun 2 tick.
+[047s] [SKILL] Naila Kusuma meng-stun survivor dalam radius 3!
+[050s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[051s] [SKILL] Nabil menyenter Naila Kusuma! Hunter ter-stun 2 tick.
+[051s] [SKILL] Vino Kusuma mengaktifkan Speed Boost selama 2 tick!
+[056s] [SKILL] Hana Mahendra mengaktifkan Speed Boost selama 2 tick!
+[057s] [SKILL] Hana Mahendra menyenter Naila Kusuma! Hunter ter-stun 2 tick.
+[065s] [SKILL] Kirana Kusuma mengaktifkan Speed Boost selama 3 tick!
+[065s] [SKILL] Vino Kusuma menyenter Naila Kusuma! Hunter ter-stun 2 tick.
+[066s] [SKILL] Vino Kusuma mengaktifkan Speed Boost selama 2 tick!
+[067s] [SKILL] Kirana Kusuma menyenter Naila Kusuma! Hunter ter-stun 2 tick.
+[069s] [SKILL] Naila Kusuma meng-stun survivor dalam radius 3!
+[070s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[073s] [SKILL] Hana Mahendra mengaktifkan Speed Boost selama 2 tick!
+[081s] [SKILL] Kirana Kusuma mengaktifkan Speed Boost selama 2 tick!
+[081s] [SKILL] Vino Kusuma mengaktifkan Speed Boost selama 2 tick!
+[082s] [SKILL] Hana Mahendra menyenter Naila Kusuma! Hunter ter-stun 2 tick.

@@ -19,11 +19,12 @@ from gui.login_page import LoginPage
 from gui.lobby_page import LobbyPage
 from gui.match_page import MatchPage
 from gui.popup_antrean import PopupAntrean
+from gui.suara_tombol import pasang_suara_tombol
 from gui.toko_page import TokoPage
 
 
-# lagu yang diputar di tiap halaman; halaman yang tidak tercantum (login) tanpa musik
-MUSIK_HALAMAN = {"lobby": "lobby", "toko": "lobby", "match": "game"}
+# lagu yang diputar di tiap halaman
+MUSIK_HALAMAN = {"login": "login", "lobby": "lobby", "toko": "lobby", "match": "game"}
 
 
 class App(ctk.CTk):
@@ -68,6 +69,7 @@ class App(ctk.CTk):
             get_akun=lambda: self.all_players,
             on_enter_lobby=lambda: self.show_frame("lobby"),
             auth_service=self.auth,
+            musik=self.musik,
         )
         self.frames["lobby"] = LobbyPage(
             self,
@@ -104,6 +106,7 @@ class App(ctk.CTk):
         self.popup_antrean = PopupAntrean(self)
 
         self.bind("<KeyPress>", self.handle_key_press)
+        pasang_suara_tombol(self, self.musik)
         self.show_frame("login")
 
     def show_frame(self, name: str):
@@ -279,13 +282,17 @@ class App(ctk.CTk):
         halaman = self.frames["match"]
         key = event.keysym.upper()
         if key in ("W", "A", "S", "D"):
+            self.musik.klik()
             halaman.animasikan_tombol(key, match.antre_gerak(key))
             return "break"
         elif key in ("1", "2", "3"):
+            self.musik.klik()
             hasil = match.gunakan_skill(int(key) - 1)
         elif key in ("Q", "E", "R"):
+            self.musik.klik()
             hasil = match.gunakan_item("QER".index(key))
         elif key == "M":
+            self.musik.klik()
             self.musik.toggle()  # teks tombol Musik ikut berubah lewat pendengar
             return "break"
         else:

@@ -8,6 +8,7 @@ import customtkinter as ctk
 
 from gui import tema
 from gui.auth_dialogs import DialogRegistrasi, DialogResetPassword, popup_password_salah
+from gui.tombol_musik import TombolMusik
 
 
 class JudulClassHunt(tk.Canvas):
@@ -93,12 +94,13 @@ class LoginPage(ctk.CTkFrame):
     BORDER_SALAH = "#E74C3C"
     # warna dasar entry & tombol biru datang dari tema_classhunt.json
 
-    def __init__(self, master, on_login, get_akun, on_enter_lobby, auth_service):
+    def __init__(self, master, on_login, get_akun, on_enter_lobby, auth_service, musik=None):
         super().__init__(master, fg_color="transparent")
         self.on_login = on_login
         self.get_akun = get_akun
         self.on_enter_lobby = on_enter_lobby
         self.auth = auth_service
+        self.musik = musik
         self._masuk = False
         self._job_progres = None
 
@@ -130,7 +132,7 @@ class LoginPage(ctk.CTkFrame):
             corner_radius=16, font=ctk.CTkFont(size=15),
         )
         self.nickname_entry.grid(row=4, column=0, pady=(28, 0), padx=60)
-        self.nickname_entry.bind("<Return>", self._handle_submit)
+        self.nickname_entry.bind("<Return>", self._saat_enter)
         self.nickname_entry.bind("<KeyRelease>", self._saat_ketik)
         self.nickname_entry.bind("<FocusIn>",
                                  lambda _e: self.nickname_entry.configure(border_color=tema.ACCENT))
@@ -141,7 +143,7 @@ class LoginPage(ctk.CTkFrame):
             corner_radius=16, font=ctk.CTkFont(size=15),
         )
         self.password_entry.grid(row=5, column=0, pady=(10, 0), padx=60)
-        self.password_entry.bind("<Return>", self._handle_submit)
+        self.password_entry.bind("<Return>", self._saat_enter)
 
         self.login_btn = ctk.CTkButton(
             kolom, text="Masuk ke Lobby", width=460, height=52, corner_radius=16,
@@ -167,6 +169,10 @@ class LoginPage(ctk.CTkFrame):
             anchor="w", wraplength=460, justify="left",
         )
         self.error_label.grid(row=7, column=0, padx=60, pady=(8, 0), sticky="ew")
+
+        if musik is not None:
+            self.tombol_musik = TombolMusik(self, musik)
+            self.tombol_musik.place(relx=1.0, x=-16, y=16, anchor="ne")
 
         # ---------- overlay transisi setelah login sukses ----------
         self.overlay = ctk.CTkFrame(self, fg_color=tema.BG, corner_radius=0)
@@ -236,6 +242,11 @@ class LoginPage(ctk.CTkFrame):
     def destroy(self):
         self.on_hide()
         super().destroy()
+
+    def _saat_enter(self, event=None):
+        if self.musik is not None and not self._masuk:
+            self.musik.klik()
+        self._handle_submit()
 
     def _handle_submit(self, event=None):
         if self._masuk:

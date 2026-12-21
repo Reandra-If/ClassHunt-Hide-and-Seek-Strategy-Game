@@ -24,6 +24,9 @@ class PemutarPalsu:
     def putar(self, path, volume):
         self.log.append(("putar", path.name, round(volume, 3)))
 
+    def efek(self, path, volume):
+        self.log.append(("efek", path.name))
+
     def henti(self):
         self.log.append(("henti",))
 
@@ -127,7 +130,17 @@ class TestMusikDiGUI(bagian1.DataSementara):
         pemutar = PemutarPalsu()
         app = App(musik=PengelolaMusik(pemutar))
         self.addCleanup(app.destroy)
-        self.assertEqual(pemutar.log, [])  # halaman login tanpa musik
+        self.assertEqual(pemutar.log, [("putar", "login_theme.wav", 0.5)])
+        app.update()
+        tombol = app.frames["login"].login_btn
+        tombol._canvas.event_generate("<ButtonPress-1>")
+        self.assertEqual(pemutar.log[-1], ("efek", "klik.wav"))
+        tombol.configure(state="disabled")
+        jumlah = len(pemutar.log)
+        tombol._canvas.event_generate("<ButtonPress-1>")
+        self.assertEqual(len(pemutar.log), jumlah)  # tombol mati tidak berbunyi
+        tombol.configure(state="normal")
+        pemutar.log.clear()
         self.assertTrue(app.handle_login("Putri", "ClassHunt1*")[0])
         for p in app.all_players:
             p.rank_system = RankSystem(RankTier.SILVER, 5)
@@ -142,6 +155,7 @@ class TestMusikDiGUI(bagian1.DataSementara):
         self.assertEqual(pemutar.log[-1][:2], ("putar", "game_theme.wav"))
         self.assertEqual(app.handle_key_press(SimpleNamespace(keysym="m")), "break")
         self.assertEqual(pemutar.log[-1], ("henti",))
+        self.assertIn(("efek", "klik.wav"), pemutar.log)
         self.assertEqual(app.frames["match"].tombol_musik.cget("text"), "Musik: Mati")
         app.handle_key_press(SimpleNamespace(keysym="m"))
         self.assertEqual(pemutar.log[-1][:2], ("putar", "game_theme.wav"))
@@ -150,7 +164,7 @@ class TestMusikDiGUI(bagian1.DataSementara):
         app.frames["lobby"].tombol_musik.invoke()
         self.assertEqual(pemutar.log[-1], ("henti",))
         app.show_frame("login")
-        self.assertEqual(pemutar.log[-1], ("henti",))
+        self.assertEqual(pemutar.log[-1], ("henti",))  # tetap diam saat musik dimatikan
 
 
 if __name__ == "__main__":

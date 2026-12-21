@@ -1,8 +1,8 @@
 {
   "host": {
     "nickname": "Putri",
-    "tier": "GOLD",
-    "stars": 8,
+    "tier": "PLATINUM",
+    "stars": 0,
     "riwayat_role": [
       "S",
       "S",
@@ -10,16 +10,17 @@
       "S",
       "S",
       "H",
+      "S",
       "S"
     ],
-    "koin": 1090,
-    "xp": 1920,
-    "total_menang": 4,
+    "koin": 1430,
+    "xp": 2260,
+    "total_menang": 5,
     "total_kalah": 3,
     "riwayat_map": {
       "Ruang Kelas Utama": 2,
       "Perpustakaan Sekolah": 2,
-      "Laboratorium Komputer": 1,
+      "Laboratorium Komputer": 2,
       "Lapangan & Koridor": 1,
       "Kantin & Taman Belakang": 1
     },
@@ -46,9 +47,17 @@
           "poin_rank": 3,
           "koin": 160,
           "xp": 160
+        },
+        {
+          "nama": "Laboratorium Komputer",
+          "peran": "SURVIVOR",
+          "menang": true,
+          "poin_rank": 2,
+          "koin": 340,
+          "xp": 340
         }
       ],
-      "indeks": 1
+      "indeks": 2
     },
     "item": {
       "Sarung Tangan Besi": 0,
@@ -182,8 +191,8 @@
     },
     {
       "nickname": "Nabil",
-      "tier": "PLATINUM",
-      "stars": 8,
+      "tier": "DIAMOND",
+      "stars": 1,
       "riwayat_role": [
         "S",
         "H",
@@ -191,16 +200,17 @@
         "H",
         "S",
         "S",
+        "S",
         "S"
       ],
-      "koin": 4000,
-      "xp": 4030,
-      "total_menang": 4,
+      "koin": 4260,
+      "xp": 4290,
+      "total_menang": 5,
       "total_kalah": 3,
       "riwayat_map": {
         "Ruang Kelas Utama": 2,
         "Perpustakaan Sekolah": 2,
-        "Laboratorium Komputer": 1,
+        "Laboratorium Komputer": 2,
         "Lapangan & Koridor": 1,
         "Kantin & Taman Belakang": 1
       },
@@ -1881,14 +1891,18 @@
     },
     {
       "nickname": "Kirana Kusuma",
-      "tier": "GOLD",
-      "stars": 7,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "PLATINUM",
+      "stars": 0,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 330,
+      "xp": 230,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Laboratorium Komputer": 1
+      },
       "sesi": null,
       "item": {},
       "email": "kirana.kusuma@classhunt.local",
@@ -1926,14 +1940,18 @@
     },
     {
       "nickname": "Naila Kusuma",
-      "tier": "GOLD",
-      "stars": 0,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
+      "tier": "SILVER",
+      "stars": 9,
+      "riwayat_role": [
+        "H"
+      ],
+      "koin": 425,
+      "xp": 335,
       "total_menang": 0,
-      "total_kalah": 0,
-      "riwayat_map": {},
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Laboratorium Komputer": 1
+      },
       "sesi": null,
       "item": {},
       "email": "naila.kusuma@classhunt.local",
@@ -2058,14 +2076,18 @@
     },
     {
       "nickname": "Vino Kusuma",
-      "tier": "GOLD",
-      "stars": 8,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "PLATINUM",
+      "stars": 1,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 390,
+      "xp": 290,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Laboratorium Komputer": 1
+      },
       "sesi": null,
       "item": {},
       "email": "vino.kusuma@classhunt.local",
@@ -2227,14 +2249,18 @@
     },
     {
       "nickname": "Hana Mahendra",
-      "tier": "GOLD",
-      "stars": 9,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "PLATINUM",
+      "stars": 2,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 340,
+      "xp": 240,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Laboratorium Komputer": 1
+      },
       "sesi": null,
       "item": {},
       "email": "hana.mahendra@classhunt.local",

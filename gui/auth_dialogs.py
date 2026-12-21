@@ -115,7 +115,7 @@ def popup_password_salah(
         win.destroy()
         parent.after(10, lambda: on_klik_reset(username_awal))
 
-    link_reset.bind("<Button-1>", buka_reset)
+    link_reset.bind("<ButtonRelease-1>", buka_reset)  # beraksi saat dilepas agar bunyi klik sempat diputar
     link_reset.bind("<Enter>", lambda _e: link_reset.configure(text_color=WARNA_LINK_HOVER))
     link_reset.bind("<Leave>", lambda _e: link_reset.configure(text_color=WARNA_LINK_BIRU))
 

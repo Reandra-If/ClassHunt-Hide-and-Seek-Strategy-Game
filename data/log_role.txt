@@ -60,3 +60,6 @@
 === SESI PENENTUAN ROLE ===
 [ROLE] Nabil dilewati dari undian hunter (3/10)
 [ROLE] Undian hunter dari 5 kandidat [Putri, Reandra, Laras Mahendra, Fajar Mahendra, Raka Mahendra]: Fajar Mahendra terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Nabil dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 5 kandidat [Putri, Hana Mahendra, Kirana Kusuma, Vino Kusuma, Naila Kusuma]: Naila Kusuma terpilih sebagai Hunter (0/10).

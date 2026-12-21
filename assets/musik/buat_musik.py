@@ -252,6 +252,53 @@ def game():
     simpan("game_theme.wav", L.selesai(), 0.55)
 
 
+# ---------------------------------------------------------------- login
+def login():
+    """Lagu layar judul: ceria dan memantul (F mayor, 120 BPM)."""
+    L = Lagu(120, 16)
+    akor = {"F": (65, 69, 72), "C": (64, 67, 72), "Dm": (65, 69, 74), "Bb": (65, 70, 74)}
+    akar = {"F": 41, "C": 36, "Dm": 38, "Bb": 34}
+    urutan = ["F", "C", "Dm", "Bb", "F", "C", "Bb", "C"] * 2
+    melodi = [
+        [(0, 81, .5), (.5, 84, .5), (1, 89, 1), (2, 84, .5), (2.5, 81, .5), (3, 84, 1)],
+        [(0, 79, .5), (.5, 84, .5), (1, 88, 1), (2, 86, .5), (2.5, 84, .5), (3, 79, 1)],
+        [(0, 81, .5), (.5, 86, .5), (1, 89, .5), (1.5, 86, .5), (2, 81, 1), (3, 86, 1)],
+        [(0, 82, 1), (1, 86, .5), (1.5, 84, .5), (2, 82, 1), (3, 77, 1)],
+        [(0, 81, .5), (.5, 81, .5), (1, 84, 1), (2, 89, 1.5), (3.5, 86, .5)],
+        [(0, 88, 1), (1, 84, .5), (1.5, 79, .5), (2, 84, 2)],
+        [(0, 86, .5), (.5, 84, .5), (1, 82, 1), (2, 86, 1), (3, 89, 1)],
+        [(0, 88, 1), (1, 86, 1), (2, 84, 1.5)],
+    ]
+    for b, nama in enumerate(urutan):
+        nada = akor[nama]
+        for i in range(4):
+            L.taruh(bass(akar[nama] + (7 if i % 2 else 0), 0.6 * L.beat), b, i, 0.45)
+            for c in nada:  # petikan di ketukan lemah
+                L.taruh(pluck(c, 0.4 * L.beat), b, i + 0.5, 0.11)
+        for beat, midi, dur in melodi[b % 8]:
+            L.taruh(lead(midi, dur * L.beat * 0.85), b, beat, 0.24)
+            if b >= 8:  # putaran kedua: lonceng satu oktaf di atas
+                L.taruh(pluck(midi + 12, 0.5 * L.beat), b, beat, 0.08)
+        L.taruh(kick(), b, 0, 0.45)
+        L.taruh(kick(), b, 2, 0.4)
+        L.taruh(snare(), b, 1, 0.18)
+        L.taruh(snare(), b, 3, 0.18)
+        for i in range(8):
+            L.taruh(hat(panjang=0.03), b, i * 0.5, 0.11 if i % 2 else 0.05)
+    simpan("login_theme.wav", L.selesai(), 0.60)
+
+
+def klik():
+    """Bunyi "pop" pendek untuk tombol."""
+    n = int(0.09 * SR)
+    t = np.arange(n) / SR
+    f = 520 + 700 * np.minimum(1, t / 0.035)
+    sinyal = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 45) * adsr(n, 0.002, 0.01, 1.0, 0.02)
+    simpan("klik.wav", sinyal, 0.70)
+
+
 if __name__ == "__main__":
     lobby()
     game()
+    login()
+    klik()
