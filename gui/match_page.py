@@ -225,12 +225,6 @@ class MatchPage(ctk.CTkFrame):
     def animasikan_tombol(self, tombol: str, diterima: bool):
         self.kontrol.tekan(tombol, diterima)
 
-    def animasikan_tombol(self, tombol: str, diterima: bool):
-        self.kontrol.tekan(tombol, diterima)
-        if diterima and self.musik is not None and tombol.upper() not in ("W", "A", "S", "D", "UP", "DOWN", "LEFT", "RIGHT"):
-            self.musik.interact()
-
-
     def show_feedback(self, berhasil: bool, pesan: str):
         if berhasil:
             tampilkan_pesan(self.feedback_label, "")

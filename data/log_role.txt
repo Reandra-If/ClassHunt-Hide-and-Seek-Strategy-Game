@@ -65,7 +65,24 @@
 [ROLE] Undian hunter dari 5 kandidat [Putri, Hana Mahendra, Kirana Kusuma, Vino Kusuma, Naila Kusuma]: Naila Kusuma terpilih sebagai Hunter (0/10).
 === SESI PENENTUAN ROLE ===
 [ROLE] Nabil dilewati dari undian hunter (3/10)
-[ROLE] Undian hunter dari 5 kandidat [Putri, Fajar Permana, Putri Ramadhan, Citra Ramadhan, Zahra Permana]: Putri terpilih sebagai Hunter (1/10).
+[ROLE] Undian hunter dari 5 kandidat [Putri, Laras Ramadhan, Sinta Ramadhan, Vino Kusuma, Utami Kusuma]: Vino Kusuma terpilih sebagai Hunter (0/10).
 === SESI PENENTUAN ROLE ===
-[ROLE] Nabil dilewati dari undian hunter (3/10)
-[ROLE] Undian hunter dari 5 kandidat [Putri, Yoga Permana, Omar Ramadhan, Taufik Ramadhan, Eka Ramadhan]: Eka Ramadhan terpilih sebagai Hunter (0/10).
+[ROLE] Undian hunter dari 6 kandidat [marama, Omar Pratama, Qori Saputra, Sinta Pratama, Raka Saputra, Aditya Pratama]: Raka Saputra terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [marama, Vino Saputra, Galih Pratama, Ilham Pratama, Sinta Saputra, Utami Saputra]: Utami Saputra terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [marama, Zahra Pratama, Hana Pratama, Eka Pratama, Utami Pratama, Putri Pratama]: Zahra Pratama terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [marama, Bima Pratama, Ilham Saputra, Galih Saputra, Naila Saputra, Wulan Pratama]: Galih Saputra terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [marama, Zahra Pratama, Aditya Saputra, Naila Pratama, Kirana Pratama, Laras Saputra]: Aditya Saputra terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [marama, Hana Pratama, Omar Pratama, Naila Saputra, Mahesa Pratama, Eka Saputra]: Omar Pratama terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Reandra, Bima Kusuma, Daffa Mahendra, Galih Mahendra, Putri Mahendra]: Daffa Mahendra terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Reandra, Qori Kusuma, Yoga Kusuma, Citra Mahendra, Sinta Kusuma]: Qori Kusuma terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Reandra, Mahesa Kusuma, Ivan, Taufik Kusuma, Bima Mahendra]: Putri terpilih sebagai Hunter (1/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Undian hunter dari 6 kandidat [Putri, Ivan, Ilham Kusuma, Galih Kusuma, Wulan Kusuma, Galih Mahendra]: Wulan Kusuma terpilih sebagai Hunter (0/10).

@@ -5,6 +5,8 @@ import customtkinter as ctk
 from gui import tema
 from gui.auth_dialogs import DialogUbahPassword, WidgetCariUndang
 from gui.gambar import muat_gambar
+from gui.pesan import tampilkan_pesan
+from gui.peta_mini import PratinjauSesi
 from gui.tombol_musik import TombolMusik
 from models.enums import RankTier
 from models.matching_models import HUNTER_WINDOW, MAX_HUNTER, Room
@@ -201,16 +203,18 @@ class LobbyPage(ctk.CTkFrame):
         self.session_label = ctk.CTkLabel(side_panel, text="", justify="left", anchor="w",
                                           text_color=tema.MUTED, font=ctk.CTkFont(size=12))
         self.session_label.grid(row=6, column=0, padx=16, pady=(0, 8), sticky="ew")
+        self.pratinjau = PratinjauSesi(side_panel)
+        self.pratinjau.grid(row=7, column=0, padx=16, sticky="ew")
         self.items_label = ctk.CTkLabel(side_panel, text="", justify="left", anchor="w",
                                         wraplength=320, text_color=tema.MUTED,
                                         font=ctk.CTkFont(size=12))
-        self.items_label.grid(row=7, column=0, padx=16, pady=(0, 16), sticky="ew")
+        self.items_label.grid(row=8, column=0, padx=16, pady=(4, 12), sticky="ew")
 
     # ---------- siklus halaman ----------
     def on_show(self):
-        self.status_label.configure(text="")
+        tampilkan_pesan(self.status_label, "")
         self.cari_undang.entry_username.delete(0, "end")
-        self.cari_undang.lbl_status.configure(text="")
+        tampilkan_pesan(self.cari_undang.lbl_status, "")
         self.refresh()
 
     def refresh(self):
@@ -234,13 +238,8 @@ class LobbyPage(ctk.CTkFrame):
             )
         )
         sesi = state["session"]
-        maps = [
-            f"{i + 1}. {nama}" + (
-                "  · aktif" if i == sesi.indeks else "  · selesai" if i < sesi.indeks else ""
-            )
-            for i, nama in enumerate(sesi.maps)
-        ]
-        self.session_label.configure(text="\n".join([f"Session #{sesi.nomor}", *maps]))
+        self.session_label.configure(text=f"Session #{sesi.nomor}")
+        self.pratinjau.tampilkan(sesi.maps, sesi.indeks)
         inventaris = ", ".join(f"{nama} (Lv. {level})" for nama, level in user.inventaris.items())
         self.items_label.configure(text=f"Item dimiliki\n{inventaris or 'Belum ada'}")
         self.search_btn.configure(text="Lanjutkan Session" if sesi.indeks else "Cari Match (6 Pemain)")
@@ -253,9 +252,9 @@ class LobbyPage(ctk.CTkFrame):
             )
         )
         if room.is_rank_valid():
-            self.room_rule_label.configure(text=RULE_TEXT, text_color=tema.MUTED)
+            tampilkan_pesan(self.room_rule_label, RULE_TEXT, "info")
         else:
-            self.room_rule_label.configure(text=WARN_TEXT, text_color=tema.DANGER)
+            tampilkan_pesan(self.room_rule_label, WARN_TEXT)
 
         for idx in range(Room.MAX_SLOTS):
             if idx < len(members):
@@ -308,13 +307,10 @@ class LobbyPage(ctk.CTkFrame):
         if room and 0 < slot_idx < len(room.members):
             target = room.members[slot_idx]
             self.on_remove_friend(target.nickname)
-            self.status_label.configure(
-                text=f"{target.nickname} dikeluarkan dari room.",
-                text_color=tema.MUTED,
-            )
+            tampilkan_pesan(self.status_label, f"{target.nickname} dikeluarkan dari room.", "info")
             self.refresh()
 
     def _handle_search(self):
         ok, message = self.on_start_search()
         if not ok:
-            self.status_label.configure(text=message, text_color=tema.DANGER)
+            tampilkan_pesan(self.status_label, message)

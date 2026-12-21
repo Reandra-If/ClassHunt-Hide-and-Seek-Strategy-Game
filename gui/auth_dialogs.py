@@ -4,6 +4,8 @@ from typing import Any, Callable
 
 import customtkinter as ctk
 
+from gui.pesan import tampilkan_pesan
+
 from services.auth_service import (
     AuthError,
     AuthService,
@@ -70,6 +72,9 @@ def popup_pesan(parent: Any, judul: str, pesan: str, warna_judul: str = WARNA_TE
     win = _buat_modal(parent, judul, 380, 175)
     kotak = ctk.CTkFrame(win, fg_color=WARNA_KARTU, corner_radius=12)
     kotak.pack(fill="both", expand=True, padx=16, pady=16)
+    if warna_judul == WARNA_ERROR:
+        kotak.configure(border_width=2, border_color=WARNA_ERROR)
+        judul = f"✖  {judul}"
 
     ctk.CTkLabel(
         kotak, text=judul, text_color=warna_judul, font=ctk.CTkFont(size=15, weight="bold")
@@ -87,12 +92,13 @@ def popup_password_salah(
 ) -> None:
     """Popup saat login gagal karena password salah, dengan link biru 'Reset Password'."""
     win = _buat_modal(parent, "Password Salah", 410, 200)
-    kotak = ctk.CTkFrame(win, fg_color=WARNA_KARTU, corner_radius=12)
+    kotak = ctk.CTkFrame(win, fg_color=WARNA_KARTU, corner_radius=12,
+                         border_width=2, border_color=WARNA_ERROR)
     kotak.pack(fill="both", expand=True, padx=16, pady=16)
 
     ctk.CTkLabel(
         kotak,
-        text="Password yang Anda masukkan salah.",
+        text="✖  Password yang Anda masukkan salah.",
         text_color=WARNA_ERROR,
         font=ctk.CTkFont(size=14, weight="bold"),
     ).pack(pady=(18, 10), padx=16)
@@ -141,7 +147,7 @@ class DialogRegistrasi(ctk.CTkToplevel):
             self.transient(parent)
         except Exception:
             pass
-        _tengah_di_parent(self, parent, 440, 580)
+        _tengah_di_parent(self, parent, 440, 620)
         self.after(20, lambda: _kunci_fokus(self))
 
         kotak = ctk.CTkFrame(self, fg_color=WARNA_KARTU, corner_radius=12)
@@ -201,14 +207,14 @@ class DialogRegistrasi(ctk.CTkToplevel):
                 self.ent_konfirmasi.get(),
             )
         except UsernameSudahDigunakanError as exc:
-            self.lbl_error.configure(text="")
+            tampilkan_pesan(self.lbl_error, "")
             popup_pesan(self, "Username Sudah Digunakan", str(exc), warna_judul=WARNA_ERROR)
             return
         except AuthError as exc:
-            self.lbl_error.configure(text=str(exc))
+            tampilkan_pesan(self.lbl_error, str(exc))
             return
         except Exception as exc:
-            self.lbl_error.configure(text=f"Gagal menyimpan akun: {exc}")
+            tampilkan_pesan(self.lbl_error, f"Gagal menyimpan akun: {exc}")
             return
 
         parent_ref = self.parent_win
@@ -243,7 +249,7 @@ class DialogResetPassword(ctk.CTkToplevel):
             self.transient(parent)
         except Exception:
             pass
-        _tengah_di_parent(self, parent, 430, 355)
+        _tengah_di_parent(self, parent, 430, 400)
         self.after(20, lambda: _kunci_fokus(self))
 
         self.kotak = ctk.CTkFrame(self, fg_color=WARNA_KARTU, corner_radius=12)
@@ -289,7 +295,7 @@ class DialogResetPassword(ctk.CTkToplevel):
         try:
             self.auth.cek_reset_password(uname, email)
         except AuthError as exc:
-            self.lbl_error.configure(text=str(exc))
+            tampilkan_pesan(self.lbl_error, str(exc))
             return
 
         self._username_terverifikasi = uname
@@ -298,7 +304,7 @@ class DialogResetPassword(ctk.CTkToplevel):
 
     def _tampilkan_tahap_password_baru(self) -> None:
         self._bersihkan_kotak()
-        _tengah_di_parent(self, self.parent_win, 430, 390)
+        _tengah_di_parent(self, self.parent_win, 430, 450)
 
         ctk.CTkLabel(
             self.kotak, text="Buat Password Baru", text_color=WARNA_TEKS,
@@ -345,10 +351,10 @@ class DialogResetPassword(ctk.CTkToplevel):
                 self.ent_konfirmasi.get(),
             )
         except AuthError as exc:
-            self.lbl_error.configure(text=str(exc))
+            tampilkan_pesan(self.lbl_error, str(exc))
             return
         except Exception as exc:
-            self.lbl_error.configure(text=f"Gagal menyimpan password: {exc}")
+            tampilkan_pesan(self.lbl_error, f"Gagal menyimpan password: {exc}")
             return
 
         parent_ref = self.parent_win
@@ -381,7 +387,7 @@ class DialogUbahPassword(ctk.CTkToplevel):
             self.transient(parent)
         except Exception:
             pass
-        _tengah_di_parent(self, parent, 430, 420)
+        _tengah_di_parent(self, parent, 430, 470)
         self.after(20, lambda: _kunci_fokus(self))
 
         kotak = ctk.CTkFrame(self, fg_color=WARNA_KARTU, corner_radius=12)
@@ -430,10 +436,10 @@ class DialogUbahPassword(ctk.CTkToplevel):
                 self.ent_konfirmasi.get(),
             )
         except AuthError as exc:
-            self.lbl_error.configure(text=str(exc))
+            tampilkan_pesan(self.lbl_error, str(exc))
             return
         except Exception as exc:
-            self.lbl_error.configure(text=f"Gagal menyimpan password: {exc}")
+            tampilkan_pesan(self.lbl_error, f"Gagal menyimpan password: {exc}")
             return
 
         parent_ref = self.parent_win
@@ -469,16 +475,15 @@ class WidgetCariUndang(ctk.CTkFrame):
         ctk.CTkButton(baris, text="Undang", width=95, command=self._tangani_undang).pack(side="right")
 
         self.lbl_status = ctk.CTkLabel(
-            self, text="", text_color=WARNA_SUBTEKS, font=ctk.CTkFont(size=11), anchor="w"
+            self, text="", text_color=WARNA_SUBTEKS, font=ctk.CTkFont(size=12), anchor="w",
+            justify="left", wraplength=320,
         )
         self.lbl_status.pack(fill="x", pady=(4, 0))
 
     def _tangani_undang(self) -> None:
         query = self.entry_username.get().strip()
         if not query:
-            self.lbl_status.configure(
-                text="Masukkan username teman terlebih dahulu.", text_color=WARNA_ERROR
-            )
+            tampilkan_pesan(self.lbl_status, "Masukkan username teman terlebih dahulu.")
             return
 
         akun = self.auth.cari_pemain_persis(query)
@@ -487,10 +492,10 @@ class WidgetCariUndang(ctk.CTkFrame):
                 pesan = "Username tidak ditemukan (perhatikan huruf besar/kecil)."
             else:
                 pesan = "Username tidak ditemukan."
-            self.lbl_status.configure(text=pesan, text_color=WARNA_ERROR)
+            tampilkan_pesan(self.lbl_status, pesan)
             return
 
         ok, pesan = self.on_undang(query)
-        self.lbl_status.configure(text=pesan, text_color=WARNA_SUKSES if ok else WARNA_ERROR)
+        tampilkan_pesan(self.lbl_status, pesan, "sukses" if ok else "salah")
         if ok:
             self.entry_username.delete(0, "end")
