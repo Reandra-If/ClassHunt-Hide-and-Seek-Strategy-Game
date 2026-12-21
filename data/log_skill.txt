@@ -1818,3 +1818,232 @@
 [457s] [SKILL] Nabil menjadi transparan!
 [458s] [SKILL] Nabil meng-stun survivor dalam radius 3!
 [462s] [SKILL] Nabil (Hunter) mengaktifkan Dash!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Eka Kusuma (Hunter) mengaktifkan Dash!
+[002s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[003s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[006s] [SKILL] Eka Kusuma menjadi transparan!
+[007s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[010s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[011s] [SKILL] Reandra menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[017s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 3 tick!
+[018s] [SKILL] Taufik Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[025s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[025s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 3 tick!
+[026s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[027s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[030s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[034s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[036s] [SKILL] Reandra menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[040s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[040s] [SKILL] Utami Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[040s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 3 tick!
+[041s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[043s] [SKILL] Taufik Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[047s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[054s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[055s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[055s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[055s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 3 tick!
+[056s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[061s] [SKILL] Reandra menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[064s] [SKILL] Eka Kusuma menjadi transparan!
+[067s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[074s] [SKILL] Eka Kusuma (Hunter) mengaktifkan Dash!
+[076s] [SKILL] Taufik Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[076s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[076s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[076s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[076s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 3 tick!
+[083s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[084s] [SKILL] Utami Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[086s] [SKILL] Reandra menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[088s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[092s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[092s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[092s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[092s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
+[096s] [SKILL] Eka Kusuma menjadi transparan!
+[103s] [SKILL] Taufik Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[107s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[107s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[107s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[109s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[109s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
+[110s] [SKILL] Utami Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[111s] [SKILL] Reandra menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[113s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[122s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[126s] [SKILL] Eka Kusuma (Hunter) mengaktifkan Dash!
+[127s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[127s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[127s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
+[133s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[137s] [SKILL] Taufik Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[137s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[137s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[138s] [SKILL] Utami Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[140s] [SKILL] Reandra menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[142s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[142s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[142s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
+[145s] [SKILL] Eka Kusuma (Hunter) mengaktifkan Dash!
+[152s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[153s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[157s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[157s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[157s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
+[162s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[163s] [SKILL] Utami Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[165s] [SKILL] Taufik Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[165s] [SKILL] Reandra menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[167s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[172s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[172s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[172s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
+[173s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[182s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[187s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[188s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[188s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[190s] [SKILL] Reandra menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[191s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
+[192s] [SKILL] Utami Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[194s] [SKILL] Eka Kusuma meng-stun survivor dalam radius 3!
+[197s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[198s] [SKILL] Taufik Kusuma menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+[202s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[203s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[207s] [SKILL] Eka Kusuma menjadi transparan!
+[208s] [SKILL] Eka Kusuma (Hunter) mengaktifkan Dash!
+[217s] [SKILL] Utami Kusuma mengaktifkan Speed Boost selama 2 tick!
+[218s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[219s] [SKILL] Taufik Kusuma mengaktifkan Speed Boost selama 2 tick!
+[221s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[222s] [SKILL] Nabil menyenter Eka Kusuma! Hunter ter-stun 2 tick.
+=== SESI PENGGUNAAN SKILL ===
+[004s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[012s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[012s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 3 tick!
+[015s] [SKILL] Nabil menyenter Putri! Hunter ter-stun 2 tick.
+[015s] [SKILL] Mahesa Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[022s] [SKILL] Omar Kusuma mengaktifkan Speed Boost selama 3 tick!
+[022s] [SKILL] Qori Mahendra mengaktifkan Speed Boost selama 3 tick!
+[023s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[023s] [SKILL] Omar Kusuma menyenter Putri! Hunter ter-stun 2 tick.
+[023s] [SKILL] Qori Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[024s] [SKILL] Reandra menyenter Putri! Hunter ter-stun 2 tick.
+[027s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 3 tick!
+[029s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[029s] [ITEM] Putri memakai Sarung Tangan Besi!
+[033s] [ITEM] Putri memakai Kompas Detektor!
+[037s] [SKILL] Omar Kusuma mengaktifkan Speed Boost selama 3 tick!
+[037s] [SKILL] Qori Mahendra mengaktifkan Speed Boost selama 3 tick!
+[038s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[040s] [SKILL] Nabil menyenter Putri! Hunter ter-stun 2 tick.
+[044s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[049s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 3 tick!
+[050s] [SKILL] Reandra menyenter Putri! Hunter ter-stun 2 tick.
+[050s] [SKILL] Omar Kusuma menyenter Putri! Hunter ter-stun 2 tick.
+[050s] [SKILL] Mahesa Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[050s] [SKILL] Qori Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[052s] [SKILL] Omar Kusuma mengaktifkan Speed Boost selama 3 tick!
+[052s] [SKILL] Qori Mahendra mengaktifkan Speed Boost selama 3 tick!
+[053s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[057s] [SKILL] Putri menjadi transparan!
+[063s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[065s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[066s] [SKILL] Nabil menyenter Putri! Hunter ter-stun 2 tick.
+[067s] [SKILL] Omar Kusuma mengaktifkan Speed Boost selama 3 tick!
+[067s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 2 tick!
+[067s] [SKILL] Qori Mahendra mengaktifkan Speed Boost selama 3 tick!
+[068s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[069s] [ITEM] Putri memakai Sarung Tangan Besi!
+[070s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[075s] [SKILL] Reandra menyenter Putri! Hunter ter-stun 2 tick.
+[075s] [SKILL] Omar Kusuma menyenter Putri! Hunter ter-stun 2 tick.
+[075s] [SKILL] Mahesa Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[075s] [SKILL] Qori Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[082s] [SKILL] Omar Kusuma mengaktifkan Speed Boost selama 2 tick!
+[082s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 2 tick!
+[082s] [SKILL] Qori Mahendra mengaktifkan Speed Boost selama 3 tick!
+[083s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[083s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[097s] [SKILL] Nabil menyenter Putri! Hunter ter-stun 2 tick.
+[097s] [SKILL] Omar Kusuma mengaktifkan Speed Boost selama 2 tick!
+[097s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 2 tick!
+[097s] [SKILL] Qori Mahendra mengaktifkan Speed Boost selama 3 tick!
+[098s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[098s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[099s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[100s] [SKILL] Reandra menyenter Putri! Hunter ter-stun 2 tick.
+[100s] [SKILL] Omar Kusuma menyenter Putri! Hunter ter-stun 2 tick.
+[100s] [SKILL] Mahesa Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[105s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[107s] [SKILL] Qori Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[108s] [SKILL] Putri menjadi transparan!
+[112s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 2 tick!
+[112s] [SKILL] Qori Mahendra mengaktifkan Speed Boost selama 3 tick!
+[112s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[113s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[113s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[115s] [SKILL] Omar Kusuma mengaktifkan Speed Boost selama 2 tick!
+[119s] [ITEM] Putri memakai Sarung Tangan Besi!
+[122s] [SKILL] Nabil menyenter Putri! Hunter ter-stun 2 tick.
+[125s] [ITEM] Putri memakai Kompas Detektor!
+[126s] [SKILL] Reandra menyenter Putri! Hunter ter-stun 2 tick.
+[126s] [SKILL] Mahesa Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[127s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 2 tick!
+[128s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[128s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[129s] [SKILL] Qori Mahendra mengaktifkan Speed Boost selama 3 tick!
+[130s] [SKILL] Omar Kusuma mengaktifkan Speed Boost selama 2 tick!
+[131s] [SKILL] Omar Kusuma menyenter Putri! Hunter ter-stun 2 tick.
+[136s] [SKILL] Qori Mahendra menyenter Putri! Hunter ter-stun 2 tick.
+[137s] [SKILL] Putri (Hunter) mengaktifkan Dash!
+[138s] [SKILL] Putri meng-stun survivor dalam radius 3!
+[140s] [SKILL] Putri menjadi transparan!
+[142s] [SKILL] Mahesa Mahendra mengaktifkan Speed Boost selama 2 tick!
+[143s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[143s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+=== SESI PENGGUNAAN SKILL ===
+[001s] [SKILL] Fajar Mahendra (Hunter) mengaktifkan Dash!
+[003s] [SKILL] Reandra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[003s] [SKILL] Reandra mengaktifkan Speed Boost selama 3 tick!
+[004s] [SKILL] Putri mengaktifkan Speed Boost selama 3 tick!
+[005s] [SKILL] Fajar Mahendra menjadi transparan!
+[006s] [SKILL] Fajar Mahendra meng-stun survivor dalam radius 3!
+[015s] [SKILL] Fajar Mahendra (Hunter) mengaktifkan Dash!
+[016s] [SKILL] Laras Mahendra mengaktifkan Speed Boost selama 3 tick!
+[016s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[017s] [SKILL] Laras Mahendra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[017s] [SKILL] Nabil menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[019s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[026s] [SKILL] Fajar Mahendra meng-stun survivor dalam radius 3!
+[027s] [SKILL] Fajar Mahendra (Hunter) mengaktifkan Dash!
+[028s] [SKILL] Reandra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[031s] [SKILL] Laras Mahendra mengaktifkan Speed Boost selama 3 tick!
+[031s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[034s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[042s] [SKILL] Laras Mahendra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[042s] [SKILL] Nabil menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[046s] [SKILL] Laras Mahendra mengaktifkan Speed Boost selama 2 tick!
+[046s] [SKILL] Nabil mengaktifkan Speed Boost selama 3 tick!
+[046s] [SKILL] Fajar Mahendra meng-stun survivor dalam radius 3!
+[050s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[053s] [SKILL] Reandra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[061s] [SKILL] Laras Mahendra mengaktifkan Speed Boost selama 2 tick!
+[061s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[065s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[066s] [SKILL] Fajar Mahendra meng-stun survivor dalam radius 3!
+[069s] [SKILL] Fajar Mahendra menjadi transparan!
+[073s] [SKILL] Fajar Mahendra (Hunter) mengaktifkan Dash!
+[074s] [SKILL] Raka Mahendra mengaktifkan Speed Boost selama 3 tick!
+[075s] [SKILL] Raka Mahendra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[075s] [SKILL] Putri mengaktifkan Speed Boost selama 2 tick!
+[084s] [SKILL] Nabil menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[084s] [SKILL] Nabil mengaktifkan Speed Boost selama 2 tick!
+[084s] [SKILL] Reandra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[084s] [SKILL] Reandra mengaktifkan Speed Boost selama 2 tick!
+[085s] [SKILL] Laras Mahendra menyenter Fajar Mahendra! Hunter ter-stun 2 tick.
+[085s] [SKILL] Laras Mahendra mengaktifkan Speed Boost selama 2 tick!

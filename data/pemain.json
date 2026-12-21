@@ -2,53 +2,62 @@
   "host": {
     "nickname": "Putri",
     "tier": "GOLD",
-    "stars": 4,
+    "stars": 8,
     "riwayat_role": [
       "S",
       "S",
       "S",
+      "S",
+      "S",
+      "H",
       "S"
     ],
-    "koin": 630,
-    "xp": 650,
-    "total_menang": 2,
-    "total_kalah": 2,
+    "koin": 1090,
+    "xp": 1920,
+    "total_menang": 4,
+    "total_kalah": 3,
     "riwayat_map": {
-      "Ruang Kelas Utama": 1,
-      "Perpustakaan Sekolah": 1,
+      "Ruang Kelas Utama": 2,
+      "Perpustakaan Sekolah": 2,
       "Laboratorium Komputer": 1,
-      "Lapangan & Koridor": 1
+      "Lapangan & Koridor": 1,
+      "Kantin & Taman Belakang": 1
     },
     "sesi": {
-      "nomor": 2,
+      "nomor": 3,
       "maps": [
-        "Lapangan & Koridor",
-        "Kantin & Taman Belakang",
-        "Ruang Kelas Utama"
-      ],
-      "urutan_rotasi": [
         "Perpustakaan Sekolah",
         "Laboratorium Komputer",
-        "Lapangan & Koridor",
-        "Kantin & Taman Belakang",
-        "Ruang Kelas Utama"
+        "Lapangan & Koridor"
       ],
-      "rank_awal": "GOLD (6/10 poin)",
+      "urutan_rotasi": [
+        "Kantin & Taman Belakang",
+        "Ruang Kelas Utama",
+        "Perpustakaan Sekolah",
+        "Laboratorium Komputer",
+        "Lapangan & Koridor"
+      ],
+      "rank_awal": "GOLD (5/10 poin)",
       "hasil": [
         {
-          "nama": "Lapangan & Koridor",
+          "nama": "Perpustakaan Sekolah",
           "peran": "SURVIVOR",
-          "menang": false,
-          "poin_rank": -2,
-          "koin": 30,
-          "xp": 40
+          "menang": true,
+          "poin_rank": 3,
+          "koin": 160,
+          "xp": 160
         }
       ],
       "indeks": 1
     },
-    "item": {},
+    "item": {
+      "Sarung Tangan Besi": 0,
+      "Perisai": 0,
+      "Kompas Detektor": 0,
+      "Jebakan": 0
+    },
     "email": "putri@classhunt.local",
-    "password_hash": "pbkdf2_sha256$100000$a69513e0f5b1e8252f0d6228dfa1e603$eec9fc35c7da312b29fd2560b4b45dad531b02061d5a4f5b4264f8ee6b087a3e"
+    "password_hash": "pbkdf2_sha256$100000$d3dce099f715ad4448665f517103ceed$42237ecbe2ef798557de062b7e3ac6a60884e0ac47b22d07f7d6664673cae669"
   },
   "pemain": [
     {
@@ -144,23 +153,27 @@
     },
     {
       "nickname": "Reandra",
-      "tier": "GOLD",
-      "stars": 7,
+      "tier": "PLATINUM",
+      "stars": 6,
       "riwayat_role": [
         "H",
         "S",
         "S",
+        "S",
+        "S",
+        "S",
         "S"
       ],
-      "koin": 2080,
-      "xp": 2090,
-      "total_menang": 3,
+      "koin": 3360,
+      "xp": 3370,
+      "total_menang": 6,
       "total_kalah": 1,
       "riwayat_map": {
-        "Ruang Kelas Utama": 1,
-        "Perpustakaan Sekolah": 1,
+        "Ruang Kelas Utama": 2,
+        "Perpustakaan Sekolah": 2,
         "Laboratorium Komputer": 1,
-        "Lapangan & Koridor": 1
+        "Lapangan & Koridor": 1,
+        "Kantin & Taman Belakang": 1
       },
       "sesi": null,
       "item": {},
@@ -169,23 +182,27 @@
     },
     {
       "nickname": "Nabil",
-      "tier": "GOLD",
-      "stars": 9,
+      "tier": "PLATINUM",
+      "stars": 8,
       "riwayat_role": [
         "S",
         "H",
         "H",
-        "H"
+        "H",
+        "S",
+        "S",
+        "S"
       ],
-      "koin": 2950,
-      "xp": 2980,
-      "total_menang": 1,
+      "koin": 4000,
+      "xp": 4030,
+      "total_menang": 4,
       "total_kalah": 3,
       "riwayat_map": {
-        "Ruang Kelas Utama": 1,
-        "Perpustakaan Sekolah": 1,
+        "Ruang Kelas Utama": 2,
+        "Perpustakaan Sekolah": 2,
         "Laboratorium Komputer": 1,
-        "Lapangan & Koridor": 1
+        "Lapangan & Koridor": 1,
+        "Kantin & Taman Belakang": 1
       },
       "sesi": null,
       "item": {},
@@ -270,7 +287,7 @@
     },
     {
       "nickname": "Aditya Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -285,7 +302,7 @@
     },
     {
       "nickname": "Bima Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -300,7 +317,7 @@
     },
     {
       "nickname": "Citra Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -315,7 +332,7 @@
     },
     {
       "nickname": "Daffa Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -330,7 +347,7 @@
     },
     {
       "nickname": "Eka Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -345,7 +362,7 @@
     },
     {
       "nickname": "Fajar Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -360,7 +377,7 @@
     },
     {
       "nickname": "Galih Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -375,7 +392,7 @@
     },
     {
       "nickname": "Hana Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -390,7 +407,7 @@
     },
     {
       "nickname": "Ilham Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -405,7 +422,7 @@
     },
     {
       "nickname": "Joko Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -420,7 +437,7 @@
     },
     {
       "nickname": "Kirana Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -435,7 +452,7 @@
     },
     {
       "nickname": "Laras Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -450,7 +467,7 @@
     },
     {
       "nickname": "Mahesa Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -465,7 +482,7 @@
     },
     {
       "nickname": "Naila Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -480,7 +497,7 @@
     },
     {
       "nickname": "Omar Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -495,7 +512,7 @@
     },
     {
       "nickname": "Putri Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -510,7 +527,7 @@
     },
     {
       "nickname": "Qori Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -525,7 +542,7 @@
     },
     {
       "nickname": "Raka Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -540,7 +557,7 @@
     },
     {
       "nickname": "Sinta Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -555,7 +572,7 @@
     },
     {
       "nickname": "Taufik Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -570,7 +587,7 @@
     },
     {
       "nickname": "Utami Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -585,7 +602,7 @@
     },
     {
       "nickname": "Vino Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -600,7 +617,7 @@
     },
     {
       "nickname": "Wulan Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -615,7 +632,7 @@
     },
     {
       "nickname": "Yoga Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -630,7 +647,7 @@
     },
     {
       "nickname": "Zahra Pratama",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -645,7 +662,7 @@
     },
     {
       "nickname": "Aditya Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -660,7 +677,7 @@
     },
     {
       "nickname": "Bima Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -675,7 +692,7 @@
     },
     {
       "nickname": "Citra Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -690,7 +707,7 @@
     },
     {
       "nickname": "Daffa Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -705,7 +722,7 @@
     },
     {
       "nickname": "Eka Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -720,7 +737,7 @@
     },
     {
       "nickname": "Fajar Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -735,7 +752,7 @@
     },
     {
       "nickname": "Galih Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -750,7 +767,7 @@
     },
     {
       "nickname": "Hana Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -765,7 +782,7 @@
     },
     {
       "nickname": "Ilham Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -780,7 +797,7 @@
     },
     {
       "nickname": "Joko Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -795,7 +812,7 @@
     },
     {
       "nickname": "Kirana Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -810,7 +827,7 @@
     },
     {
       "nickname": "Laras Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -825,7 +842,7 @@
     },
     {
       "nickname": "Mahesa Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -840,7 +857,7 @@
     },
     {
       "nickname": "Naila Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -855,7 +872,7 @@
     },
     {
       "nickname": "Omar Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -870,7 +887,7 @@
     },
     {
       "nickname": "Putri Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -885,7 +902,7 @@
     },
     {
       "nickname": "Qori Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -900,7 +917,7 @@
     },
     {
       "nickname": "Raka Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -915,7 +932,7 @@
     },
     {
       "nickname": "Sinta Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -930,7 +947,7 @@
     },
     {
       "nickname": "Taufik Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -945,7 +962,7 @@
     },
     {
       "nickname": "Utami Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -960,7 +977,7 @@
     },
     {
       "nickname": "Vino Saputra",
-      "tier": "Bronze",
+      "tier": "BRONZE",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -975,7 +992,7 @@
     },
     {
       "nickname": "Aditya Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -990,7 +1007,7 @@
     },
     {
       "nickname": "Bima Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -1005,7 +1022,7 @@
     },
     {
       "nickname": "Citra Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -1020,7 +1037,7 @@
     },
     {
       "nickname": "Daffa Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -1035,7 +1052,7 @@
     },
     {
       "nickname": "Eka Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -1050,7 +1067,7 @@
     },
     {
       "nickname": "Fajar Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -1065,7 +1082,7 @@
     },
     {
       "nickname": "Galih Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -1080,7 +1097,7 @@
     },
     {
       "nickname": "Hana Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -1095,7 +1112,7 @@
     },
     {
       "nickname": "Ilham Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -1110,7 +1127,7 @@
     },
     {
       "nickname": "Joko Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -1125,7 +1142,7 @@
     },
     {
       "nickname": "Kirana Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -1140,7 +1157,7 @@
     },
     {
       "nickname": "Laras Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -1155,7 +1172,7 @@
     },
     {
       "nickname": "Mahesa Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -1170,7 +1187,7 @@
     },
     {
       "nickname": "Naila Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -1185,7 +1202,7 @@
     },
     {
       "nickname": "Omar Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -1200,7 +1217,7 @@
     },
     {
       "nickname": "Putri Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -1215,7 +1232,7 @@
     },
     {
       "nickname": "Qori Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -1230,7 +1247,7 @@
     },
     {
       "nickname": "Raka Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -1245,7 +1262,7 @@
     },
     {
       "nickname": "Sinta Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -1260,7 +1277,7 @@
     },
     {
       "nickname": "Taufik Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -1275,7 +1292,7 @@
     },
     {
       "nickname": "Utami Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -1290,7 +1307,7 @@
     },
     {
       "nickname": "Vino Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -1305,7 +1322,7 @@
     },
     {
       "nickname": "Wulan Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -1320,7 +1337,7 @@
     },
     {
       "nickname": "Yoga Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -1335,7 +1352,7 @@
     },
     {
       "nickname": "Zahra Nugroho",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -1350,7 +1367,7 @@
     },
     {
       "nickname": "Aditya Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -1365,7 +1382,7 @@
     },
     {
       "nickname": "Bima Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -1380,7 +1397,7 @@
     },
     {
       "nickname": "Citra Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -1395,7 +1412,7 @@
     },
     {
       "nickname": "Daffa Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -1410,7 +1427,7 @@
     },
     {
       "nickname": "Eka Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -1425,7 +1442,7 @@
     },
     {
       "nickname": "Fajar Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -1440,7 +1457,7 @@
     },
     {
       "nickname": "Galih Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -1455,7 +1472,7 @@
     },
     {
       "nickname": "Hana Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -1470,7 +1487,7 @@
     },
     {
       "nickname": "Ilham Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -1485,7 +1502,7 @@
     },
     {
       "nickname": "Joko Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -1500,7 +1517,7 @@
     },
     {
       "nickname": "Kirana Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -1515,7 +1532,7 @@
     },
     {
       "nickname": "Laras Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -1530,7 +1547,7 @@
     },
     {
       "nickname": "Mahesa Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -1545,7 +1562,7 @@
     },
     {
       "nickname": "Naila Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -1560,7 +1577,7 @@
     },
     {
       "nickname": "Omar Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -1575,7 +1592,7 @@
     },
     {
       "nickname": "Putri Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -1590,7 +1607,7 @@
     },
     {
       "nickname": "Qori Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -1605,7 +1622,7 @@
     },
     {
       "nickname": "Raka Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -1620,7 +1637,7 @@
     },
     {
       "nickname": "Sinta Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -1635,7 +1652,7 @@
     },
     {
       "nickname": "Taufik Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -1650,7 +1667,7 @@
     },
     {
       "nickname": "Utami Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -1665,7 +1682,7 @@
     },
     {
       "nickname": "Vino Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -1680,7 +1697,7 @@
     },
     {
       "nickname": "Wulan Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -1695,7 +1712,7 @@
     },
     {
       "nickname": "Yoga Wijaya",
-      "tier": "Silver",
+      "tier": "SILVER",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -1710,7 +1727,7 @@
     },
     {
       "nickname": "Aditya Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -1725,7 +1742,7 @@
     },
     {
       "nickname": "Bima Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -1740,7 +1757,7 @@
     },
     {
       "nickname": "Citra Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -1755,7 +1772,7 @@
     },
     {
       "nickname": "Daffa Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -1770,14 +1787,18 @@
     },
     {
       "nickname": "Eka Kusuma",
-      "tier": "Gold",
-      "stars": 1,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
+      "tier": "GOLD",
+      "stars": 0,
+      "riwayat_role": [
+        "H"
+      ],
+      "koin": 1030,
+      "xp": 940,
       "total_menang": 0,
-      "total_kalah": 0,
-      "riwayat_map": {},
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Kantin & Taman Belakang": 1
+      },
       "sesi": null,
       "item": {},
       "email": "eka.kusuma@classhunt.local",
@@ -1785,7 +1806,7 @@
     },
     {
       "nickname": "Fajar Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -1800,7 +1821,7 @@
     },
     {
       "nickname": "Galih Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -1815,7 +1836,7 @@
     },
     {
       "nickname": "Hana Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -1830,7 +1851,7 @@
     },
     {
       "nickname": "Ilham Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -1845,7 +1866,7 @@
     },
     {
       "nickname": "Joko Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -1860,7 +1881,7 @@
     },
     {
       "nickname": "Kirana Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -1875,7 +1896,7 @@
     },
     {
       "nickname": "Laras Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -1890,7 +1911,7 @@
     },
     {
       "nickname": "Mahesa Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -1905,7 +1926,7 @@
     },
     {
       "nickname": "Naila Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -1920,14 +1941,18 @@
     },
     {
       "nickname": "Omar Kusuma",
-      "tier": "Gold",
-      "stars": 1,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "GOLD",
+      "stars": 4,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 450,
+      "xp": 350,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Ruang Kelas Utama": 1
+      },
       "sesi": null,
       "item": {},
       "email": "omar.kusuma@classhunt.local",
@@ -1935,7 +1960,7 @@
     },
     {
       "nickname": "Putri Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -1950,7 +1975,7 @@
     },
     {
       "nickname": "Qori Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -1965,7 +1990,7 @@
     },
     {
       "nickname": "Raka Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -1980,7 +2005,7 @@
     },
     {
       "nickname": "Sinta Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -1995,14 +2020,18 @@
     },
     {
       "nickname": "Taufik Kusuma",
-      "tier": "Gold",
-      "stars": 6,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "GOLD",
+      "stars": 9,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 480,
+      "xp": 380,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Kantin & Taman Belakang": 1
+      },
       "sesi": null,
       "item": {},
       "email": "taufik.kusuma@classhunt.local",
@@ -2010,14 +2039,18 @@
     },
     {
       "nickname": "Utami Kusuma",
-      "tier": "Gold",
-      "stars": 7,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "PLATINUM",
+      "stars": 0,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 540,
+      "xp": 440,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Kantin & Taman Belakang": 1
+      },
       "sesi": null,
       "item": {},
       "email": "utami.kusuma@classhunt.local",
@@ -2025,7 +2058,7 @@
     },
     {
       "nickname": "Vino Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -2040,7 +2073,7 @@
     },
     {
       "nickname": "Wulan Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -2055,7 +2088,7 @@
     },
     {
       "nickname": "Yoga Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -2070,7 +2103,7 @@
     },
     {
       "nickname": "Zahra Kusuma",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -2085,7 +2118,7 @@
     },
     {
       "nickname": "Aditya Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -2100,7 +2133,7 @@
     },
     {
       "nickname": "Bima Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -2115,7 +2148,7 @@
     },
     {
       "nickname": "Citra Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -2130,7 +2163,7 @@
     },
     {
       "nickname": "Daffa Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -2145,7 +2178,7 @@
     },
     {
       "nickname": "Eka Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -2160,14 +2193,18 @@
     },
     {
       "nickname": "Fajar Mahendra",
-      "tier": "Gold",
-      "stars": 7,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
+      "tier": "GOLD",
+      "stars": 6,
+      "riwayat_role": [
+        "H"
+      ],
+      "koin": 430,
+      "xp": 340,
       "total_menang": 0,
-      "total_kalah": 0,
-      "riwayat_map": {},
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Perpustakaan Sekolah": 1
+      },
       "sesi": null,
       "item": {},
       "email": "fajar.mahendra@classhunt.local",
@@ -2175,7 +2212,7 @@
     },
     {
       "nickname": "Galih Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -2190,7 +2227,7 @@
     },
     {
       "nickname": "Hana Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -2205,7 +2242,7 @@
     },
     {
       "nickname": "Ilham Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -2220,7 +2257,7 @@
     },
     {
       "nickname": "Joko Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -2235,7 +2272,7 @@
     },
     {
       "nickname": "Kirana Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -2250,14 +2287,18 @@
     },
     {
       "nickname": "Laras Mahendra",
-      "tier": "Gold",
-      "stars": 3,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "GOLD",
+      "stars": 6,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 470,
+      "xp": 370,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Perpustakaan Sekolah": 1
+      },
       "sesi": null,
       "item": {},
       "email": "laras.mahendra@classhunt.local",
@@ -2265,14 +2306,18 @@
     },
     {
       "nickname": "Mahesa Mahendra",
-      "tier": "Gold",
-      "stars": 4,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "GOLD",
+      "stars": 7,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 490,
+      "xp": 390,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Ruang Kelas Utama": 1
+      },
       "sesi": null,
       "item": {},
       "email": "mahesa.mahendra@classhunt.local",
@@ -2280,7 +2325,7 @@
     },
     {
       "nickname": "Naila Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -2295,7 +2340,7 @@
     },
     {
       "nickname": "Omar Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -2310,7 +2355,7 @@
     },
     {
       "nickname": "Putri Mahendra",
-      "tier": "Gold",
+      "tier": "GOLD",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -2325,14 +2370,18 @@
     },
     {
       "nickname": "Qori Mahendra",
-      "tier": "Gold",
-      "stars": 8,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "PLATINUM",
+      "stars": 1,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 430,
+      "xp": 330,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Ruang Kelas Utama": 1
+      },
       "sesi": null,
       "item": {},
       "email": "qori.mahendra@classhunt.local",
@@ -2340,14 +2389,18 @@
     },
     {
       "nickname": "Raka Mahendra",
-      "tier": "Gold",
-      "stars": 9,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "tier": "PLATINUM",
+      "stars": 2,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 330,
+      "xp": 230,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Perpustakaan Sekolah": 1
+      },
       "sesi": null,
       "item": {},
       "email": "raka.mahendra@classhunt.local",
@@ -2355,7 +2408,7 @@
     },
     {
       "nickname": "Aditya Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -2370,7 +2423,7 @@
     },
     {
       "nickname": "Bima Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -2385,7 +2438,7 @@
     },
     {
       "nickname": "Citra Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -2400,7 +2453,7 @@
     },
     {
       "nickname": "Daffa Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -2415,7 +2468,7 @@
     },
     {
       "nickname": "Eka Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -2430,7 +2483,7 @@
     },
     {
       "nickname": "Fajar Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -2445,7 +2498,7 @@
     },
     {
       "nickname": "Galih Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -2460,7 +2513,7 @@
     },
     {
       "nickname": "Hana Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -2475,7 +2528,7 @@
     },
     {
       "nickname": "Ilham Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -2490,7 +2543,7 @@
     },
     {
       "nickname": "Joko Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -2505,7 +2558,7 @@
     },
     {
       "nickname": "Kirana Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -2520,7 +2573,7 @@
     },
     {
       "nickname": "Laras Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -2535,7 +2588,7 @@
     },
     {
       "nickname": "Mahesa Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -2550,7 +2603,7 @@
     },
     {
       "nickname": "Naila Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -2565,7 +2618,7 @@
     },
     {
       "nickname": "Omar Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -2580,7 +2633,7 @@
     },
     {
       "nickname": "Putri Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -2595,7 +2648,7 @@
     },
     {
       "nickname": "Qori Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -2610,7 +2663,7 @@
     },
     {
       "nickname": "Raka Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -2625,7 +2678,7 @@
     },
     {
       "nickname": "Sinta Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -2640,7 +2693,7 @@
     },
     {
       "nickname": "Taufik Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -2655,7 +2708,7 @@
     },
     {
       "nickname": "Utami Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -2670,7 +2723,7 @@
     },
     {
       "nickname": "Vino Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -2685,7 +2738,7 @@
     },
     {
       "nickname": "Wulan Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -2700,7 +2753,7 @@
     },
     {
       "nickname": "Yoga Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -2715,7 +2768,7 @@
     },
     {
       "nickname": "Zahra Permana",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -2730,7 +2783,7 @@
     },
     {
       "nickname": "Aditya Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -2745,7 +2798,7 @@
     },
     {
       "nickname": "Bima Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -2760,7 +2813,7 @@
     },
     {
       "nickname": "Citra Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -2775,7 +2828,7 @@
     },
     {
       "nickname": "Daffa Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -2790,7 +2843,7 @@
     },
     {
       "nickname": "Eka Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -2805,7 +2858,7 @@
     },
     {
       "nickname": "Fajar Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -2820,7 +2873,7 @@
     },
     {
       "nickname": "Galih Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -2835,7 +2888,7 @@
     },
     {
       "nickname": "Hana Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -2850,7 +2903,7 @@
     },
     {
       "nickname": "Ilham Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -2865,7 +2918,7 @@
     },
     {
       "nickname": "Joko Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -2880,7 +2933,7 @@
     },
     {
       "nickname": "Kirana Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -2895,7 +2948,7 @@
     },
     {
       "nickname": "Laras Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -2910,7 +2963,7 @@
     },
     {
       "nickname": "Mahesa Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -2925,7 +2978,7 @@
     },
     {
       "nickname": "Naila Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -2940,7 +2993,7 @@
     },
     {
       "nickname": "Omar Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -2955,7 +3008,7 @@
     },
     {
       "nickname": "Putri Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -2970,7 +3023,7 @@
     },
     {
       "nickname": "Qori Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -2985,7 +3038,7 @@
     },
     {
       "nickname": "Raka Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -3000,7 +3053,7 @@
     },
     {
       "nickname": "Sinta Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -3015,7 +3068,7 @@
     },
     {
       "nickname": "Taufik Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -3030,7 +3083,7 @@
     },
     {
       "nickname": "Utami Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -3045,7 +3098,7 @@
     },
     {
       "nickname": "Vino Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -3060,7 +3113,7 @@
     },
     {
       "nickname": "Wulan Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -3075,7 +3128,7 @@
     },
     {
       "nickname": "Yoga Ramadhan",
-      "tier": "Platinum",
+      "tier": "PLATINUM",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -3090,7 +3143,7 @@
     },
     {
       "nickname": "Aditya Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -3105,7 +3158,7 @@
     },
     {
       "nickname": "Bima Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -3120,7 +3173,7 @@
     },
     {
       "nickname": "Citra Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -3135,7 +3188,7 @@
     },
     {
       "nickname": "Daffa Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -3150,7 +3203,7 @@
     },
     {
       "nickname": "Eka Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -3165,7 +3218,7 @@
     },
     {
       "nickname": "Fajar Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -3180,7 +3233,7 @@
     },
     {
       "nickname": "Galih Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -3195,7 +3248,7 @@
     },
     {
       "nickname": "Hana Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -3210,7 +3263,7 @@
     },
     {
       "nickname": "Ilham Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -3225,7 +3278,7 @@
     },
     {
       "nickname": "Joko Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -3240,7 +3293,7 @@
     },
     {
       "nickname": "Kirana Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -3255,7 +3308,7 @@
     },
     {
       "nickname": "Laras Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -3270,7 +3323,7 @@
     },
     {
       "nickname": "Mahesa Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -3285,7 +3338,7 @@
     },
     {
       "nickname": "Naila Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -3300,7 +3353,7 @@
     },
     {
       "nickname": "Omar Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -3315,7 +3368,7 @@
     },
     {
       "nickname": "Putri Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -3330,7 +3383,7 @@
     },
     {
       "nickname": "Qori Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -3345,7 +3398,7 @@
     },
     {
       "nickname": "Raka Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -3360,7 +3413,7 @@
     },
     {
       "nickname": "Sinta Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -3375,7 +3428,7 @@
     },
     {
       "nickname": "Taufik Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -3390,7 +3443,7 @@
     },
     {
       "nickname": "Utami Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -3405,7 +3458,7 @@
     },
     {
       "nickname": "Vino Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -3420,7 +3473,7 @@
     },
     {
       "nickname": "Wulan Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -3435,7 +3488,7 @@
     },
     {
       "nickname": "Yoga Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -3450,7 +3503,7 @@
     },
     {
       "nickname": "Zahra Maharani",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -3465,7 +3518,7 @@
     },
     {
       "nickname": "Aditya Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -3480,7 +3533,7 @@
     },
     {
       "nickname": "Bima Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -3495,7 +3548,7 @@
     },
     {
       "nickname": "Citra Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -3510,7 +3563,7 @@
     },
     {
       "nickname": "Daffa Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -3525,7 +3578,7 @@
     },
     {
       "nickname": "Eka Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -3540,7 +3593,7 @@
     },
     {
       "nickname": "Fajar Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -3555,7 +3608,7 @@
     },
     {
       "nickname": "Galih Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -3570,7 +3623,7 @@
     },
     {
       "nickname": "Hana Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -3585,7 +3638,7 @@
     },
     {
       "nickname": "Ilham Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -3600,7 +3653,7 @@
     },
     {
       "nickname": "Joko Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -3615,7 +3668,7 @@
     },
     {
       "nickname": "Kirana Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -3630,7 +3683,7 @@
     },
     {
       "nickname": "Laras Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -3645,7 +3698,7 @@
     },
     {
       "nickname": "Mahesa Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -3660,7 +3713,7 @@
     },
     {
       "nickname": "Naila Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -3675,7 +3728,7 @@
     },
     {
       "nickname": "Omar Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -3690,7 +3743,7 @@
     },
     {
       "nickname": "Putri Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 0,
       "riwayat_role": [],
       "koin": 100,
@@ -3705,7 +3758,7 @@
     },
     {
       "nickname": "Qori Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 1,
       "riwayat_role": [],
       "koin": 100,
@@ -3720,7 +3773,7 @@
     },
     {
       "nickname": "Raka Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 2,
       "riwayat_role": [],
       "koin": 100,
@@ -3735,7 +3788,7 @@
     },
     {
       "nickname": "Sinta Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 3,
       "riwayat_role": [],
       "koin": 100,
@@ -3750,7 +3803,7 @@
     },
     {
       "nickname": "Taufik Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 4,
       "riwayat_role": [],
       "koin": 100,
@@ -3765,7 +3818,7 @@
     },
     {
       "nickname": "Utami Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 5,
       "riwayat_role": [],
       "koin": 100,
@@ -3780,7 +3833,7 @@
     },
     {
       "nickname": "Vino Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 6,
       "riwayat_role": [],
       "koin": 100,
@@ -3795,7 +3848,7 @@
     },
     {
       "nickname": "Wulan Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 7,
       "riwayat_role": [],
       "koin": 100,
@@ -3810,7 +3863,7 @@
     },
     {
       "nickname": "Yoga Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 8,
       "riwayat_role": [],
       "koin": 100,
@@ -3825,7 +3878,7 @@
     },
     {
       "nickname": "Zahra Putra",
-      "tier": "Diamond",
+      "tier": "DIAMOND",
       "stars": 9,
       "riwayat_role": [],
       "koin": 100,
@@ -3837,6 +3890,21 @@
       "item": {},
       "email": "zahra.putra@classhunt.local",
       "password_hash": "pbkdf2_sha256$100000$db1a7d20d6ca7f001339d6ff0ecc68b4$61081e68b6f5f065aa9f99bdfe964939964dc17dbc057cd42b97722603ccb091"
+    },
+    {
+      "nickname": "PutriAulia",
+      "tier": "BRONZE",
+      "stars": 0,
+      "riwayat_role": [],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {},
+      "email": "putri@gmail.com",
+      "password_hash": "pbkdf2_sha256$100000$0dbb07e82c96af26ad6c556f8475b21e$f49f5503dbca0a96bf23bb0bed13991b071989cd3bf6c9aca3006a5cb4fe3a47"
     }
   ]
 }

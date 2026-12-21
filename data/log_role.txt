@@ -51,3 +51,12 @@
 [ROLE] Undian hunter dari 6 kandidat [Putri, Charlie, Reandra, Nabil, Gina, Hana]: Nabil terpilih sebagai Hunter (1/10).
 === SESI PENENTUAN ROLE ===
 [ROLE] Undian hunter dari 6 kandidat [Putri, Charlie, Reandra, Nabil, Gina, Hana]: Nabil terpilih sebagai Hunter (2/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Nabil dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 5 kandidat [Putri, Reandra, Utami Kusuma, Taufik Kusuma, Eka Kusuma]: Eka Kusuma terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Nabil dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 5 kandidat [Putri, Reandra, Qori Mahendra, Omar Kusuma, Mahesa Mahendra]: Putri terpilih sebagai Hunter (0/10).
+=== SESI PENENTUAN ROLE ===
+[ROLE] Nabil dilewati dari undian hunter (3/10)
+[ROLE] Undian hunter dari 5 kandidat [Putri, Reandra, Laras Mahendra, Fajar Mahendra, Raka Mahendra]: Fajar Mahendra terpilih sebagai Hunter (0/10).
