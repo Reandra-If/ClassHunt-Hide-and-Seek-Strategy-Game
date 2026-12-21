@@ -14,6 +14,15 @@ FOLDER_MUSIK = Path(__file__).resolve().parent.parent / "assets" / "musik"
 EFEK_KLIK = "klik.wav"
 VOLUME_EFEK = 0.7
 
+EFEK_HASIL = {
+    "menang": "menang.wav",
+    "kalah": "kalah.wav",
+}
+VOLUME_HASIL = 0.85
+EFEK_INTERACT = "interact.wav"
+VOLUME_INTERACT = 0.86
+
+
 LAGU = {
     "login": ("login_theme.wav", 1.0),
     "lobby": ("lobby_theme.wav", 1.0),
@@ -95,6 +104,9 @@ class _PemutarWinsound:
     def efek(self, path, volume):
         pass  # winsound hanya bisa satu suara; efek akan memutus musik
 
+    def efek_tunggal(self, path, volume):
+        self._ws.PlaySound(str(path), self._ws.SND_FILENAME | self._ws.SND_ASYNC)
+
     def henti(self):
         self._ws.PlaySound(None, self._ws.SND_PURGE)
 
@@ -170,6 +182,41 @@ class PengelolaMusik:
         """Bunyi tombol. Tetap terdengar walau musik dimatikan; CLASSHUNT_MUSIK=off mematikan semuanya."""
         try:
             self.pemutar.efek(self.folder / EFEK_KLIK, VOLUME_EFEK)
+        except Exception:
+            pass
+
+    def interact(self):
+        """Efek suara interaksi/aksi di dalam game."""
+        path = self.folder / EFEK_INTERACT
+        if not path.exists():
+            return
+        try:
+            self.pemutar.efek(path, VOLUME_INTERACT)
+        except Exception:
+            pass
+
+
+    def putar_hasil(self, nama: str, hentikan_musik: bool = True):
+        """Memutar suara notifikasi akhir match ('menang' / 'kalah') sekali putar.
+
+        Secara bawaan menghentikan musik latar dulu agar jingle terdengar jelas.
+        Tetap terdengar walau tombol musik dimatikan; CLASSHUNT_MUSIK=off mematikan semuanya.
+        """
+
+        nama_file = EFEK_HASIL.get(nama)
+        if not nama_file:
+            return
+        path = self.folder / nama_file
+        if not path.exists():
+            return
+        if hentikan_musik:
+            self.putar(None)
+        try:
+            if isinstance(self.pemutar, _PemutarWinsound):
+                if self._lagu_berbunyi is None:
+                    self.pemutar.efek_tunggal(path, VOLUME_HASIL)
+            else:
+                self.pemutar.efek(path, VOLUME_HASIL)
         except Exception:
             pass
 
