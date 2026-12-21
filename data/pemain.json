@@ -1,8 +1,8 @@
 {
   "host": {
     "nickname": "Putri",
-    "tier": "PLATINUM",
-    "stars": 0,
+    "tier": "GOLD",
+    "stars": 8,
     "riwayat_role": [
       "S",
       "S",
@@ -11,17 +11,18 @@
       "S",
       "H",
       "S",
+      "S",
       "S"
     ],
-    "koin": 1430,
-    "xp": 2260,
+    "koin": 1660,
+    "xp": 2500,
     "total_menang": 5,
-    "total_kalah": 3,
+    "total_kalah": 4,
     "riwayat_map": {
       "Ruang Kelas Utama": 2,
       "Perpustakaan Sekolah": 2,
       "Laboratorium Komputer": 2,
-      "Lapangan & Koridor": 1,
+      "Lapangan & Koridor": 2,
       "Kantin & Taman Belakang": 1
     },
     "sesi": {
@@ -55,9 +56,17 @@
           "poin_rank": 2,
           "koin": 340,
           "xp": 340
+        },
+        {
+          "nama": "Lapangan & Koridor",
+          "peran": "SURVIVOR",
+          "menang": false,
+          "poin_rank": -2,
+          "koin": 30,
+          "xp": 40
         }
       ],
-      "indeks": 2
+      "indeks": 3
     },
     "item": {
       "Sarung Tangan Besi": 0,
@@ -192,7 +201,7 @@
     {
       "nickname": "Nabil",
       "tier": "DIAMOND",
-      "stars": 1,
+      "stars": 0,
       "riwayat_role": [
         "S",
         "H",
@@ -201,17 +210,18 @@
         "S",
         "S",
         "S",
+        "S",
         "S"
       ],
-      "koin": 4260,
-      "xp": 4290,
+      "koin": 4910,
+      "xp": 4950,
       "total_menang": 5,
-      "total_kalah": 3,
+      "total_kalah": 4,
       "riwayat_map": {
         "Ruang Kelas Utama": 2,
         "Perpustakaan Sekolah": 2,
         "Laboratorium Komputer": 2,
-        "Lapangan & Koridor": 1,
+        "Lapangan & Koridor": 2,
         "Kantin & Taman Belakang": 1
       },
       "sesi": null,
@@ -2057,17 +2067,19 @@
     },
     {
       "nickname": "Utami Kusuma",
-      "tier": "PLATINUM",
-      "stars": 0,
+      "tier": "GOLD",
+      "stars": 9,
       "riwayat_role": [
+        "S",
         "S"
       ],
-      "koin": 540,
-      "xp": 440,
+      "koin": 1130,
+      "xp": 1040,
       "total_menang": 1,
-      "total_kalah": 0,
+      "total_kalah": 1,
       "riwayat_map": {
-        "Kantin & Taman Belakang": 1
+        "Kantin & Taman Belakang": 1,
+        "Lapangan & Koridor": 1
       },
       "sesi": null,
       "item": {},
@@ -2077,16 +2089,18 @@
     {
       "nickname": "Vino Kusuma",
       "tier": "PLATINUM",
-      "stars": 1,
+      "stars": 4,
       "riwayat_role": [
-        "S"
+        "S",
+        "H"
       ],
-      "koin": 390,
-      "xp": 290,
-      "total_menang": 1,
+      "koin": 2065,
+      "xp": 1965,
+      "total_menang": 2,
       "total_kalah": 0,
       "riwayat_map": {
-        "Laboratorium Komputer": 1
+        "Laboratorium Komputer": 1,
+        "Lapangan & Koridor": 1
       },
       "sesi": null,
       "item": {},
@@ -2975,13 +2989,17 @@
     {
       "nickname": "Laras Ramadhan",
       "tier": "PLATINUM",
-      "stars": 7,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
+      "stars": 6,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 690,
+      "xp": 600,
       "total_menang": 0,
-      "total_kalah": 0,
-      "riwayat_map": {},
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Lapangan & Koridor": 1
+      },
       "sesi": null,
       "item": {},
       "email": "laras.ramadhan@classhunt.local",
@@ -3080,13 +3098,17 @@
     {
       "nickname": "Sinta Ramadhan",
       "tier": "PLATINUM",
-      "stars": 4,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
+      "stars": 3,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 570,
+      "xp": 480,
       "total_menang": 0,
-      "total_kalah": 0,
-      "riwayat_map": {},
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Lapangan & Koridor": 1
+      },
       "sesi": null,
       "item": {},
       "email": "sinta.ramadhan@classhunt.local",

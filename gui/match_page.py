@@ -9,6 +9,7 @@ import customtkinter as ctk
 from gui import tema
 from gui.match_hud import AnimasiKejadian, KontrolPertandingan, StatusPertandingan
 from gui.tombol_musik import TombolMusik
+from gui.pesan import tampilkan_pesan
 from models.enums import State
 
 
@@ -151,7 +152,7 @@ class MatchPage(ctk.CTkFrame):
         self.action_label.grid_remove()
         self.skip_btn.configure(text="Percepat ke Hasil", state="normal")
         self.result_label.configure(text="Pertandingan sedang berlangsung...", text_color=tema.MUTED)
-        self.feedback_label.configure(text="")
+        tampilkan_pesan(self.feedback_label, "")
 
         ctx = self.get_match_context()
         match = ctx["match"]
@@ -202,11 +203,11 @@ class MatchPage(ctk.CTkFrame):
 
     def show_feedback(self, berhasil: bool, pesan: str):
         if berhasil:
-            self.feedback_label.configure(text="")
+            tampilkan_pesan(self.feedback_label, "")
             self._perbarui_peta(self.get_match_context()["match"])
         else:
             pesan = re.sub(r" \(\d+ tick\)(?=\.$)", "", pesan)
-            self.feedback_label.configure(text=pesan, text_color=tema.DANGER)
+            tampilkan_pesan(self.feedback_label, pesan)
 
     def _gambar_animasi(self):
         self._animasi_id = None
@@ -509,5 +510,5 @@ class MatchPage(ctk.CTkFrame):
     def _handle_next(self):
         ok, pesan = self.on_next_map()
         if not ok:
-            self.action_label.configure(text=pesan, text_color=tema.GELAP)
+            tampilkan_pesan(self.action_label, pesan)
             self.action_label.grid()
