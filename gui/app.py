@@ -1,20 +1,24 @@
 import os
+import random
 import sys
 
 import customtkinter as ctk
 
-from models.enums import RankTier
-from models.matching_models import MAX_HUNTER, RankSystem, Room, RoomPlayer
+from models.matching_models import MAX_HUNTER, Room, RoomPlayer
 from models.map_models import KatalogMap
 from services.audio import PengelolaMusik
+from services.akun import buat_auth_service
+from services.auth_service import AuthError
 from services.matchmaker import Matchmaker
+from services.matchmaker_optimizer import saring_kandidat_matchmaker
 from services.session_manager import SessionManager, proses_hasil_match
-from services.storage import add_player_to_json, load_players, save_all_players
+from services.storage import load_players, save_all_players
 from services.toko import beli_item, upgrade_item
 from gui import tema
 from gui.login_page import LoginPage
 from gui.lobby_page import LobbyPage
 from gui.match_page import MatchPage
+from gui.popup_antrean import PopupAntrean
 from gui.toko_page import TokoPage
 
 
@@ -45,6 +49,8 @@ class App(ctk.CTk):
         self.default_host_nickname: str = host.nickname
         self.all_players: list[RoomPlayer] = [host] + others
 
+        self.auth = buat_auth_service(self.all_players, self.default_host_nickname)
+
         self.current_user: RoomPlayer | None = None
         self.room: Room | None = None
         self.matchmaker: Matchmaker | None = None
@@ -61,24 +67,25 @@ class App(ctk.CTk):
             on_login=self.handle_login,
             get_akun=lambda: self.all_players,
             on_enter_lobby=lambda: self.show_frame("lobby"),
-            on_daftar=self.handle_daftar,
+            auth_service=self.auth,
         )
         self.frames["lobby"] = LobbyPage(
             self,
             get_state=self.get_lobby_state,
             on_add_friend=self.handle_add_friend,
             on_remove_friend=self.handle_remove_friend,
-            on_start_search=self.handle_start_search,
+            on_start_search=lambda: self.handle_start_search(animasi=True),
             on_logout=self.handle_logout,
             on_open_shop=lambda: self.show_frame("toko"),
             musik=self.musik,
+            auth_service=self.auth,
         )
         self.frames["match"] = MatchPage(
             self,
             get_match_context=self.get_match_context,
             on_match_finished=self.handle_match_finished,
             on_back_to_lobby=lambda: self.show_frame("lobby"),
-            on_next_map=self.handle_next_map,
+            on_next_map=lambda: self.handle_next_map(animasi=True),
             musik=self.musik,
         )
         self.frames["toko"] = TokoPage(
@@ -93,6 +100,8 @@ class App(ctk.CTk):
         for frame in self.frames.values():
             frame.grid(row=0, column=0, sticky="nsew")
             frame.grid_remove()
+
+        self.popup_antrean = PopupAntrean(self)
 
         self.bind("<KeyPress>", self.handle_key_press)
         self.show_frame("login")
@@ -112,6 +121,7 @@ class App(ctk.CTk):
         self.musik.putar(MUSIK_HALAMAN.get(name))
 
     def destroy(self):
+        self.popup_antrean.batalkan()
         self.musik.tutup()
         super().destroy()
 
@@ -119,52 +129,20 @@ class App(ctk.CTk):
         """Semua pemain terdaftar (RoomPlayer) — dipakai halaman login untuk chips akun."""
         return list(self.all_players)
 
-    def handle_login(self, nickname: str) -> tuple[bool, str]:
-        cleaned = nickname.strip()
-        if not cleaned:
-            return False, "Nickname tidak boleh kosong."
+    def handle_login(self, nickname: str, password: str) -> tuple[bool, str]:
+        try:
+            akun = self.auth.login(nickname, password)
+        except AuthError as e:
+            return False, str(e)
+        except OSError as e:
+            return False, f"Gagal menyimpan ke pemain.json: {e}"
 
-        found = None
-        for p in self.all_players:
-            if p.nickname.lower() == cleaned.lower():
-                found = p
-                break
-
-        if found is None:
-            return False, f"Nickname '{cleaned}' belum memiliki akun, silakan daftar."
-
+        found = next(p for p in self.all_players if p.nickname == akun["nickname"])
         self.current_user = found
         self.room = Room(host=found)
         self.active_match = None
         # halaman login yang memicu perpindahan (animasi dulu, baru masuk lobby)
         return True, "Berhasil masuk."
-
-    def handle_daftar(self, nickname: str) -> tuple[bool, str]:
-        """Daftarkan pemain baru: disimpan ke pemain.json lalu langsung dipakai main.
-
-        Setiap pemain baru membuat daftar di pemain.json makin bertambah,
-        dan pemain yang sudah terdaftar bisa main lagi tanpa daftar ulang.
-        Pemain baru mulai dari BRONZE 0★ (rank naik/turun lewat hasil match).
-        """
-        cleaned = nickname.strip()
-        if not cleaned:
-            return False, "Nickname tidak boleh kosong."
-        if any(p.nickname.lower() == cleaned.lower() for p in self.all_players):
-            return False, f"Nickname '{cleaned}' sudah terdaftar, langsung Masuk saja."
-
-        baru = RoomPlayer(cleaned, RankSystem(RankTier.BRONZE, 0))
-        try:
-            add_player_to_json(baru)               # pemain.json makin bertambah
-        except ValueError:
-            return False, f"Nickname '{cleaned}' sudah terdaftar, langsung Masuk saja."
-        except OSError as e:
-            return False, f"Gagal menyimpan ke pemain.json: {e}"
-
-        self.all_players.append(baru)
-        self.current_user = baru
-        self.room = Room(host=baru)
-        self.active_match = None
-        return True, f"Pemain '{cleaned}' (BRONZE 0★) tersimpan di pemain.json."
 
     def handle_logout(self):
         self.current_user = None
@@ -175,8 +153,8 @@ class App(ctk.CTk):
     def get_lobby_state(self) -> dict:
         if not self.current_user or not self.room:
             return {"user": None, "room": None, "candidates": []}
-        in_room = {m.nickname.lower() for m in self.room.members}
-        candidates = [p for p in self.all_players if p.nickname.lower() not in in_room]
+        in_room = {m.nickname for m in self.room.members}
+        candidates = [p for p in self.all_players if p.nickname not in in_room]
         return {
             "user": self.current_user,
             "room": self.room,
@@ -187,7 +165,7 @@ class App(ctk.CTk):
     def handle_add_friend(self, nickname: str) -> tuple[bool, str]:
         if not self.room:
             return False, "Room belum tersedia."
-        target = next((p for p in self.all_players if p.nickname.lower() == nickname.lower()), None)
+        target = next((p for p in self.all_players if p.nickname == nickname), None)
         if target is None:
             return False, f"Pemain '{nickname}' tidak ditemukan."
         if len(self.room.members) >= Room.MAX_SLOTS:
@@ -205,11 +183,11 @@ class App(ctk.CTk):
         if not self.room:
             return
         for m in list(self.room.members[1:]):
-            if m.nickname.lower() == nickname.lower():
+            if m.nickname == nickname:
                 self.room.remove_member(m)
                 break
 
-    def handle_start_search(self) -> tuple[bool, str]:
+    def handle_start_search(self, animasi: bool = False) -> tuple[bool, str]:
         if not self.current_user or not self.room:
             return False, "Silakan login terlebih dahulu."
         if self.active_match is not None and self.active_match.winner is None:
@@ -222,13 +200,19 @@ class App(ctk.CTk):
                 "Keluarkan anggota yang rank-nya terlalu jauh, lalu coba lagi.",
             )
 
+        in_room = {m.nickname for m in self.room.members}
+        antrean = [self.room] + [Room(host=p) for p in self.all_players if p.nickname not in in_room]
+        # pangkas dan acak bot solo agar lawan bervariasi walau akunnya ratusan
+        antrean = saring_kandidat_matchmaker(
+            antrean, self.room,
+            ambil_tiers=lambda r: [m.rank_level - 1 for m in r.members],  # optimizer memakai 0-4
+            ambil_jumlah_pemain=lambda r: len(r.members),
+            adalah_solo_bot=lambda r: r is not self.room,
+            rng=random.Random(),
+        )
         mm = Matchmaker()
-        mm.start_matching(self.room)
-
-        in_room = {m.nickname.lower() for m in self.room.members}
-        for p in self.all_players:
-            if p.nickname.lower() not in in_room:
-                mm.start_matching(Room(host=p))
+        for room in antrean:
+            mm.start_matching(room)
 
         match_page: MatchPage = self.frames["match"]
         user = self.current_user
@@ -261,13 +245,30 @@ class App(ctk.CTk):
         self.match_session_label = sesi.label
         self._ringkasan_match = None
 
-        self.show_frame("match")
+        if animasi:
+            self._tampilkan_antrean()
+        else:
+            self.show_frame("match")
         return True, "Match ditemukan!"
+
+    def _tampilkan_antrean(self):
+        """Peran sengaja tidak ditampilkan; undian hunter baru terlihat di pertandingan."""
+        def teks(p):
+            kamu = "  ·  kamu" if p is self.current_user else ""
+            return f"{p.nickname}  ·  {p.rank_system.tier.name}{kamu}"
+
+        room = self.room.members
+        lain = [p for p in self.matched_players if p not in room]
+        self.popup_antrean.mulai(
+            [teks(p) for p in room], [teks(p) for p in lain],
+            on_selesai=lambda: self.show_frame("match"),
+        )
 
     def get_match_context(self) -> dict:
         return {
             "match": self.active_match,
             "user": self.current_user,
+            "players": self.matched_players,
             "session_label": self.match_session_label,
         }
 
@@ -293,10 +294,10 @@ class App(ctk.CTk):
         halaman.show_feedback(*hasil)
         return "break"
 
-    def handle_next_map(self) -> tuple[bool, str]:
+    def handle_next_map(self, animasi: bool = False) -> tuple[bool, str]:
         if self.current_user is None or self.current_user.sesi is None or self.current_user.sesi.selesai:
             return False, "Session sudah selesai."
-        return self.handle_start_search()
+        return self.handle_start_search(animasi)
 
     def _simpan_pemain(self):
         save_all_players(self.all_players, default_host_nickname=self.default_host_nickname)

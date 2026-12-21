@@ -67,6 +67,10 @@ class MatchPage(ctk.CTkFrame):
         self.role_banner = ctk.CTkLabel(header, font=ctk.CTkFont(size=13, weight="bold"),
                                         text_color=tema.AMBER)
         self.role_banner.grid(row=1, column=0, padx=16, pady=(2, 10), sticky="w")
+        self.roster_label = ctk.CTkLabel(header, text="", font=ctk.CTkFont(size=12),
+                                         text_color=tema.TEXT, justify="left", anchor="w",
+                                         wraplength=900)
+        self.roster_label.grid(row=2, column=0, columnspan=4, padx=16, pady=(0, 10), sticky="w")
         self.status = StatusPertandingan(header)
         self.status.grid(row=0, column=1, rowspan=2, padx=(8, 14), pady=8)
         self.skip_btn = ctk.CTkButton(header, text="Percepat ke Hasil", command=self._skip_to_end,
@@ -152,6 +156,7 @@ class MatchPage(ctk.CTkFrame):
         ctx = self.get_match_context()
         match = ctx["match"]
         self.session_label.configure(text=ctx["session_label"])
+        self.roster_label.configure(text=self._teks_pemain(match, ctx["user"], ctx["players"]))
         self._waktu_tick = monotonic()
         self.kontrol.reset()
         self.kejadian.mulai(match, self._waktu_tick)
@@ -159,6 +164,17 @@ class MatchPage(ctk.CTkFrame):
         self._animasi_id = self.after_idle(self._gambar_animasi)
         self._focus_id = self.after_idle(self._fokus_canvas)
         self._after_id = self.after(self.TICK_INTERVAL_MS, self._tick_loop)
+
+    @staticmethod
+    def _teks_pemain(match, user, players) -> str:
+        tier = {p.nickname: p.rank_system.tier.name for p in players}
+
+        def nama(n):
+            kamu = ", kamu" if n == user.nickname else ""
+            return f"{n} ({tier[n]}{kamu})"
+
+        survivor = " · ".join(nama(s.name) for s in match.survivors)
+        return f"Hunter: {nama(match.hunter.name)}\nSurvivor: {survivor}"
 
     def on_hide(self):
         self._cancel_timer()

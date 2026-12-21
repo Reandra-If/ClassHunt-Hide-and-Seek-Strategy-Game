@@ -46,7 +46,7 @@ class Matchmaker:
             awal_total = len(anggota)
             awal_min = wajib["room"].lowest_rank_level
             awal_max = wajib["room"].highest_rank_level
-            awal_names = {m.nickname.lower() for m in anggota}
+            awal_names = {m.nickname for m in anggota}
         n = len(entries)
 
         suffix_players = [0] * (n + 1)
@@ -69,7 +69,7 @@ class Matchmaker:
                 if size == 0 or total + size > self.TARGET_PLAYERS:
                     continue
 
-                member_names = {m.nickname.lower() for m in members}
+                member_names = {m.nickname for m in members}
                 if used_names & member_names:
                     continue
 

@@ -17,6 +17,7 @@ sys.path.insert(0, ROOT)
 from models.enums import RankTier
 from models.matching_models import HUNTER_WINDOW, MAX_HUNTER, RankSystem, Room, RoomPlayer
 from services import storage
+from services.auth_service import PASSWORD_DUMMY_DEFAULT as PW
 from services.matchmaker import Matchmaker
 from services.role_picker import pick_hunter
 
@@ -57,7 +58,7 @@ class TestRoomRules(unittest.TestCase):
 
     def test_nickname_kembar_dan_room_penuh_ditolak(self):
         r = Room(P("A", "GOLD"))
-        self.assertFalse(r.add_member(P("a", "GOLD")))
+        self.assertFalse(r.add_member(P("A", "GOLD")))
         for i in range(5):
             self.assertTrue(r.add_member(P(f"P{i}", "GOLD")))
         self.assertFalse(r.add_member(P("X", "GOLD")))
@@ -299,12 +300,14 @@ class TestGUI(DataSementara):
             return self.app.handle_start_search()
 
     def test_login(self):
-        self.assertFalse(self.app.handle_login("Zzz")[0])
-        self.assertFalse(self.app.handle_login("   ")[0])
-        self.assertTrue(self.app.handle_login("putri")[0])
+        self.assertFalse(self.app.handle_login("Zzz", PW)[0])
+        self.assertFalse(self.app.handle_login("   ", PW)[0])
+        self.assertFalse(self.app.handle_login("putri", PW)[0])
+        self.assertFalse(self.app.handle_login("Putri", "Salah123*")[0])
+        self.assertTrue(self.app.handle_login("Putri", PW)[0])
 
     def test_bug_pemain_tanpa_lawan_cocok_tidak_dapat_match_palsu(self):
-        self.app.handle_login("Nabil")                 
+        self.app.handle_login("Nabil", PW)                 
         ok, pesan = self.cari()
         self.assertFalse(ok)
         self.assertIsNone(self.app.active_match)
@@ -312,20 +315,20 @@ class TestGUI(DataSementara):
 
     def test_pemain_selalu_ikut_match_yang_ditampilkan(self):
         for nama in ["Putri", "Bob", "Charlie", "Diana", "Eve", "Frank", "Reandra", "Gina", "Hana", "Ivan", "Joko"]:
-            self.app.handle_login(nama)
+            self.app.handle_login(nama, PW)
             ok, _ = self.cari()
             self.assertTrue(ok, nama)
             self.assertIn(nama, [p.nickname for p in self.app.matched_players], nama)
 
     def test_room_ditolak_bila_selisih_lebih_dari_satu(self):
-        self.app.handle_login("Putri")
+        self.app.handle_login("Putri", PW)
         self.assertFalse(self.app.handle_add_friend("Nabil")[0])
         self.assertTrue(self.app.handle_add_friend("Reandra")[0])
         self.assertTrue(self.app.handle_add_friend("Diana")[0])
         self.assertFalse(self.app.handle_add_friend("Charlie")[0])   
 
     def test_room_dengan_selisih_rank_tidak_sah_diberi_pesan_jelas(self):
-        self.app.handle_login("Putri")
+        self.app.handle_login("Putri", PW)
         self.app.handle_add_friend("Reandra")                        
         self.app.room.members[0].rank_system.tier = RankTier.BRONZE   
         self.app.room.members[1].rank_system.tier = RankTier.GOLD     
@@ -335,7 +338,7 @@ class TestGUI(DataSementara):
         self.assertIsNone(self.app.active_match)
 
     def test_siklus_penuh_menyimpan_rank_role_dan_log(self):
-        self.app.handle_login("Putri")
+        self.app.handle_login("Putri", PW)
         self.app.handle_add_friend("Reandra")
         ok, _ = self.cari()
         self.assertTrue(ok)

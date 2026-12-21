@@ -54,8 +54,12 @@ class RoomPlayer:
         riwayat_map: dict = None,
         sesi: GameSession = None,
         inventaris: dict = None,
+        email: str = "",
+        password_hash: str = "",
     ):
         self.nickname = nickname
+        self.email = email
+        self.password_hash = password_hash
         self.rank_system = rank_system
         self.character = character
         self.koin = koin
@@ -125,7 +129,7 @@ class Room:
     def can_accept(self, player: RoomPlayer) -> bool:
         if len(self.members) >= self.MAX_SLOTS:
             return False
-        if any(m.nickname.lower() == player.nickname.lower() for m in self.members):
+        if any(m.nickname == player.nickname for m in self.members):
             return False
         if not self.members:
             return True

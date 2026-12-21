@@ -128,7 +128,7 @@ class TestMusikDiGUI(bagian1.DataSementara):
         app = App(musik=PengelolaMusik(pemutar))
         self.addCleanup(app.destroy)
         self.assertEqual(pemutar.log, [])  # halaman login tanpa musik
-        self.assertTrue(app.handle_login("Putri")[0])
+        self.assertTrue(app.handle_login("Putri", "ClassHunt1*")[0])
         for p in app.all_players:
             p.rank_system = RankSystem(RankTier.SILVER, 5)
 
