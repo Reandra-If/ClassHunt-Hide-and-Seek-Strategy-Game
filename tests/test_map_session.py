@@ -216,6 +216,36 @@ class TestBot(unittest.TestCase):
         m.hunter.act(m)
         self.assertEqual(s.hp, 75)
 
+    def test_hunter_memukul_saat_melewati_semak(self):
+        m = match_uji()
+        m.map.hiding_spots = {(2, 0)}
+        s = m.controlled_player
+        for lain in m.survivors:
+            if lain is not s:
+                lain.state = State.DEAD
+        s.x, s.y = 2, 0
+        m.hunter.x, m.hunter.y = 0, 1
+        m.hunter.move_toward(m, 4, 1, 4)
+        self.assertEqual(s.hp, 75)
+
+    def test_hunter_bot_akhirnya_menancap_survivor_yang_diam_di_semak(self):
+        for nama in (*KatalogMap.ROTASI, "Pabrik Tua"):
+            for kandidat in sorted(KatalogMap.buat(nama).hiding_spots):
+                peta = KatalogMap.buat(nama)
+                m = Match(list("ABCDEF"), peta, seed=0, hunter_name="A", controlled_name="B",
+                          verbose=False, on_log=lambda _: None)
+                s = m.controlled_player
+                for lain in m.survivors:
+                    if lain is not s:
+                        lain.state = State.DEAD
+                s.x, s.y = kandidat
+                for _ in range(Match.TIME_LIMIT):
+                    if s.state != State.FREE or m.winner:
+                        break
+                    m.step()
+                self.assertEqual(s.state, State.IMPALED, f"{nama} semak {kandidat}")
+                self.assertIn(s.posisi, peta.impale_points)
+
     def test_pemain_yang_berkontribusi_mendapat_kredit_generator_selesai(self):
         m = match_uji()
         gen = m.map.generators[0]

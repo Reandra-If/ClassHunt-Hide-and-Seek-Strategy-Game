@@ -10,6 +10,7 @@ TIER_RANK: tuple[str, ...] = ("Bronze", "Silver", "Gold", "Platinum", "Diamond")
 PASSWORD_DUMMY_DEFAULT = "ClassHunt1*"
 DOMAIN_EMAIL_DUMMY = "classhunt.local"
 ITERASI_PBKDF2 = 100_000
+BATAS_USERNAME = 24
 
 
 class AuthError(ValueError):
@@ -310,6 +311,19 @@ class AuthService:
         akun[self.field_password_hash] = hash_password(password_baru)
         self.simpan_daftar(daftar)
         return akun
+
+    def validasi_username_baru(self, username_lama: str, username_baru: str) -> str:
+        """Periksa username baru (case-sensitive, seperti saat daftar) dan kembalikan bentuk rapinya."""
+        baru = normalisasi_username(username_baru)
+        if not baru:
+            raise AuthError("Username wajib diisi.")
+        if len(baru) > BATAS_USERNAME:
+            raise AuthError(f"Username maksimal {BATAS_USERNAME} karakter.")
+        if baru == normalisasi_username(username_lama):
+            raise AuthError("Username baru sama dengan username sekarang.")
+        if self._cari_index(self.muat_daftar(), baru) is not None:
+            raise UsernameSudahDigunakanError("Username akun telah digunakan")
+        return baru
 
     def cari_pemain_persis(self, username: str) -> dict[str, Any] | None:
         """Pencarian exact case-sensitive untuk fitur Undang Teman di Lobby."""

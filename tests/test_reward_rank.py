@@ -323,6 +323,9 @@ class TestGUIFitur(bagian1.DataSementara):
                 if i < 3:
                     self.assertTrue(halaman.next_btn.grid_info())
                     halaman.next_btn.invoke()
+                    app.update()
+                    while app.popup_antrean.winfo_ismapped():  # tunggu animasi antrean selesai
+                        app.update()
         self.assertIn("Session #1 selesai", halaman.result_label.cget("text"))
         self.assertFalse(halaman.next_btn.grid_info())
         self.assertTrue(storage.load_players()[0].sesi.selesai)

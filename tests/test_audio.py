@@ -165,10 +165,41 @@ class TestMusikDiGUI(bagian1.DataSementara):
         self.assertEqual(pemutar.log[-1][:2], ("putar", "game_theme.wav"))
         self.assertEqual(app.frames["match"].tombol_musik.cget("text"), "Musik: Hidup")
 
-        app.frames["lobby"].tombol_musik.invoke()
+        app.show_frame("pengaturan")
+        app.update()
+        app.frames["pengaturan"].tombol_musik.invoke()
         self.assertEqual(pemutar.log[-1], ("henti",))
         app.show_frame("login")
         self.assertEqual(pemutar.log[-1], ("henti",))  # tetap diam saat musik dimatikan
+
+
+@unittest.skipUnless(bagian1._layar_tersedia(), "GUI dilewati: customtkinter / layar tidak tersedia")
+class TestBunyiKoinToko(bagian1.DataSementara):
+    def test_koin_hanya_berbunyi_saat_pembelian_berhasil(self):
+        from gui.app import App
+
+        pemutar = PemutarPalsu()
+        app = App(musik=PengelolaMusik(pemutar))
+        self.addCleanup(app.destroy)
+        self.assertTrue(app.handle_login("Putri", "ClassHunt1*")[0])
+        app.current_user.koin = 1000
+        app.show_frame("toko")
+        toko = app.frames["toko"]
+        pemutar.log.clear()
+        toko.baris["Perisai"][1].invoke()  # beli
+        self.assertEqual(pemutar.log, [("efek", "koin.wav")])
+        pemutar.log.clear()
+        toko.baris["Perisai"][1].invoke()  # upgrade
+        self.assertEqual(pemutar.log, [("efek", "koin.wav")])
+        app.current_user.koin = 0
+        pemutar.log.clear()
+        self.assertFalse(app.handle_buy_item("Palang Pintu")[0])  # koin kurang: gagal
+        toko._transaksi("Palang Pintu")
+        self.assertEqual(pemutar.log, [])
+
+    def test_berkas_koin_ada_dan_valid(self):
+        with wave.open(str(FOLDER_MUSIK / "koin.wav")) as w:
+            self.assertGreater(w.getnframes(), 0)
 
 
 if __name__ == "__main__":

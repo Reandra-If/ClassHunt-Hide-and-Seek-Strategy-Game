@@ -1,4 +1,6 @@
 """Bunyi klik untuk semua tombol, checkbox, dan teks tautan, termasuk yang ada di dialog."""
+import tkinter as tk
+
 import customtkinter as ctk
 
 
@@ -7,12 +9,11 @@ def _bisa_diklik(widget) -> bool:
     while widget is not None and not isinstance(widget, str):
         if isinstance(widget, (ctk.CTkButton, ctk.CTkCheckBox)):
             return widget.cget("state") != "disabled"
-        if isinstance(widget, ctk.CTkLabel):
-            try:
-                if str(widget.cget("cursor")) == "hand2":
-                    return True
-            except ValueError:
-                pass
+        try:
+            if str(widget.cget("cursor")) == "hand2":  # teks tautan, kartu profil, dll.
+                return True
+        except (ValueError, tk.TclError):
+            pass
         widget = widget.master
     return False
 

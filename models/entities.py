@@ -177,11 +177,23 @@ class Hunter(Player):
         self.invisible_ticks = 0
         self.detektor_ticks = 0
         self.pukulan_kuat = False
+        self.semak_dicek = set()  # semak yang sudah didatangi pada putaran patroli ini
+        self.ronda_semak = False
+        self.jejak = None  # survivor terakhir yang dikejar (diingat bila masuk semak)
         self.skills = [DashSkill(), StunSkill(), InvisibleSkill()]
 
     @property
     def speed(self) -> int:
         return self.BASE_SPEED * 2 if self.dash_ticks > 0 else self.BASE_SPEED
+
+    def _langkah(self, match, tujuan) -> bool:
+        """Hunter memukul begitu bersebelahan, juga saat hanya melewati semak."""
+        berhasil = super()._langkah(match, tujuan)
+        if berhasil and not self.stunned_ticks:
+            for survivor in match.free_survivors():
+                if self.pukul(survivor, match):
+                    break
+        return berhasil
 
     def tick(self):
         super().tick()
@@ -195,6 +207,32 @@ class Hunter(Player):
     def terlihat(self, survivor, game_map) -> bool:
         return (self.detektor_ticks > 0 or survivor.posisi not in game_map.hiding_spots
                 or self.distance_to(survivor) <= 1)
+
+    def tujuan_patroli(self, match) -> tuple[int, int]:
+        """Tujuan saat tidak ada survivor yang terlihat.
+
+        Hunter menjaga generator (atau pintu keluar bila semua generator selesai), tetapi tiap kali
+        tiba di sana ia memeriksa satu semak terdekat yang belum dicek. Semak dipilih tanpa melihat
+        isinya, jadi survivor yang bersembunyi tetap tidak 'terbaca' dari jauh, namun juga tidak
+        bisa bersembunyi selamanya.
+        """
+        peta = match.map
+        gen = peta.nearest_unfinished_generator(*self.posisi)
+        utama = (gen.x, gen.y) if gen else peta.exit_pos
+        if self.posisi == utama:
+            self.ronda_semak = True
+        if self.ronda_semak and peta.hiding_spots:
+            sisa = [p for p in peta.hiding_spots if p not in self.semak_dicek]
+            if not sisa:  # semua semak sudah diperiksa: mulai putaran baru
+                self.semak_dicek.clear()
+                sisa = list(peta.hiding_spots)
+            semak = min(sisa, key=lambda p: (abs(p[0] - self.x) + abs(p[1] - self.y), p))
+            if abs(semak[0] - self.x) + abs(semak[1] - self.y) <= 1:
+                self.semak_dicek.add(semak)  # sudah didatangi; survivor di sini pasti sudah terlihat
+                self.ronda_semak = False
+            else:
+                return semak
+        return utama
 
     def pukul(self, target, match) -> bool:
         if self.hit_cooldown or target.state != State.FREE or self.distance_to(target) > 1:
@@ -218,12 +256,16 @@ class Hunter(Player):
             return
         targets = [s for s in match.free_survivors() if self.terlihat(s, match.map)]
         if not targets:
-            gen = match.map.nearest_unfinished_generator(*self.posisi)
-            tujuan = (gen.x, gen.y) if gen else match.map.exit_pos
+            # Survivor yang terlihat masuk semak tetap didatangi, tidak langsung dilupakan
+            jejak = self.jejak
+            if jejak and jejak.state == State.FREE and jejak.posisi in match.map.hiding_spots:
+                tujuan = jejak.posisi
+            else:
+                tujuan = self.tujuan_patroli(match)
             self.move_toward(match, *tujuan, self.speed)
             return
 
-        target = min(targets, key=self.distance_to)
+        target = self.jejak = min(targets, key=self.distance_to)
         dist = self.distance_to(target)
         if dist > 5:
             skill = self.skill(DashSkill)

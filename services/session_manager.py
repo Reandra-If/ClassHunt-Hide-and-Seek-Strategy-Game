@@ -7,6 +7,9 @@ from models.session_models import GameSession, HasilMap, RotasiMap
 from services import storage
 
 
+RIWAYAT_SESI_MAKS = 30
+
+
 class SessionManager:
     @staticmethod
     def rencana(pemain: RoomPlayer) -> GameSession:
@@ -32,6 +35,8 @@ class SessionManager:
             bonus = BonusSession.hitung(sesi.kemenangan)
             pemain.koin += bonus.koin
             pemain.xp += bonus.xp
+            pemain.riwayat_sesi.append(sesi.ringkasan(str(pemain.rank_system), bonus.koin, bonus.xp))
+            del pemain.riwayat_sesi[:-RIWAYAT_SESI_MAKS]
             return bonus
         return None
 

@@ -24,7 +24,4 @@ match_id,map,hunter,pemenang,durasi_detik,survivor_kabur,session_id,map_index
 23,Lapangan & Koridor,Galih Saputra,HUNTER,260,2,2,1
 24,Kantin & Taman Belakang,Aditya Saputra,SURVIVOR,200,3,2,2
 25,Ruang Kelas Utama,Omar Pratama,HUNTER,344,0,2,3
-26,Kantin & Taman Belakang,Daffa Mahendra,HUNTER,349,0,4,1
-27,Ruang Kelas Utama,Qori Kusuma,SURVIVOR,122,3,4,2
-28,Perpustakaan Sekolah,Putri,SURVIVOR,54,3,4,3
-29,Laboratorium Komputer,Wulan Kusuma,SURVIVOR,101,4,5,1
+26,Kantin & Taman Belakang,Ilham Mahendra,HUNTER,165,0,4,1

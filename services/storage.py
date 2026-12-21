@@ -53,6 +53,7 @@ def _to_player(d: dict) -> RoomPlayer:
         inventaris=d.get("item"),
         email=d.get("email", ""),
         password_hash=d.get("password_hash", ""),
+        riwayat_sesi=d.get("riwayat_sesi"),
     )
 
 
@@ -71,6 +72,7 @@ def _to_dict(p: RoomPlayer) -> dict:
         "item": dict(p.inventaris),
         "email": p.email,
         "password_hash": p.password_hash,
+        "riwayat_sesi": list(p.riwayat_sesi),
     }
 
 

@@ -214,6 +214,8 @@ class TokoPage(ctk.CTkFrame):
     def _transaksi(self, nama):
         aksi = self.on_upgrade if nama in self.get_user().inventaris else self.on_buy
         ok, pesan = aksi(nama)
+        if ok and self._musik is not None:
+            self._musik.koin()
         self._tampilkan_status(pesan, ok)
         self._refresh()
 

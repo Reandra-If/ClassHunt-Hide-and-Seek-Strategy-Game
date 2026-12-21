@@ -18,13 +18,16 @@ from gui import tema
 from gui.login_page import LoginPage
 from gui.lobby_page import LobbyPage
 from gui.match_page import MatchPage
+from gui.pengaturan import PengaturanPage
 from gui.popup_antrean import PopupAntrean
+from gui.riwayat_session import RiwayatSessionPage
 from gui.suara_tombol import pasang_suara_tombol
 from gui.toko_page import TokoPage
 
 
 # lagu yang diputar di tiap halaman
-MUSIK_HALAMAN = {"login": "login", "lobby": "lobby", "toko": "lobby", "match": "game"}
+MUSIK_HALAMAN = {"login": "login", "lobby": "lobby", "toko": "lobby", "pengaturan": "lobby", "riwayat": "lobby",
+                 "match": "game"}
 
 
 class App(ctk.CTk):
@@ -77,8 +80,9 @@ class App(ctk.CTk):
             on_add_friend=self.handle_add_friend,
             on_remove_friend=self.handle_remove_friend,
             on_start_search=lambda: self.handle_start_search(animasi=True),
-            on_logout=self.handle_logout,
             on_open_shop=lambda: self.show_frame("toko"),
+            on_open_pengaturan=lambda: self.show_frame("pengaturan"),
+            on_open_riwayat=lambda: self.show_frame("riwayat"),
             musik=self.musik,
             auth_service=self.auth,
         )
@@ -97,6 +101,21 @@ class App(ctk.CTk):
             on_upgrade=self.handle_upgrade_item,
             on_back=lambda: self.show_frame("lobby"),
             musik=self.musik,
+        )
+
+        self.frames["pengaturan"] = PengaturanPage(
+            self,
+            get_user=lambda: self.current_user,
+            auth_service=self.auth,
+            musik=self.musik,
+            on_ganti_username=self.handle_ganti_username,
+            on_logout=self.handle_logout,
+            on_back=lambda: self.show_frame("lobby"),
+        )
+        self.frames["riwayat"] = RiwayatSessionPage(
+            self,
+            get_user=lambda: self.current_user,
+            on_back=lambda: self.show_frame("lobby"),
         )
 
         for frame in self.frames.values():
@@ -152,6 +171,26 @@ class App(ctk.CTk):
         self.room = None
         self.active_match = None
         self.show_frame("login")
+
+    def handle_ganti_username(self, username_baru: str) -> tuple[bool, str]:
+        user = self.current_user
+        if user is None:
+            return False, "Silakan login terlebih dahulu."
+        lama = user.nickname
+        try:
+            baru = self.auth.validasi_username_baru(lama, username_baru)
+        except AuthError as e:
+            return False, str(e)
+        host_lama = self.default_host_nickname
+        user.nickname = baru
+        if host_lama == lama:
+            self.default_host_nickname = baru
+        try:
+            self._simpan_pemain()
+        except OSError as e:
+            user.nickname, self.default_host_nickname = lama, host_lama
+            return False, f"Gagal menyimpan username: {e}"
+        return True, f"Username berhasil diganti menjadi {baru}."
 
     def get_lobby_state(self) -> dict:
         if not self.current_user or not self.room:

@@ -56,6 +56,7 @@ class RoomPlayer:
         inventaris: dict = None,
         email: str = "",
         password_hash: str = "",
+        riwayat_sesi: list = None,
     ):
         self.nickname = nickname
         self.email = email
@@ -68,6 +69,7 @@ class RoomPlayer:
         self.total_kalah = total_kalah
         self.riwayat_map = dict(riwayat_map or {})
         self.sesi = sesi
+        self.riwayat_sesi = list(riwayat_sesi or [])  # session yang sudah selesai, terlama dulu
         self.inventaris = dict(inventaris or {})
         self.recent_roles = []
         if recent_roles:

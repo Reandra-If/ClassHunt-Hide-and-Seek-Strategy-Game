@@ -1,4 +1,4 @@
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 
 from models.map_models import KatalogMap
 
@@ -54,6 +54,19 @@ class GameSession:
         if self.selesai:
             return f"Session #{self.nomor} selesai"
         return f"Session #{self.nomor} — Map {self.indeks + 1}/{len(self.maps)}: {self.map_aktif}"
+
+    def ringkasan(self, rank_akhir: str, bonus_koin: int = 0, bonus_xp: int = 0) -> dict:
+        """Ringkasan session untuk riwayat pemain (disimpan di pemain.json)."""
+        return {
+            "nomor": self.nomor,
+            "maps": list(self.maps),
+            "rank_awal": self.rank_awal,
+            "rank_akhir": rank_akhir,
+            "kemenangan": self.kemenangan,
+            "bonus_koin": bonus_koin,
+            "bonus_xp": bonus_xp,
+            "hasil": [asdict(h) for h in self.hasil],
+        }
 
     @classmethod
     def dari_dict(cls, data: dict):

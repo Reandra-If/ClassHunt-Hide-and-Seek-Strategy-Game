@@ -3,11 +3,10 @@ import tkinter as tk
 import customtkinter as ctk
 
 from gui import tema
-from gui.auth_dialogs import DialogUbahPassword, WidgetCariUndang
+from gui.auth_dialogs import WidgetCariUndang
 from gui.gambar import muat_gambar
 from gui.pesan import tampilkan_pesan
 from gui.peta_mini import PratinjauSesi
-from gui.tombol_musik import TombolMusik
 from models.enums import RankTier
 from models.matching_models import HUNTER_WINDOW, MAX_HUNTER, Room
 
@@ -29,8 +28,9 @@ class LobbyPage(ctk.CTkFrame):
         on_add_friend,
         on_remove_friend,
         on_start_search,
-        on_logout,
         on_open_shop,
+        on_open_pengaturan=None,
+        on_open_riwayat=None,
         musik=None,
         auth_service=None,
     ):
@@ -39,8 +39,10 @@ class LobbyPage(ctk.CTkFrame):
         self.on_add_friend = on_add_friend
         self.on_remove_friend = on_remove_friend
         self.on_start_search = on_start_search
-        self.on_logout = on_logout
         self.auth = auth_service
+        self.musik = musik
+        self.on_open_pengaturan = on_open_pengaturan
+        self.on_open_riwayat = on_open_riwayat
 
         self._potret = {
             (peran, ukuran): muat_gambar(self, peran, 192 // ukuran)
@@ -62,20 +64,30 @@ class LobbyPage(ctk.CTkFrame):
         top_bar.grid(row=0, column=0, padx=20, pady=(18, 10), sticky="ew")
         top_bar.grid_columnconfigure(1, weight=1)
 
-        self.profile_ava = tk.Label(top_bar, bd=0, bg=tema.PANEL_DEEP, highlightthickness=1)
-        self.profile_ava.grid(row=0, column=0, rowspan=2, padx=(14, 10), pady=12)
+        # kartu profil: bisa ditekan untuk melihat riwayat session
+        self.profil = ctk.CTkFrame(top_bar, fg_color="transparent", corner_radius=12)
+        self.profil.grid(row=0, column=0, columnspan=2, rowspan=2, padx=(6, 0), pady=6, sticky="w")
 
+        self.profile_ava = tk.Label(self.profil, bd=0, bg=tema.PANEL_DEEP, highlightthickness=1)
+        self.profile_ava.grid(row=0, column=0, rowspan=2, padx=(8, 10), pady=6)
+
+        baris_judul = ctk.CTkFrame(self.profil, fg_color="transparent")
+        baris_judul.grid(row=0, column=1, padx=(0, 10), pady=(6, 1), sticky="w")
         self.profile_title = ctk.CTkLabel(
-            top_bar, text="Pemain: -", font=ctk.CTkFont(size=17, weight="bold"),
+            baris_judul, text="Pemain: -", font=ctk.CTkFont(size=17, weight="bold"),
             text_color=tema.BRIGHT, anchor="w",
         )
-        self.profile_title.grid(row=0, column=1, padx=0, pady=(12, 1), sticky="w")
+        self.profile_title.grid(row=0, column=0, sticky="w")
+        ctk.CTkLabel(baris_judul, text="Riwayat session ›", text_color=tema.ACCENT,
+                     font=ctk.CTkFont(size=11, weight="bold")).grid(row=0, column=1, padx=(12, 0), sticky="w")
 
         self.profile_detail = ctk.CTkLabel(
-            top_bar, text="Rank: - | Riwayat Hunter: 0/3",
+            self.profil, text="Rank: - | Riwayat Hunter: 0/3",
             font=ctk.CTkFont(size=12), text_color=tema.MUTED, anchor="w", justify="left",
         )
-        self.profile_detail.grid(row=1, column=1, padx=0, pady=(0, 12), sticky="w")
+        self.profile_detail.grid(row=1, column=1, padx=(0, 10), pady=(0, 6), sticky="w")
+        self._aktifkan_klik_profil()
+        top_bar.grid_columnconfigure(1, weight=1)
 
         self.profile_badge = ctk.CTkLabel(
             top_bar, text="-", corner_radius=10, padx=10, pady=2,
@@ -87,19 +99,13 @@ class LobbyPage(ctk.CTkFrame):
             top_bar, text="Toko Item", width=110, height=36,
             font=ctk.CTkFont(size=13, weight="bold"), command=on_open_shop,
         ).grid(row=0, column=3, rowspan=2, padx=6, pady=12)
-        if musik is not None:
-            self.tombol_musik = TombolMusik(top_bar, musik)
-            self.tombol_musik.grid(row=0, column=4, rowspan=2, padx=6, pady=12)
-        ctk.CTkButton(
-            top_bar, text="Logout", width=92, height=36, corner_radius=18,
+        self.tombol_pengaturan = ctk.CTkButton(
+            top_bar, text="⚙  Pengaturan", width=130, height=36, corner_radius=18,
             fg_color="transparent", border_width=1, border_color=tema.BORDER,
-            text_color=tema.MUTED, hover_color=tema.HOVER_PANEL,
-            font=ctk.CTkFont(size=13, weight="bold"), command=self.on_logout,
-        ).grid(row=0, column=5, rowspan=2, padx=6, pady=12)
-        ctk.CTkButton(
-            top_bar, text="Ubah Password", width=120, height=36,
-            font=ctk.CTkFont(size=13, weight="bold"), command=self._buka_ubah_password,
-        ).grid(row=0, column=6, rowspan=2, padx=(6, 14), pady=12)
+            text_color=tema.TEXT, hover_color=tema.HOVER_PANEL,
+            font=ctk.CTkFont(size=13, weight="bold"), command=lambda: self.on_open_pengaturan(),
+        )
+        self.tombol_pengaturan.grid(row=0, column=4, rowspan=2, padx=(6, 14), pady=12)
 
         # ---------- konten dua kolom ----------
         content = ctk.CTkFrame(self, fg_color="transparent")
@@ -201,7 +207,8 @@ class LobbyPage(ctk.CTkFrame):
         self.search_btn.grid(row=5, column=0, padx=16, pady=(10, 14), sticky="ew")
 
         self.session_label = ctk.CTkLabel(side_panel, text="", justify="left", anchor="w",
-                                          text_color=tema.MUTED, font=ctk.CTkFont(size=12))
+                                          text_color=tema.warna_tier("GOLD")[0],
+                                          font=ctk.CTkFont(size=16, weight="bold"))
         self.session_label.grid(row=6, column=0, padx=16, pady=(0, 8), sticky="ew")
         self.pratinjau = PratinjauSesi(side_panel)
         self.pratinjau.grid(row=7, column=0, padx=16, sticky="ew")
@@ -296,10 +303,35 @@ class LobbyPage(ctk.CTkFrame):
         self.refresh()
         return hasil
 
-    def _buka_ubah_password(self):
-        user = self.get_state()["user"]
-        if user:
-            DialogUbahPassword(self.winfo_toplevel(), self.auth, user.nickname)
+    def _aktifkan_klik_profil(self):
+        def sorot(nyala):
+            self.profil.configure(fg_color=tema.HOVER_PANEL if nyala else "transparent")
+
+        def keluar(_e=None):
+            # Leave juga terpicu saat pindah antar anak kartu; cek dulu pointer masih di dalam atau tidak
+            lokasi = self.winfo_containing(*self.winfo_pointerxy())
+            while lokasi is not None and lokasi is not self.profil:
+                lokasi = getattr(lokasi, "master", None)
+            if lokasi is None:
+                sorot(False)
+
+        def pasang(widget):
+            try:
+                widget.configure(cursor="hand2")
+            except (ValueError, tk.TclError):
+                pass
+            widget.bind("<Enter>", lambda _e: sorot(True), add="+")
+            widget.bind("<Leave>", keluar, add="+")
+            widget.bind("<ButtonRelease-1>", lambda _e: self._buka_riwayat_session(), add="+")
+            if isinstance(widget, ctk.CTkFrame):  # label CTk meneruskan bind ke bagian dalamnya sendiri
+                for anak in widget.winfo_children():
+                    pasang(anak)
+
+        pasang(self.profil)
+
+    def _buka_riwayat_session(self):
+        if self.on_open_riwayat is not None:
+            self.on_open_riwayat()
 
     def _handle_remove(self, slot_idx: int):
         state = self.get_state()

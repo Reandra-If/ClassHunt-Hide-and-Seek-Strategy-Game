@@ -1,54 +1,54 @@
 {
   "host": {
     "nickname": "Putri",
-    "tier": "PLATINUM",
-    "stars": 0,
+    "tier": "GOLD",
+    "stars": 7,
     "riwayat_role": [
       "S",
       "S",
+      "S",
+      "S",
+      "S",
       "H",
       "S",
       "S",
       "S",
-      "S",
-      "S",
-      "H",
       "S"
     ],
-    "koin": 2285,
-    "xp": 3245,
-    "total_menang": 7,
-    "total_kalah": 6,
+    "koin": 1680,
+    "xp": 2630,
+    "total_menang": 5,
+    "total_kalah": 5,
     "riwayat_map": {
-      "Ruang Kelas Utama": 3,
-      "Perpustakaan Sekolah": 3,
-      "Laboratorium Komputer": 3,
+      "Ruang Kelas Utama": 2,
+      "Perpustakaan Sekolah": 2,
+      "Laboratorium Komputer": 2,
       "Lapangan & Koridor": 2,
       "Kantin & Taman Belakang": 2
     },
     "sesi": {
-      "nomor": 5,
+      "nomor": 4,
       "maps": [
-        "Laboratorium Komputer",
-        "Lapangan & Koridor",
-        "Kantin & Taman Belakang"
+        "Kantin & Taman Belakang",
+        "Ruang Kelas Utama",
+        "Perpustakaan Sekolah"
       ],
       "urutan_rotasi": [
-        "Ruang Kelas Utama",
-        "Perpustakaan Sekolah",
         "Laboratorium Komputer",
         "Lapangan & Koridor",
-        "Kantin & Taman Belakang"
+        "Kantin & Taman Belakang",
+        "Ruang Kelas Utama",
+        "Perpustakaan Sekolah"
       ],
-      "rank_awal": "GOLD (7/10 poin)",
+      "rank_awal": "GOLD (8/10 poin)",
       "hasil": [
         {
-          "nama": "Laboratorium Komputer",
+          "nama": "Kantin & Taman Belakang",
           "peran": "SURVIVOR",
-          "menang": true,
-          "poin_rank": 3,
-          "koin": 260,
-          "xp": 260
+          "menang": false,
+          "poin_rank": -1,
+          "koin": 120,
+          "xp": 130
         }
       ],
       "indeks": 1
@@ -60,7 +60,8 @@
       "Jebakan": 0
     },
     "email": "putri@classhunt.local",
-    "password_hash": "pbkdf2_sha256$100000$d3dce099f715ad4448665f517103ceed$42237ecbe2ef798557de062b7e3ac6a60884e0ac47b22d07f7d6664673cae669"
+    "password_hash": "pbkdf2_sha256$100000$d3dce099f715ad4448665f517103ceed$42237ecbe2ef798557de062b7e3ac6a60884e0ac47b22d07f7d6664673cae669",
+    "riwayat_sesi": []
   },
   "pemain": [
     {
@@ -76,7 +77,8 @@
       "sesi": null,
       "item": {},
       "email": "bob@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$0190f0e54e7f6db123b4763e4cf95f27$e79d542e214d8744fcd072e4729f94402975f92177c40452b26c70a71f0f6c07"
+      "password_hash": "pbkdf2_sha256$100000$0190f0e54e7f6db123b4763e4cf95f27$e79d542e214d8744fcd072e4729f94402975f92177c40452b26c70a71f0f6c07",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Charlie",
@@ -101,7 +103,8 @@
       "sesi": null,
       "item": {},
       "email": "charlie@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e366316090d5c6973ea526687f227cb4$ac912d3aad6270ce650b9c753c6e5dc4e82b6cf607a9d30ea1ab56a245e363eb"
+      "password_hash": "pbkdf2_sha256$100000$e366316090d5c6973ea526687f227cb4$ac912d3aad6270ce650b9c753c6e5dc4e82b6cf607a9d30ea1ab56a245e363eb",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Diana",
@@ -122,7 +125,8 @@
       "sesi": null,
       "item": {},
       "email": "diana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$09b335c317ded361905eda91f6916a21$a146a0fe29d55ae6a27e8d05eeab211842395738921dd118c27f5b7ee1c7d5ac"
+      "password_hash": "pbkdf2_sha256$100000$09b335c317ded361905eda91f6916a21$a146a0fe29d55ae6a27e8d05eeab211842395738921dd118c27f5b7ee1c7d5ac",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eve",
@@ -137,7 +141,8 @@
       "sesi": null,
       "item": {},
       "email": "eve@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d8a5f71b04a5a6706a4c2f472e8452f6$1b403bf2314ec1dc46f2048497f7847ba83f8856c5a1037ef073a3cdf28d588a"
+      "password_hash": "pbkdf2_sha256$100000$d8a5f71b04a5a6706a4c2f472e8452f6$1b403bf2314ec1dc46f2048497f7847ba83f8856c5a1037ef073a3cdf28d588a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Frank",
@@ -152,12 +157,13 @@
       "sesi": null,
       "item": {},
       "email": "frank@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c2accc3cb25d1787a269e733d100ebdc$fb0866042b49b4f9bc342af3855e66b0eefdfce3bc6701625b0af18c14bac4e7"
+      "password_hash": "pbkdf2_sha256$100000$c2accc3cb25d1787a269e733d100ebdc$fb0866042b49b4f9bc342af3855e66b0eefdfce3bc6701625b0af18c14bac4e7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Reandra",
-      "tier": "DIAMOND",
-      "stars": 1,
+      "tier": "PLATINUM",
+      "stars": 6,
       "riwayat_role": [
         "H",
         "S",
@@ -165,26 +171,24 @@
         "S",
         "S",
         "S",
-        "S",
-        "S",
-        "S",
         "S"
       ],
-      "koin": 4380,
-      "xp": 4400,
-      "total_menang": 8,
-      "total_kalah": 2,
+      "koin": 3360,
+      "xp": 3370,
+      "total_menang": 6,
+      "total_kalah": 1,
       "riwayat_map": {
-        "Ruang Kelas Utama": 3,
-        "Perpustakaan Sekolah": 3,
+        "Ruang Kelas Utama": 2,
+        "Perpustakaan Sekolah": 2,
         "Laboratorium Komputer": 1,
         "Lapangan & Koridor": 1,
-        "Kantin & Taman Belakang": 2
+        "Kantin & Taman Belakang": 1
       },
       "sesi": null,
       "item": {},
       "email": "reandra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e9af1c116ce3f41eb05c4e42d5c23f1c$678e246b1f99b0b8fa81183e1232ea3dd828f48760c116b7706bfa949df8d4a4"
+      "password_hash": "pbkdf2_sha256$100000$e9af1c116ce3f41eb05c4e42d5c23f1c$678e246b1f99b0b8fa81183e1232ea3dd828f48760c116b7706bfa949df8d4a4",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Nabil",
@@ -215,7 +219,8 @@
       "sesi": null,
       "item": {},
       "email": "nabil@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e884a1cec10f7bdf0bea5397e07d8e66$a54ea4b291c11861cda2994e0614f9670e24b1ca214aec920fc25bbc245d378e"
+      "password_hash": "pbkdf2_sha256$100000$e884a1cec10f7bdf0bea5397e07d8e66$a54ea4b291c11861cda2994e0614f9670e24b1ca214aec920fc25bbc245d378e",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Gina",
@@ -240,7 +245,8 @@
       "sesi": null,
       "item": {},
       "email": "gina@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$86a72629ccafe4550a04eaeca5331ad7$a71b7c746f7970f787e62fc9cf21ff84c8bf90c365ffba565b21f3e1ec8eb709"
+      "password_hash": "pbkdf2_sha256$100000$86a72629ccafe4550a04eaeca5331ad7$a71b7c746f7970f787e62fc9cf21ff84c8bf90c365ffba565b21f3e1ec8eb709",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana",
@@ -261,28 +267,24 @@
       "sesi": null,
       "item": {},
       "email": "hana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3d6888cac5d94b035e87c56b5d86de60$b48ca29fd356cf48698464fe18308d040ee974ab5178ba8f2791cf6ac6fe21f9"
+      "password_hash": "pbkdf2_sha256$100000$3d6888cac5d94b035e87c56b5d86de60$b48ca29fd356cf48698464fe18308d040ee974ab5178ba8f2791cf6ac6fe21f9",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ivan",
       "tier": "GOLD",
-      "stars": 7,
-      "riwayat_role": [
-        "S",
-        "S"
-      ],
-      "koin": 550,
-      "xp": 550,
-      "total_menang": 2,
+      "stars": 1,
+      "riwayat_role": [],
+      "koin": 0,
+      "xp": 0,
+      "total_menang": 0,
       "total_kalah": 0,
-      "riwayat_map": {
-        "Perpustakaan Sekolah": 1,
-        "Laboratorium Komputer": 1
-      },
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "ivan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c91de5191c5c76d237d58c23e3625d75$0aa1104cd8da4dd0c34d17005f27d6b3771fd35dc0f4e1fa3b8bbd82cdb9437f"
+      "password_hash": "pbkdf2_sha256$100000$c91de5191c5c76d237d58c23e3625d75$0aa1104cd8da4dd0c34d17005f27d6b3771fd35dc0f4e1fa3b8bbd82cdb9437f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko",
@@ -297,7 +299,8 @@
       "sesi": null,
       "item": {},
       "email": "joko@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$61dd8f9587f62b00d22371104872c00d$b85d80be62171828710a171ccc976ccc2d82f98663b233fe3851556b0404f89d"
+      "password_hash": "pbkdf2_sha256$100000$61dd8f9587f62b00d22371104872c00d$b85d80be62171828710a171ccc976ccc2d82f98663b233fe3851556b0404f89d",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Pratama",
@@ -316,7 +319,8 @@
       "sesi": null,
       "item": {},
       "email": "aditya.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6400a1b0f3d1bf40c5a2b281b510d9f2$4720f253d648078743d4797dd848562b801a29decd7a2c11659770d9ade61431"
+      "password_hash": "pbkdf2_sha256$100000$6400a1b0f3d1bf40c5a2b281b510d9f2$4720f253d648078743d4797dd848562b801a29decd7a2c11659770d9ade61431",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Pratama",
@@ -335,7 +339,8 @@
       "sesi": null,
       "item": {},
       "email": "bima.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d86e82e27ce1258d43406c1fa237fd65$b25db98a39e55c4d24233e38aede76feb9d812a5b85499c0e2b3d73403da7f3c"
+      "password_hash": "pbkdf2_sha256$100000$d86e82e27ce1258d43406c1fa237fd65$b25db98a39e55c4d24233e38aede76feb9d812a5b85499c0e2b3d73403da7f3c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Pratama",
@@ -350,7 +355,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$cf33c9241f70fc5501bdcd30d69ecf92$25db6eab5b1757f7e728b7cec8d3053f435d2a44b4fbc275f08ed2bf3656fc40"
+      "password_hash": "pbkdf2_sha256$100000$cf33c9241f70fc5501bdcd30d69ecf92$25db6eab5b1757f7e728b7cec8d3053f435d2a44b4fbc275f08ed2bf3656fc40",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Pratama",
@@ -365,7 +371,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$93fa92b8e389aad83a82c6e733d50739$1398b42a219f408006ff626270d202f15369411abf01b2b29fd132f7822b3ea1"
+      "password_hash": "pbkdf2_sha256$100000$93fa92b8e389aad83a82c6e733d50739$1398b42a219f408006ff626270d202f15369411abf01b2b29fd132f7822b3ea1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Pratama",
@@ -384,7 +391,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$83b77492c2286011881a2bb57c24e7aa$c26d07bf2b4a86682058bf1df5ab37e9a74377b68ac7cf56d62591a9638a124c"
+      "password_hash": "pbkdf2_sha256$100000$83b77492c2286011881a2bb57c24e7aa$c26d07bf2b4a86682058bf1df5ab37e9a74377b68ac7cf56d62591a9638a124c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Pratama",
@@ -399,7 +407,8 @@
       "sesi": null,
       "item": {},
       "email": "fajar.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$00d6314f8b900976eda552e34dccc023$9877f6f1c375ed374978072643d3203d2556812a35a1fb5a5be76241cfe7aae0"
+      "password_hash": "pbkdf2_sha256$100000$00d6314f8b900976eda552e34dccc023$9877f6f1c375ed374978072643d3203d2556812a35a1fb5a5be76241cfe7aae0",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Pratama",
@@ -418,7 +427,8 @@
       "sesi": null,
       "item": {},
       "email": "galih.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6b075318307d39540e6195e5c5f371a1$3358b506aebcff978285d46790d837abe0fae36eae1fe7fdeb231ee152e4aa5a"
+      "password_hash": "pbkdf2_sha256$100000$6b075318307d39540e6195e5c5f371a1$3358b506aebcff978285d46790d837abe0fae36eae1fe7fdeb231ee152e4aa5a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Pratama",
@@ -439,7 +449,8 @@
       "sesi": null,
       "item": {},
       "email": "hana.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e93fbef8c2fbb6b9106a99b229c1641d$683a1e7967e58ca666afd02e7d83c7b6249bef3fd4c841fa3a74750e705e54f2"
+      "password_hash": "pbkdf2_sha256$100000$e93fbef8c2fbb6b9106a99b229c1641d$683a1e7967e58ca666afd02e7d83c7b6249bef3fd4c841fa3a74750e705e54f2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Pratama",
@@ -458,7 +469,8 @@
       "sesi": null,
       "item": {},
       "email": "ilham.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$9f29d44a53ccc4135484f46993164d04$1b91eb8bdda7d675711155ac99f8640e2e4e38aaef0528a4d0d3bdc58c5243ac"
+      "password_hash": "pbkdf2_sha256$100000$9f29d44a53ccc4135484f46993164d04$1b91eb8bdda7d675711155ac99f8640e2e4e38aaef0528a4d0d3bdc58c5243ac",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Pratama",
@@ -473,7 +485,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7b03c5de2d1bfd63b1c035b5b66d19a5$bf97e7b33923e926454341a655a31fac8695bd71481d3a08838a9a703aea50d8"
+      "password_hash": "pbkdf2_sha256$100000$7b03c5de2d1bfd63b1c035b5b66d19a5$bf97e7b33923e926454341a655a31fac8695bd71481d3a08838a9a703aea50d8",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Pratama",
@@ -492,7 +505,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$65f2bdd9c112644dd19efcea01788946$225616377c8ea84482e26cbb290b61f8e40317dfa99c4a980ec5282193a69ca2"
+      "password_hash": "pbkdf2_sha256$100000$65f2bdd9c112644dd19efcea01788946$225616377c8ea84482e26cbb290b61f8e40317dfa99c4a980ec5282193a69ca2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Pratama",
@@ -507,7 +521,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7ce6b1477c6c9efefcf84df0896ed58e$93046353cdb5cb3a88b80a0d979c0c6162c6564c546cfe205e0242dbee723dc5"
+      "password_hash": "pbkdf2_sha256$100000$7ce6b1477c6c9efefcf84df0896ed58e$93046353cdb5cb3a88b80a0d979c0c6162c6564c546cfe205e0242dbee723dc5",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Pratama",
@@ -526,7 +541,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f6ac6d8d81545b0c99c49498877e1574$67da293768a90d52836147522f8ffb6b70d316545c29cd8f35ca67a18169971e"
+      "password_hash": "pbkdf2_sha256$100000$f6ac6d8d81545b0c99c49498877e1574$67da293768a90d52836147522f8ffb6b70d316545c29cd8f35ca67a18169971e",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Pratama",
@@ -545,7 +561,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7b568e6061128ba6c87cb8b8237cf49e$a98bd757efa2d8b1ddcf5449da8fc475f47066805d91f3343a513478d5ee8734"
+      "password_hash": "pbkdf2_sha256$100000$7b568e6061128ba6c87cb8b8237cf49e$a98bd757efa2d8b1ddcf5449da8fc475f47066805d91f3343a513478d5ee8734",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Pratama",
@@ -565,7 +582,8 @@
       "sesi": null,
       "item": {},
       "email": "omar.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7d750d77fd431a538feae144a7955b20$71b4a95f843996e089ca749d6f19eb8e379fcb7aa2cf64a2bca043f2883370e0"
+      "password_hash": "pbkdf2_sha256$100000$7d750d77fd431a538feae144a7955b20$71b4a95f843996e089ca749d6f19eb8e379fcb7aa2cf64a2bca043f2883370e0",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Pratama",
@@ -584,7 +602,8 @@
       "sesi": null,
       "item": {},
       "email": "putri.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$9a5c9efc408658d5f70488e3cb3822d0$f56da0d9dab1d830a39457b272c392064904d4ba9f543e88068dbcdeb8ac50bb"
+      "password_hash": "pbkdf2_sha256$100000$9a5c9efc408658d5f70488e3cb3822d0$f56da0d9dab1d830a39457b272c392064904d4ba9f543e88068dbcdeb8ac50bb",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Pratama",
@@ -599,7 +618,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d374c5281121bc77c9c6e86b4f47c939$77a39d7ba7e15e4b1a78016a7ee0d56b1a426e05ea070742ce3bd58dc040cf0c"
+      "password_hash": "pbkdf2_sha256$100000$d374c5281121bc77c9c6e86b4f47c939$77a39d7ba7e15e4b1a78016a7ee0d56b1a426e05ea070742ce3bd58dc040cf0c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Pratama",
@@ -614,7 +634,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$bb834bb181b65f147005208f7eed86c2$26d91379e182718c628e018fc5faa8792d64907b4f86e78c696e7708ead83d5d"
+      "password_hash": "pbkdf2_sha256$100000$bb834bb181b65f147005208f7eed86c2$26d91379e182718c628e018fc5faa8792d64907b4f86e78c696e7708ead83d5d",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Pratama",
@@ -633,7 +654,8 @@
       "sesi": null,
       "item": {},
       "email": "sinta.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$448a40bf77a4a0cd3f2880da4f011e2e$9a811dac9ab3b62afc299357a1444964b355cffe2734513bae3ab58f1c58f725"
+      "password_hash": "pbkdf2_sha256$100000$448a40bf77a4a0cd3f2880da4f011e2e$9a811dac9ab3b62afc299357a1444964b355cffe2734513bae3ab58f1c58f725",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Pratama",
@@ -648,7 +670,8 @@
       "sesi": null,
       "item": {},
       "email": "taufik.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7514b45c47bfa5979583a8838a68504a$fa5d55886db20cf45002ae6a7fbb698b0f05b76abe37e6cfe641dda83ec715d8"
+      "password_hash": "pbkdf2_sha256$100000$7514b45c47bfa5979583a8838a68504a$fa5d55886db20cf45002ae6a7fbb698b0f05b76abe37e6cfe641dda83ec715d8",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Pratama",
@@ -667,7 +690,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2a360e2354002dc6d08bf9a24092b0b9$33593edde71d14ea33cd8e5ef33d3abd40d33cf93fd6b0f2da14d013dbba7012"
+      "password_hash": "pbkdf2_sha256$100000$2a360e2354002dc6d08bf9a24092b0b9$33593edde71d14ea33cd8e5ef33d3abd40d33cf93fd6b0f2da14d013dbba7012",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Pratama",
@@ -682,7 +706,8 @@
       "sesi": null,
       "item": {},
       "email": "vino.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2911ba4d43638c3d4c35936dc3e3981a$ed51099428fccb49ccd268beae460617779a8c86271c377b705fc1eed4976f91"
+      "password_hash": "pbkdf2_sha256$100000$2911ba4d43638c3d4c35936dc3e3981a$ed51099428fccb49ccd268beae460617779a8c86271c377b705fc1eed4976f91",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Wulan Pratama",
@@ -701,7 +726,8 @@
       "sesi": null,
       "item": {},
       "email": "wulan.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$eea3938359781210a001fbcf16dd4438$03510256d0143a5a4fbeebb8ae53c0c41e3fb7a87bea8c073f382467719e69a4"
+      "password_hash": "pbkdf2_sha256$100000$eea3938359781210a001fbcf16dd4438$03510256d0143a5a4fbeebb8ae53c0c41e3fb7a87bea8c073f382467719e69a4",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Yoga Pratama",
@@ -716,7 +742,8 @@
       "sesi": null,
       "item": {},
       "email": "yoga.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$66c6b87437f090319e6a2aaefd4ab4c1$de809ab4a3d89e7246d7d50a009e39119022e5839ca10bbde99192fca2336631"
+      "password_hash": "pbkdf2_sha256$100000$66c6b87437f090319e6a2aaefd4ab4c1$de809ab4a3d89e7246d7d50a009e39119022e5839ca10bbde99192fca2336631",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Zahra Pratama",
@@ -737,7 +764,8 @@
       "sesi": null,
       "item": {},
       "email": "zahra.pratama@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$711051205692ebd8e55c9b6cfad4d412$59c4065c00819f8f2b4078c5ddc72fcfc4d18e5ed5e0d580c5be11aa4fce3bc5"
+      "password_hash": "pbkdf2_sha256$100000$711051205692ebd8e55c9b6cfad4d412$59c4065c00819f8f2b4078c5ddc72fcfc4d18e5ed5e0d580c5be11aa4fce3bc5",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Saputra",
@@ -756,7 +784,8 @@
       "sesi": null,
       "item": {},
       "email": "aditya.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$9fde2fb2838e8182f7be2c7146197549$1fff82680131a2dc49ca1c75bd8d9832892b5492a69f44bf2a0ed0897e0b15a6"
+      "password_hash": "pbkdf2_sha256$100000$9fde2fb2838e8182f7be2c7146197549$1fff82680131a2dc49ca1c75bd8d9832892b5492a69f44bf2a0ed0897e0b15a6",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Saputra",
@@ -771,7 +800,8 @@
       "sesi": null,
       "item": {},
       "email": "bima.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$b452b05625940b94a1ee6192449fa282$23e274088d9257ad5e9f346e6b5082049cd90e8afe39f6463f02d06c74277aa1"
+      "password_hash": "pbkdf2_sha256$100000$b452b05625940b94a1ee6192449fa282$23e274088d9257ad5e9f346e6b5082049cd90e8afe39f6463f02d06c74277aa1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Saputra",
@@ -786,7 +816,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$1ae1d5993b2c0079417e958e7dc4fd7b$7594ea1624b2c7d54a78d21bca56ccd49e9e19b7c70d977759d07f3e505d4a6b"
+      "password_hash": "pbkdf2_sha256$100000$1ae1d5993b2c0079417e958e7dc4fd7b$7594ea1624b2c7d54a78d21bca56ccd49e9e19b7c70d977759d07f3e505d4a6b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Saputra",
@@ -801,7 +832,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6acfaa090afbbcefa83d8c6fd1cd3711$a6293f42caf6279115be63baf280b0a8da011388e6285673bfc794a629e08666"
+      "password_hash": "pbkdf2_sha256$100000$6acfaa090afbbcefa83d8c6fd1cd3711$a6293f42caf6279115be63baf280b0a8da011388e6285673bfc794a629e08666",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Saputra",
@@ -820,7 +852,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$177c7d45407e1a7f35883e325fc02c4e$92e44928edf7d68b7bf9711ba1fc353882398ac16b1e855284fa9226ffebcdf3"
+      "password_hash": "pbkdf2_sha256$100000$177c7d45407e1a7f35883e325fc02c4e$92e44928edf7d68b7bf9711ba1fc353882398ac16b1e855284fa9226ffebcdf3",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Saputra",
@@ -835,7 +868,8 @@
       "sesi": null,
       "item": {},
       "email": "fajar.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$1d5229c3c17fd72b62ec064dae6e9e6d$6eee8b6eee1d80f4960dafbc5a036840d10ab89ace662e1605b06d9006f2b1f7"
+      "password_hash": "pbkdf2_sha256$100000$1d5229c3c17fd72b62ec064dae6e9e6d$6eee8b6eee1d80f4960dafbc5a036840d10ab89ace662e1605b06d9006f2b1f7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Saputra",
@@ -854,7 +888,8 @@
       "sesi": null,
       "item": {},
       "email": "galih.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$22f4d54ebc1734f06e19253fb54766d5$504bb66fde4132be85ac1631c844c185c6d7d3f572a410e24271e1c189aa2d6f"
+      "password_hash": "pbkdf2_sha256$100000$22f4d54ebc1734f06e19253fb54766d5$504bb66fde4132be85ac1631c844c185c6d7d3f572a410e24271e1c189aa2d6f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Saputra",
@@ -869,7 +904,8 @@
       "sesi": null,
       "item": {},
       "email": "hana.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f83e8726ed31b9b3227a7144adf2e8d8$9028a197da70e30ed7c2c7833909621b49ea1e0d2acff59cfe8885ce646194d2"
+      "password_hash": "pbkdf2_sha256$100000$f83e8726ed31b9b3227a7144adf2e8d8$9028a197da70e30ed7c2c7833909621b49ea1e0d2acff59cfe8885ce646194d2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Saputra",
@@ -888,7 +924,8 @@
       "sesi": null,
       "item": {},
       "email": "ilham.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$755f8efe6e0b2a0d397fcfc079bf51f5$1f0539efea8b76fca5c838ee82a08510de3e0bcddb6af5c8b0017c63abb5cf43"
+      "password_hash": "pbkdf2_sha256$100000$755f8efe6e0b2a0d397fcfc079bf51f5$1f0539efea8b76fca5c838ee82a08510de3e0bcddb6af5c8b0017c63abb5cf43",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Saputra",
@@ -903,7 +940,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$1b5396864943fdf7398b6562b3e3d059$34ea73292bd6d3758ea5714c1a8c7dc91b37792eae244e28609e1e488f9b40ee"
+      "password_hash": "pbkdf2_sha256$100000$1b5396864943fdf7398b6562b3e3d059$34ea73292bd6d3758ea5714c1a8c7dc91b37792eae244e28609e1e488f9b40ee",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Saputra",
@@ -918,7 +956,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$ea399aed3fb5fd02422377b334d8d7f8$0baf07912ee8deaeaaa64703cf898f25ef5be7ad85614b2150016f1ee2dd44e5"
+      "password_hash": "pbkdf2_sha256$100000$ea399aed3fb5fd02422377b334d8d7f8$0baf07912ee8deaeaaa64703cf898f25ef5be7ad85614b2150016f1ee2dd44e5",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Saputra",
@@ -937,7 +976,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3fde6b66b4b7bea160fb29ea8bb10586$75d09cf5c25eaa89674da0307f313676db4d1bebd1501296af376c4f4c2d8da3"
+      "password_hash": "pbkdf2_sha256$100000$3fde6b66b4b7bea160fb29ea8bb10586$75d09cf5c25eaa89674da0307f313676db4d1bebd1501296af376c4f4c2d8da3",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Saputra",
@@ -952,7 +992,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$68a2f67d1ef337d48119ce0e640f0535$ec30d2e41dd5dda71feaf16f34066abc0c86a452ea2f3bd53830f4ef84a97b06"
+      "password_hash": "pbkdf2_sha256$100000$68a2f67d1ef337d48119ce0e640f0535$ec30d2e41dd5dda71feaf16f34066abc0c86a452ea2f3bd53830f4ef84a97b06",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Saputra",
@@ -973,7 +1014,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$5e5897fc0edf966cdf87afb13cb68715$3e005939e5ac1189f9eab883f0c29420bea1b7b33d5d574ed3bacc6a0176aced"
+      "password_hash": "pbkdf2_sha256$100000$5e5897fc0edf966cdf87afb13cb68715$3e005939e5ac1189f9eab883f0c29420bea1b7b33d5d574ed3bacc6a0176aced",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Saputra",
@@ -988,7 +1030,8 @@
       "sesi": null,
       "item": {},
       "email": "omar.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$4a9b2cc6bcd27f01cade15a904714bc2$12d094881ce02845722a1d8009632fbc4bfd58c8403daddb84999e82979a8a64"
+      "password_hash": "pbkdf2_sha256$100000$4a9b2cc6bcd27f01cade15a904714bc2$12d094881ce02845722a1d8009632fbc4bfd58c8403daddb84999e82979a8a64",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Saputra",
@@ -1003,7 +1046,8 @@
       "sesi": null,
       "item": {},
       "email": "putri.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$98889a7aaa17c368fd6d4ce0208f6369$170d563ce6bb0d6fadea5581784902da6ece221d4d28a1079b1ef5bc6e267dd7"
+      "password_hash": "pbkdf2_sha256$100000$98889a7aaa17c368fd6d4ce0208f6369$170d563ce6bb0d6fadea5581784902da6ece221d4d28a1079b1ef5bc6e267dd7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Saputra",
@@ -1022,7 +1066,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$9ea0e5ec3dcfc92927583368606b5ece$02b09895db0e9006b0377c083412e0ab09fd619bd35a27bfb8f0952647646f35"
+      "password_hash": "pbkdf2_sha256$100000$9ea0e5ec3dcfc92927583368606b5ece$02b09895db0e9006b0377c083412e0ab09fd619bd35a27bfb8f0952647646f35",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Saputra",
@@ -1041,7 +1086,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$442a379fe58928ea12b3fa9dd4751ff7$639e0b6f91e39a5a6247042d979ddee97adfc66f36e10c68627c95b95a69bf33"
+      "password_hash": "pbkdf2_sha256$100000$442a379fe58928ea12b3fa9dd4751ff7$639e0b6f91e39a5a6247042d979ddee97adfc66f36e10c68627c95b95a69bf33",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Saputra",
@@ -1060,7 +1106,8 @@
       "sesi": null,
       "item": {},
       "email": "sinta.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$5c8d2fb540e3e2c26410505b84dbb8dc$7cd6d2287d3234841cd5e6df3637522866f18e9bfc1c2ce2ed18637908c741de"
+      "password_hash": "pbkdf2_sha256$100000$5c8d2fb540e3e2c26410505b84dbb8dc$7cd6d2287d3234841cd5e6df3637522866f18e9bfc1c2ce2ed18637908c741de",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Saputra",
@@ -1075,7 +1122,8 @@
       "sesi": null,
       "item": {},
       "email": "taufik.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d4248d6749198440c80fe33445837c3e$f7e4e1f642198871c32e36522f91cd784ad6045de8a190c165d22616e33cac46"
+      "password_hash": "pbkdf2_sha256$100000$d4248d6749198440c80fe33445837c3e$f7e4e1f642198871c32e36522f91cd784ad6045de8a190c165d22616e33cac46",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Saputra",
@@ -1094,7 +1142,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2bd9ae7c630bd1dd6f9b916d23565d35$5ac75ca6128e2b24f3787b63069fccf773e9bd70093feb749f6680a0ae48db81"
+      "password_hash": "pbkdf2_sha256$100000$2bd9ae7c630bd1dd6f9b916d23565d35$5ac75ca6128e2b24f3787b63069fccf773e9bd70093feb749f6680a0ae48db81",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Saputra",
@@ -1113,7 +1162,8 @@
       "sesi": null,
       "item": {},
       "email": "vino.saputra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a29e593a7d95159c0fd5c3515e0a729b$2094f7c14d9d1a4b8394e67f475713189459095a2705b1ec338c86cb01ac55d7"
+      "password_hash": "pbkdf2_sha256$100000$a29e593a7d95159c0fd5c3515e0a729b$2094f7c14d9d1a4b8394e67f475713189459095a2705b1ec338c86cb01ac55d7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Nugroho",
@@ -1128,7 +1178,8 @@
       "sesi": null,
       "item": {},
       "email": "aditya.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e1ae4aea1363a4e290d92eefc83fc04e$1a815d859fd31a30d679fca791adfcbe7030b3c1d056f7f712247d81eceb2b08"
+      "password_hash": "pbkdf2_sha256$100000$e1ae4aea1363a4e290d92eefc83fc04e$1a815d859fd31a30d679fca791adfcbe7030b3c1d056f7f712247d81eceb2b08",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Nugroho",
@@ -1143,7 +1194,8 @@
       "sesi": null,
       "item": {},
       "email": "bima.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$4c3e2fe454fe947ca20ce969ccd0c598$f03713ebf2f26b6557a96cb54b00455a6f98ea10ec00ffe621d503aa2942ecf1"
+      "password_hash": "pbkdf2_sha256$100000$4c3e2fe454fe947ca20ce969ccd0c598$f03713ebf2f26b6557a96cb54b00455a6f98ea10ec00ffe621d503aa2942ecf1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Nugroho",
@@ -1158,7 +1210,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$89d0033c876fe2c4894cc8b21999cdf2$46ca24cb6316e08cc3f2a084e2f57062e81f87bd02cd5c10854d03305d4a9f17"
+      "password_hash": "pbkdf2_sha256$100000$89d0033c876fe2c4894cc8b21999cdf2$46ca24cb6316e08cc3f2a084e2f57062e81f87bd02cd5c10854d03305d4a9f17",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Nugroho",
@@ -1173,7 +1226,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$90f0b366331616a551c306a8f8559904$bd9434608d0100ef565c457ab039ed9dadad18d3f9a7ffa4e62ec5afbf2110d3"
+      "password_hash": "pbkdf2_sha256$100000$90f0b366331616a551c306a8f8559904$bd9434608d0100ef565c457ab039ed9dadad18d3f9a7ffa4e62ec5afbf2110d3",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Nugroho",
@@ -1188,7 +1242,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$aba56c76cd8c94968f342a28f8953a14$ef6aee57732c3feddf67a61af61a01b1ab4aca3409fab9087917328db07289e3"
+      "password_hash": "pbkdf2_sha256$100000$aba56c76cd8c94968f342a28f8953a14$ef6aee57732c3feddf67a61af61a01b1ab4aca3409fab9087917328db07289e3",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Nugroho",
@@ -1203,7 +1258,8 @@
       "sesi": null,
       "item": {},
       "email": "fajar.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a2d4f618bd9e4fbcf5430b304262668c$fec9f56586f5ccc7e19f9d90bc689c2990eb6d19848b6ea578d530bac1f60612"
+      "password_hash": "pbkdf2_sha256$100000$a2d4f618bd9e4fbcf5430b304262668c$fec9f56586f5ccc7e19f9d90bc689c2990eb6d19848b6ea578d530bac1f60612",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Nugroho",
@@ -1218,7 +1274,8 @@
       "sesi": null,
       "item": {},
       "email": "galih.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a9e1a8192e064c6213385409c46575aa$e896f109488fdaee314bdc894947b7940493bf128ec2a500604454148b799f11"
+      "password_hash": "pbkdf2_sha256$100000$a9e1a8192e064c6213385409c46575aa$e896f109488fdaee314bdc894947b7940493bf128ec2a500604454148b799f11",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Nugroho",
@@ -1233,7 +1290,8 @@
       "sesi": null,
       "item": {},
       "email": "hana.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3259c514d7bec7ed1db1177d2306e675$d8be92104706ef367b1161c889c3bb5847d08d2b0d228179842a66c4c2e68d2d"
+      "password_hash": "pbkdf2_sha256$100000$3259c514d7bec7ed1db1177d2306e675$d8be92104706ef367b1161c889c3bb5847d08d2b0d228179842a66c4c2e68d2d",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Nugroho",
@@ -1248,7 +1306,8 @@
       "sesi": null,
       "item": {},
       "email": "ilham.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$12513c455a5a9f65ffc8aafeaaad0ec2$f975b0b65e9e65e4c432193d1b151cc35e56ce04868664a9ff52461f839599ba"
+      "password_hash": "pbkdf2_sha256$100000$12513c455a5a9f65ffc8aafeaaad0ec2$f975b0b65e9e65e4c432193d1b151cc35e56ce04868664a9ff52461f839599ba",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Nugroho",
@@ -1263,7 +1322,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$376a8b72b14e415e0cc657747c50a86e$9eab77f867885b099d6daf6d51c716066f2c4728a08aec796b5d99d3eb607eaa"
+      "password_hash": "pbkdf2_sha256$100000$376a8b72b14e415e0cc657747c50a86e$9eab77f867885b099d6daf6d51c716066f2c4728a08aec796b5d99d3eb607eaa",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Nugroho",
@@ -1278,7 +1338,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$947b29db6cf5c153bae769fa7f9f895e$869672d267bc002cf7f4bb509de434600ff3597959cb0b8df6c93c98d42141aa"
+      "password_hash": "pbkdf2_sha256$100000$947b29db6cf5c153bae769fa7f9f895e$869672d267bc002cf7f4bb509de434600ff3597959cb0b8df6c93c98d42141aa",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Nugroho",
@@ -1293,7 +1354,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$76e06c364159e665ae3931ea4ca490f2$5c5b969611b2eaae8a4d4894295b2e6f4f1e2180ddd6f87c7b4201ed20b10f38"
+      "password_hash": "pbkdf2_sha256$100000$76e06c364159e665ae3931ea4ca490f2$5c5b969611b2eaae8a4d4894295b2e6f4f1e2180ddd6f87c7b4201ed20b10f38",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Nugroho",
@@ -1308,7 +1370,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$021fcd306fcbf374c13b36a6ca290c23$04b95a0af508040c223dd4d03cfe9d8906bafb1b85fae118d63973c56b5607d0"
+      "password_hash": "pbkdf2_sha256$100000$021fcd306fcbf374c13b36a6ca290c23$04b95a0af508040c223dd4d03cfe9d8906bafb1b85fae118d63973c56b5607d0",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Nugroho",
@@ -1323,7 +1386,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e1fd1b7a6cf3ed2fe96d7310c040c2d6$68402af86fce5455373b169961d39aba4feefa0057772d78bdd521b0891cafc2"
+      "password_hash": "pbkdf2_sha256$100000$e1fd1b7a6cf3ed2fe96d7310c040c2d6$68402af86fce5455373b169961d39aba4feefa0057772d78bdd521b0891cafc2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Nugroho",
@@ -1338,7 +1402,8 @@
       "sesi": null,
       "item": {},
       "email": "omar.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3460869cf235c30626c188f8774b1ae8$1fc90f8328773c8922cc48a5d480fa75f890458ac1aa086364b06e8ea1b8f8e6"
+      "password_hash": "pbkdf2_sha256$100000$3460869cf235c30626c188f8774b1ae8$1fc90f8328773c8922cc48a5d480fa75f890458ac1aa086364b06e8ea1b8f8e6",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Nugroho",
@@ -1353,7 +1418,8 @@
       "sesi": null,
       "item": {},
       "email": "putri.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f9fb3a6f3e13b8eb431ef72924f25e07$0ee6e33bebe6d08f227140ad4907afcb4353ce159dfd8ee1b0ec7226ebe2bcd2"
+      "password_hash": "pbkdf2_sha256$100000$f9fb3a6f3e13b8eb431ef72924f25e07$0ee6e33bebe6d08f227140ad4907afcb4353ce159dfd8ee1b0ec7226ebe2bcd2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Nugroho",
@@ -1368,7 +1434,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c23897cc26a43dcd4805bdd41d03a644$5396106534a4f24cd8be43caf271dbb984901601a9c7f0c8a87594f06c240978"
+      "password_hash": "pbkdf2_sha256$100000$c23897cc26a43dcd4805bdd41d03a644$5396106534a4f24cd8be43caf271dbb984901601a9c7f0c8a87594f06c240978",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Nugroho",
@@ -1383,7 +1450,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$0553d566a5d11cd32ca551aa68dbf2f8$20cc676b07f3eb3f5d071669e339a69e5aaf501014a8824054dcee30b4e079c0"
+      "password_hash": "pbkdf2_sha256$100000$0553d566a5d11cd32ca551aa68dbf2f8$20cc676b07f3eb3f5d071669e339a69e5aaf501014a8824054dcee30b4e079c0",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Nugroho",
@@ -1398,7 +1466,8 @@
       "sesi": null,
       "item": {},
       "email": "sinta.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$afa36076bd705c7ba5cbaeb8d19f19d4$4b9037238e17ec3e6026446b7676a29f0ef33db0a32098d4876f89a5a20b3780"
+      "password_hash": "pbkdf2_sha256$100000$afa36076bd705c7ba5cbaeb8d19f19d4$4b9037238e17ec3e6026446b7676a29f0ef33db0a32098d4876f89a5a20b3780",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Nugroho",
@@ -1413,7 +1482,8 @@
       "sesi": null,
       "item": {},
       "email": "taufik.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$38de05426d4e7bfeba0b45b2430350f6$10b955260fb9433542a9d544b75b5add5833eb5ae515cb8d5f07a9f14244641f"
+      "password_hash": "pbkdf2_sha256$100000$38de05426d4e7bfeba0b45b2430350f6$10b955260fb9433542a9d544b75b5add5833eb5ae515cb8d5f07a9f14244641f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Nugroho",
@@ -1428,7 +1498,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$8c5106e2bf731339291f89afea898d09$b8d6764facbd62a1e8957a5407ff0ac717860a2810859c4ffc5565b5b38c1976"
+      "password_hash": "pbkdf2_sha256$100000$8c5106e2bf731339291f89afea898d09$b8d6764facbd62a1e8957a5407ff0ac717860a2810859c4ffc5565b5b38c1976",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Nugroho",
@@ -1443,7 +1514,8 @@
       "sesi": null,
       "item": {},
       "email": "vino.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6970ab3aec1e720cfb2a6aca95e1370e$3020ed5fd05b2bde38f1802b547dda0e2fc3bca22de24792bc427a146fb93a36"
+      "password_hash": "pbkdf2_sha256$100000$6970ab3aec1e720cfb2a6aca95e1370e$3020ed5fd05b2bde38f1802b547dda0e2fc3bca22de24792bc427a146fb93a36",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Wulan Nugroho",
@@ -1458,7 +1530,8 @@
       "sesi": null,
       "item": {},
       "email": "wulan.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$4fe070c618996d3a02c92453bf09045b$ecb810e12966809526df5748324d9056ce39cee1118496d412a71df3309c0d53"
+      "password_hash": "pbkdf2_sha256$100000$4fe070c618996d3a02c92453bf09045b$ecb810e12966809526df5748324d9056ce39cee1118496d412a71df3309c0d53",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Yoga Nugroho",
@@ -1473,7 +1546,8 @@
       "sesi": null,
       "item": {},
       "email": "yoga.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$bea24c0ed5d976b28bdf4beabe5f6968$309f62966307272841d1812619fa33fbfb65f15f05156a9fdb6fb7aad433c3e6"
+      "password_hash": "pbkdf2_sha256$100000$bea24c0ed5d976b28bdf4beabe5f6968$309f62966307272841d1812619fa33fbfb65f15f05156a9fdb6fb7aad433c3e6",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Zahra Nugroho",
@@ -1488,7 +1562,8 @@
       "sesi": null,
       "item": {},
       "email": "zahra.nugroho@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a2a1dfa226c4f106cfae04bfc6d689a7$391f2c8d7dd88b5cdf200e7adc92d398bfd6d60bc272a20e0e2dfcf5771523e8"
+      "password_hash": "pbkdf2_sha256$100000$a2a1dfa226c4f106cfae04bfc6d689a7$391f2c8d7dd88b5cdf200e7adc92d398bfd6d60bc272a20e0e2dfcf5771523e8",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Wijaya",
@@ -1503,7 +1578,8 @@
       "sesi": null,
       "item": {},
       "email": "aditya.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3b20f4c3de2b1484147bd76dab27a074$8fd5951cdbb3c1e98d08708bb995bc380c8241d83bcef8eb5aecfcc9901828cf"
+      "password_hash": "pbkdf2_sha256$100000$3b20f4c3de2b1484147bd76dab27a074$8fd5951cdbb3c1e98d08708bb995bc380c8241d83bcef8eb5aecfcc9901828cf",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Wijaya",
@@ -1518,7 +1594,8 @@
       "sesi": null,
       "item": {},
       "email": "bima.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$43a38fb8b6b20eceaaf29fb321d6301b$19d0ee407f64a7b86efc490ed3762329396deb5a369f38ef0bbcb71ba6dc7407"
+      "password_hash": "pbkdf2_sha256$100000$43a38fb8b6b20eceaaf29fb321d6301b$19d0ee407f64a7b86efc490ed3762329396deb5a369f38ef0bbcb71ba6dc7407",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Wijaya",
@@ -1533,7 +1610,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$9d5b157ad08ff054cadfd94c79ccf4aa$8ca0df4cc7f410e5597a8989dae59789523cb42daa034d5accc9791735ff7929"
+      "password_hash": "pbkdf2_sha256$100000$9d5b157ad08ff054cadfd94c79ccf4aa$8ca0df4cc7f410e5597a8989dae59789523cb42daa034d5accc9791735ff7929",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Wijaya",
@@ -1548,7 +1626,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$0ddcc725f9335d03c34c8118025597b1$544e6995b32f59ce97b5660074ac7661e3d1888ee7b06d1b0da4d2cb3968261b"
+      "password_hash": "pbkdf2_sha256$100000$0ddcc725f9335d03c34c8118025597b1$544e6995b32f59ce97b5660074ac7661e3d1888ee7b06d1b0da4d2cb3968261b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Wijaya",
@@ -1563,7 +1642,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6512ad9a49240b3caa0170e716471621$b6e0725b4874a8ff607a7cfa32a457c3fbd2600a90354a461f9b8bb394d861a4"
+      "password_hash": "pbkdf2_sha256$100000$6512ad9a49240b3caa0170e716471621$b6e0725b4874a8ff607a7cfa32a457c3fbd2600a90354a461f9b8bb394d861a4",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Wijaya",
@@ -1578,7 +1658,8 @@
       "sesi": null,
       "item": {},
       "email": "fajar.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7e7749cb402e83f0880872135cbd1e80$f9f179a3759d184eec8f95f73220e8e3259f702acf780a912cbc45b1a167dcd0"
+      "password_hash": "pbkdf2_sha256$100000$7e7749cb402e83f0880872135cbd1e80$f9f179a3759d184eec8f95f73220e8e3259f702acf780a912cbc45b1a167dcd0",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Wijaya",
@@ -1593,7 +1674,8 @@
       "sesi": null,
       "item": {},
       "email": "galih.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$28c1e9cf1c00b606dd960b24e233fbc5$8b207d31feeb1d6cedc20a6f26f5fa8ca1487537277e7275f63de6a8e337fbfd"
+      "password_hash": "pbkdf2_sha256$100000$28c1e9cf1c00b606dd960b24e233fbc5$8b207d31feeb1d6cedc20a6f26f5fa8ca1487537277e7275f63de6a8e337fbfd",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Wijaya",
@@ -1608,7 +1690,8 @@
       "sesi": null,
       "item": {},
       "email": "hana.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$efc1e7816efe5d75a7e2dd748a568950$4fd936e9c5bf492306974185ed04671b9c8c2e129f46b870fa8b7ad83fae45ec"
+      "password_hash": "pbkdf2_sha256$100000$efc1e7816efe5d75a7e2dd748a568950$4fd936e9c5bf492306974185ed04671b9c8c2e129f46b870fa8b7ad83fae45ec",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Wijaya",
@@ -1623,7 +1706,8 @@
       "sesi": null,
       "item": {},
       "email": "ilham.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d9283c8b05d79e4e3d3c1f3ca62baa48$f314478a30fc6295a23734afb0e6cc267fcb4d1ea6e750115b222fc553d5d5a0"
+      "password_hash": "pbkdf2_sha256$100000$d9283c8b05d79e4e3d3c1f3ca62baa48$f314478a30fc6295a23734afb0e6cc267fcb4d1ea6e750115b222fc553d5d5a0",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Wijaya",
@@ -1638,7 +1722,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6e43fd7ded15e259fa664de7337a6b6e$36ebbe63eb77e0ebfac6622b5184b46dee0a4953063036d8d57eaf039f0f09a1"
+      "password_hash": "pbkdf2_sha256$100000$6e43fd7ded15e259fa664de7337a6b6e$36ebbe63eb77e0ebfac6622b5184b46dee0a4953063036d8d57eaf039f0f09a1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Wijaya",
@@ -1653,7 +1738,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2f23a8eb188451607018c9a7b2e054e4$798cd1182eac36ba5c316bad21dcf54d3668f61937059d5e7c21fe4a2b554927"
+      "password_hash": "pbkdf2_sha256$100000$2f23a8eb188451607018c9a7b2e054e4$798cd1182eac36ba5c316bad21dcf54d3668f61937059d5e7c21fe4a2b554927",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Wijaya",
@@ -1668,7 +1754,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$505c7e6d5bd05eef3e1cba48d2f3b222$77d51bcd6ee277ea58500aec24a524084ef2aa0e8b7a5f3ff1895fb59932c9d5"
+      "password_hash": "pbkdf2_sha256$100000$505c7e6d5bd05eef3e1cba48d2f3b222$77d51bcd6ee277ea58500aec24a524084ef2aa0e8b7a5f3ff1895fb59932c9d5",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Wijaya",
@@ -1683,7 +1770,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$770beb02d862ccca0e6a815f1f6d6096$7f09b5bef28ba002b4e7e2f10b4d8d234c1e49fb7a398616b3a8b2675f3a9293"
+      "password_hash": "pbkdf2_sha256$100000$770beb02d862ccca0e6a815f1f6d6096$7f09b5bef28ba002b4e7e2f10b4d8d234c1e49fb7a398616b3a8b2675f3a9293",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Wijaya",
@@ -1698,7 +1786,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$232e9aca62641497d3e2f39784512141$3dc81249e9942ba3d0eccf601b318a2c8907daa3191d58eca6db0afa073d2b1b"
+      "password_hash": "pbkdf2_sha256$100000$232e9aca62641497d3e2f39784512141$3dc81249e9942ba3d0eccf601b318a2c8907daa3191d58eca6db0afa073d2b1b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Wijaya",
@@ -1713,7 +1802,8 @@
       "sesi": null,
       "item": {},
       "email": "omar.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d26300eff46da7f368996ad69489ff3b$8e4ddc46abcabbaa4b4f8ff53a6c0f0bf3999a574d114bb7041f9a930d138c2a"
+      "password_hash": "pbkdf2_sha256$100000$d26300eff46da7f368996ad69489ff3b$8e4ddc46abcabbaa4b4f8ff53a6c0f0bf3999a574d114bb7041f9a930d138c2a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Wijaya",
@@ -1728,7 +1818,8 @@
       "sesi": null,
       "item": {},
       "email": "putri.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$26e406ff26bc72e1d330f2f7491a1417$a2b565a85acc75c5279b3283e1b769e8c3c885f872bd08b9f750a78e9c7e268f"
+      "password_hash": "pbkdf2_sha256$100000$26e406ff26bc72e1d330f2f7491a1417$a2b565a85acc75c5279b3283e1b769e8c3c885f872bd08b9f750a78e9c7e268f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Wijaya",
@@ -1743,7 +1834,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3f2dc1ccc954cc84742d300168936c2a$0f4c75a0833b9bca4355a8bb85d2067858f4afa64b87ae675f086b4c935d82c4"
+      "password_hash": "pbkdf2_sha256$100000$3f2dc1ccc954cc84742d300168936c2a$0f4c75a0833b9bca4355a8bb85d2067858f4afa64b87ae675f086b4c935d82c4",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Wijaya",
@@ -1758,7 +1850,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$21a0d0b40cffa710ddfa6ae8ad05e12a$c7a4d936e5b991a2a6da26204dbde4fc913ee9f5039c7cdaaee500948b5897a1"
+      "password_hash": "pbkdf2_sha256$100000$21a0d0b40cffa710ddfa6ae8ad05e12a$c7a4d936e5b991a2a6da26204dbde4fc913ee9f5039c7cdaaee500948b5897a1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Wijaya",
@@ -1773,7 +1866,8 @@
       "sesi": null,
       "item": {},
       "email": "sinta.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$4604db3e7ccf8ae0cbd47d6e76527d69$d37e4bc863a1b272a21078e9f3997afe2761f000e8520ab94565759d6ce04884"
+      "password_hash": "pbkdf2_sha256$100000$4604db3e7ccf8ae0cbd47d6e76527d69$d37e4bc863a1b272a21078e9f3997afe2761f000e8520ab94565759d6ce04884",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Wijaya",
@@ -1788,7 +1882,8 @@
       "sesi": null,
       "item": {},
       "email": "taufik.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3294edddf592914351a5b1ec0d41b15e$180d40a8e7358e7bed5cf1fc0482bf32b610cd66745930696c9906a091623bc4"
+      "password_hash": "pbkdf2_sha256$100000$3294edddf592914351a5b1ec0d41b15e$180d40a8e7358e7bed5cf1fc0482bf32b610cd66745930696c9906a091623bc4",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Wijaya",
@@ -1803,7 +1898,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$415d297a6d0120074e42874efe20403e$a32e731be7d0e86d870751d5e679cc5876e6bf1fd6049e417fbc1c1f88c1f94e"
+      "password_hash": "pbkdf2_sha256$100000$415d297a6d0120074e42874efe20403e$a32e731be7d0e86d870751d5e679cc5876e6bf1fd6049e417fbc1c1f88c1f94e",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Wijaya",
@@ -1818,7 +1914,8 @@
       "sesi": null,
       "item": {},
       "email": "vino.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$9c2318903927fb24c6c8686d66444154$5b82ceedcccef6f396831e3228eb4db77106ec5b3bea801ddd28a0547ae1bfe5"
+      "password_hash": "pbkdf2_sha256$100000$9c2318903927fb24c6c8686d66444154$5b82ceedcccef6f396831e3228eb4db77106ec5b3bea801ddd28a0547ae1bfe5",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Wulan Wijaya",
@@ -1833,7 +1930,8 @@
       "sesi": null,
       "item": {},
       "email": "wulan.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$78594c27c551eafe050fb24a21b6e166$37ba7c2a21ab3dd57632b70a26e1a57ad5760c4b61a81a9e0bbe629a32e82d82"
+      "password_hash": "pbkdf2_sha256$100000$78594c27c551eafe050fb24a21b6e166$37ba7c2a21ab3dd57632b70a26e1a57ad5760c4b61a81a9e0bbe629a32e82d82",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Yoga Wijaya",
@@ -1848,7 +1946,8 @@
       "sesi": null,
       "item": {},
       "email": "yoga.wijaya@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$544a8d63359ec27f9cf0ca54d855d961$a06066f5100f443e0a9fb965be66cbf79efdf1b4f887e620db87127d07061785"
+      "password_hash": "pbkdf2_sha256$100000$544a8d63359ec27f9cf0ca54d855d961$a06066f5100f443e0a9fb965be66cbf79efdf1b4f887e620db87127d07061785",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Kusuma",
@@ -1863,26 +1962,24 @@
       "sesi": null,
       "item": {},
       "email": "aditya.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3a1158ae1301b59d7601adaaab70a6eb$ffcb1f420c8a7c2ad92c1b5f529bd3799764c94b24dae521bff2f74cc5485699"
+      "password_hash": "pbkdf2_sha256$100000$3a1158ae1301b59d7601adaaab70a6eb$ffcb1f420c8a7c2ad92c1b5f529bd3799764c94b24dae521bff2f74cc5485699",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Kusuma",
       "tier": "GOLD",
-      "stars": 7,
-      "riwayat_role": [
-        "S"
-      ],
-      "koin": 600,
-      "xp": 510,
+      "stars": 8,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
       "total_menang": 0,
-      "total_kalah": 1,
-      "riwayat_map": {
-        "Kantin & Taman Belakang": 1
-      },
+      "total_kalah": 0,
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "bima.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d300e4a4262683ba28551e06e0d811c5$e3e6565124306f9c524fe163e2eb20f61ed82d4efd37ccdd0b9031d237570f54"
+      "password_hash": "pbkdf2_sha256$100000$d300e4a4262683ba28551e06e0d811c5$e3e6565124306f9c524fe163e2eb20f61ed82d4efd37ccdd0b9031d237570f54",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Kusuma",
@@ -1897,7 +1994,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$5bb847683f355db439b3c9b93bfd87df$03839aba1ccbfceb33602aee247a3bed7b4dfe5c923495c09627db9b051df94a"
+      "password_hash": "pbkdf2_sha256$100000$5bb847683f355db439b3c9b93bfd87df$03839aba1ccbfceb33602aee247a3bed7b4dfe5c923495c09627db9b051df94a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Kusuma",
@@ -1912,7 +2010,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$88550d350518ccf41468b6d95cb4a23f$4ae06d8063ba2f281badd2d7d07b8aa665ef675af22a30854f2a36c53b3f5452"
+      "password_hash": "pbkdf2_sha256$100000$88550d350518ccf41468b6d95cb4a23f$4ae06d8063ba2f281badd2d7d07b8aa665ef675af22a30854f2a36c53b3f5452",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Kusuma",
@@ -1931,41 +2030,48 @@
       "sesi": null,
       "item": {},
       "email": "eka.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$38bba2150f580bd5cf90bafa5bbf4bc0$9172f23906f9289711e7c6f11b54f51f298b8fcb129071e106dc40949c6e41ba"
+      "password_hash": "pbkdf2_sha256$100000$38bba2150f580bd5cf90bafa5bbf4bc0$9172f23906f9289711e7c6f11b54f51f298b8fcb129071e106dc40949c6e41ba",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Kusuma",
       "tier": "GOLD",
-      "stars": 2,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
+      "stars": 1,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 300,
+      "xp": 210,
       "total_menang": 0,
-      "total_kalah": 0,
-      "riwayat_map": {},
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Kantin & Taman Belakang": 1
+      },
       "sesi": null,
       "item": {},
       "email": "fajar.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$cf978c10cfb86177ddfe241636e1cdfa$f126445469489b7109ee6749e8be6c65847f37183d296be4ff539e9583ad7836"
+      "password_hash": "pbkdf2_sha256$100000$cf978c10cfb86177ddfe241636e1cdfa$f126445469489b7109ee6749e8be6c65847f37183d296be4ff539e9583ad7836",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Kusuma",
       "tier": "GOLD",
-      "stars": 6,
+      "stars": 1,
       "riwayat_role": [
         "S"
       ],
-      "koin": 450,
-      "xp": 350,
-      "total_menang": 1,
-      "total_kalah": 0,
+      "koin": 330,
+      "xp": 240,
+      "total_menang": 0,
+      "total_kalah": 1,
       "riwayat_map": {
-        "Laboratorium Komputer": 1
+        "Kantin & Taman Belakang": 1
       },
       "sesi": null,
       "item": {},
       "email": "galih.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f25f65d676a4c824be6d0fec54c581db$c002b5f3b25dca7664330113fb68154ef8654761b7a9dc28dff25e4ab799af6a"
+      "password_hash": "pbkdf2_sha256$100000$f25f65d676a4c824be6d0fec54c581db$c002b5f3b25dca7664330113fb68154ef8654761b7a9dc28dff25e4ab799af6a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Kusuma",
@@ -1980,26 +2086,24 @@
       "sesi": null,
       "item": {},
       "email": "hana.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d9e0fae68eb3c51b70aaaaad45d06f4c$e0406a1992ca96ca09fc4f87270cf5df091ff2c7f0c56cee34d1ae35c0e95d90"
+      "password_hash": "pbkdf2_sha256$100000$d9e0fae68eb3c51b70aaaaad45d06f4c$e0406a1992ca96ca09fc4f87270cf5df091ff2c7f0c56cee34d1ae35c0e95d90",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Kusuma",
       "tier": "GOLD",
-      "stars": 8,
-      "riwayat_role": [
-        "S"
-      ],
-      "koin": 430,
-      "xp": 330,
-      "total_menang": 1,
+      "stars": 5,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
+      "total_menang": 0,
       "total_kalah": 0,
-      "riwayat_map": {
-        "Laboratorium Komputer": 1
-      },
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "ilham.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$dca9fbf8801ece58f0a215e3e439fa77$574ef9136afd79d818b18a0f4f439c838d7b4895ad8569e299f2d1a759dbb5a6"
+      "password_hash": "pbkdf2_sha256$100000$dca9fbf8801ece58f0a215e3e439fa77$574ef9136afd79d818b18a0f4f439c838d7b4895ad8569e299f2d1a759dbb5a6",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Kusuma",
@@ -2014,7 +2118,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$4e37125b71d48cbf8276bbc343e3384f$8dfce7a43fcc4d2aae4ce376fb01f9532a1cb446077e4ee084f645496be0c021"
+      "password_hash": "pbkdf2_sha256$100000$4e37125b71d48cbf8276bbc343e3384f$8dfce7a43fcc4d2aae4ce376fb01f9532a1cb446077e4ee084f645496be0c021",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Kusuma",
@@ -2033,7 +2138,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e9cb27655f6ff34e8505fe395da55e27$99ba922783043a49198c92ab4223bed89ec440fb873ccea6e2c514e1228b9502"
+      "password_hash": "pbkdf2_sha256$100000$e9cb27655f6ff34e8505fe395da55e27$99ba922783043a49198c92ab4223bed89ec440fb873ccea6e2c514e1228b9502",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Kusuma",
@@ -2048,26 +2154,24 @@
       "sesi": null,
       "item": {},
       "email": "laras.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$8ca61c83b62dc8f099f83cc75f4aaa40$6d443d2d1b00938318f2c17e461c0ece61f1537b3954af26b10d48f64f3eb7a9"
+      "password_hash": "pbkdf2_sha256$100000$8ca61c83b62dc8f099f83cc75f4aaa40$6d443d2d1b00938318f2c17e461c0ece61f1537b3954af26b10d48f64f3eb7a9",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Kusuma",
-      "tier": "PLATINUM",
-      "stars": 2,
-      "riwayat_role": [
-        "S"
-      ],
-      "koin": 300,
-      "xp": 200,
-      "total_menang": 1,
+      "tier": "GOLD",
+      "stars": 9,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
+      "total_menang": 0,
       "total_kalah": 0,
-      "riwayat_map": {
-        "Perpustakaan Sekolah": 1
-      },
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "mahesa.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$94d3ec43391da3952c60c3c9aefbefe2$dfd5a17181ad9a0e6a645ec5cc3537318bbcf5d736e4afc353e41cc84d8916f1"
+      "password_hash": "pbkdf2_sha256$100000$94d3ec43391da3952c60c3c9aefbefe2$dfd5a17181ad9a0e6a645ec5cc3537318bbcf5d736e4afc353e41cc84d8916f1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Kusuma",
@@ -2086,7 +2190,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$226ec93b9f309b4e97e24bc9da488ab5$2fbc137061c682b0d91cb3ee09ad492a509d9be1649c74a80fbcfd78d58c7795"
+      "password_hash": "pbkdf2_sha256$100000$226ec93b9f309b4e97e24bc9da488ab5$2fbc137061c682b0d91cb3ee09ad492a509d9be1649c74a80fbcfd78d58c7795",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Kusuma",
@@ -2105,12 +2210,33 @@
       "sesi": null,
       "item": {},
       "email": "omar.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6abd69e5945a75a1c25ae18fee79c325$bf47fc7ad5cb665958b99649b687dddf2e6070c8e70a31f44c40f26a5cc0d1bc"
+      "password_hash": "pbkdf2_sha256$100000$6abd69e5945a75a1c25ae18fee79c325$bf47fc7ad5cb665958b99649b687dddf2e6070c8e70a31f44c40f26a5cc0d1bc",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Kusuma",
       "tier": "GOLD",
-      "stars": 2,
+      "stars": 0,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 230,
+      "xp": 140,
+      "total_menang": 0,
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Kantin & Taman Belakang": 1
+      },
+      "sesi": null,
+      "item": {},
+      "email": "putri.kusuma@classhunt.local",
+      "password_hash": "pbkdf2_sha256$100000$e87d50c4aaf503e84663dbcb73a91ef9$9f5a09a579f434028074be82d1f04449b97811bc219235e10aa4c1915fee2cc1",
+      "riwayat_sesi": []
+    },
+    {
+      "nickname": "Qori Kusuma",
+      "tier": "GOLD",
+      "stars": 3,
       "riwayat_role": [],
       "koin": 100,
       "xp": 0,
@@ -2119,27 +2245,9 @@
       "riwayat_map": {},
       "sesi": null,
       "item": {},
-      "email": "putri.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e87d50c4aaf503e84663dbcb73a91ef9$9f5a09a579f434028074be82d1f04449b97811bc219235e10aa4c1915fee2cc1"
-    },
-    {
-      "nickname": "Qori Kusuma",
-      "tier": "GOLD",
-      "stars": 2,
-      "riwayat_role": [
-        "H"
-      ],
-      "koin": 630,
-      "xp": 540,
-      "total_menang": 0,
-      "total_kalah": 1,
-      "riwayat_map": {
-        "Ruang Kelas Utama": 1
-      },
-      "sesi": null,
-      "item": {},
       "email": "qori.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c51f3cb54962facf97615e2177f867b4$b06bca120c787826be199ab24b52582a691dd41740d7c4046985363e87a4d121"
+      "password_hash": "pbkdf2_sha256$100000$c51f3cb54962facf97615e2177f867b4$b06bca120c787826be199ab24b52582a691dd41740d7c4046985363e87a4d121",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Kusuma",
@@ -2154,47 +2262,44 @@
       "sesi": null,
       "item": {},
       "email": "raka.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$0f11f59315a6de6fae25ccf89e59fe05$adfe0b6dd6d45338b5175edf4ae3e6247f468d351965be8a21448e4be2611d93"
+      "password_hash": "pbkdf2_sha256$100000$0f11f59315a6de6fae25ccf89e59fe05$adfe0b6dd6d45338b5175edf4ae3e6247f468d351965be8a21448e4be2611d93",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Kusuma",
       "tier": "GOLD",
-      "stars": 8,
-      "riwayat_role": [
-        "S"
-      ],
-      "koin": 460,
-      "xp": 360,
-      "total_menang": 1,
+      "stars": 5,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
+      "total_menang": 0,
       "total_kalah": 0,
-      "riwayat_map": {
-        "Ruang Kelas Utama": 1
-      },
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "sinta.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c7ea61568fa97528bf66743f3e1282ef$bffb1f38f9a1d521eaee68965057e3e3d8516166927057477b796f037aa3076b"
+      "password_hash": "pbkdf2_sha256$100000$c7ea61568fa97528bf66743f3e1282ef$bffb1f38f9a1d521eaee68965057e3e3d8516166927057477b796f037aa3076b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Kusuma",
-      "tier": "PLATINUM",
-      "stars": 2,
+      "tier": "GOLD",
+      "stars": 9,
       "riwayat_role": [
-        "S",
         "S"
       ],
-      "koin": 720,
-      "xp": 620,
-      "total_menang": 2,
+      "koin": 480,
+      "xp": 380,
+      "total_menang": 1,
       "total_kalah": 0,
       "riwayat_map": {
-        "Kantin & Taman Belakang": 1,
-        "Perpustakaan Sekolah": 1
+        "Kantin & Taman Belakang": 1
       },
       "sesi": null,
       "item": {},
       "email": "taufik.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$9b7b2e99de27945d9aa4a814b4a1d0e0$3f856d4b480525208f37a96cd4ac1d54b7e71aba0384c6ece156b0c77253cc17"
+      "password_hash": "pbkdf2_sha256$100000$9b7b2e99de27945d9aa4a814b4a1d0e0$3f856d4b480525208f37a96cd4ac1d54b7e71aba0384c6ece156b0c77253cc17",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Kusuma",
@@ -2215,7 +2320,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$634cde6b0d2fdee5e61341ae20f5d36a$db18c73e13a1e3d764e7d3298d60041cc49bf6785b2196e23ac5ff62382b52f9"
+      "password_hash": "pbkdf2_sha256$100000$634cde6b0d2fdee5e61341ae20f5d36a$db18c73e13a1e3d764e7d3298d60041cc49bf6785b2196e23ac5ff62382b52f9",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Kusuma",
@@ -2236,50 +2342,13 @@
       "sesi": null,
       "item": {},
       "email": "vino.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3cd204fc32d36605f1c21556f4c74258$1dfcfb0f256ce54264c9637a2660f126515900a19500162c58433cb2e4d83d88"
+      "password_hash": "pbkdf2_sha256$100000$3cd204fc32d36605f1c21556f4c74258$1dfcfb0f256ce54264c9637a2660f126515900a19500162c58433cb2e4d83d88",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Wulan Kusuma",
       "tier": "GOLD",
-      "stars": 8,
-      "riwayat_role": [
-        "H"
-      ],
-      "koin": 530,
-      "xp": 440,
-      "total_menang": 0,
-      "total_kalah": 1,
-      "riwayat_map": {
-        "Laboratorium Komputer": 1
-      },
-      "sesi": null,
-      "item": {},
-      "email": "wulan.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2c59bcbac4c6a9aeb713dfb74e36ed95$090a866ce8cbb85db02a57a4538c125825f4ea4fa568d92e62cdab13009f551d"
-    },
-    {
-      "nickname": "Yoga Kusuma",
-      "tier": "GOLD",
-      "stars": 3,
-      "riwayat_role": [
-        "S"
-      ],
-      "koin": 490,
-      "xp": 390,
-      "total_menang": 1,
-      "total_kalah": 0,
-      "riwayat_map": {
-        "Ruang Kelas Utama": 1
-      },
-      "sesi": null,
-      "item": {},
-      "email": "yoga.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$90a93b36bac8add393174eeec750241f$2f7ed84e7d5ae0fd39ac39bbcce54b84c5d6f95d3ff7463004e6ecbac77133ed"
-    },
-    {
-      "nickname": "Zahra Kusuma",
-      "tier": "GOLD",
-      "stars": 1,
+      "stars": 9,
       "riwayat_role": [],
       "koin": 100,
       "xp": 0,
@@ -2288,8 +2357,45 @@
       "riwayat_map": {},
       "sesi": null,
       "item": {},
+      "email": "wulan.kusuma@classhunt.local",
+      "password_hash": "pbkdf2_sha256$100000$2c59bcbac4c6a9aeb713dfb74e36ed95$090a866ce8cbb85db02a57a4538c125825f4ea4fa568d92e62cdab13009f551d",
+      "riwayat_sesi": []
+    },
+    {
+      "nickname": "Yoga Kusuma",
+      "tier": "GOLD",
+      "stars": 0,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
+      "sesi": null,
+      "item": {},
+      "email": "yoga.kusuma@classhunt.local",
+      "password_hash": "pbkdf2_sha256$100000$90a93b36bac8add393174eeec750241f$2f7ed84e7d5ae0fd39ac39bbcce54b84c5d6f95d3ff7463004e6ecbac77133ed",
+      "riwayat_sesi": []
+    },
+    {
+      "nickname": "Zahra Kusuma",
+      "tier": "GOLD",
+      "stars": 0,
+      "riwayat_role": [
+        "S"
+      ],
+      "koin": 290,
+      "xp": 200,
+      "total_menang": 0,
+      "total_kalah": 1,
+      "riwayat_map": {
+        "Kantin & Taman Belakang": 1
+      },
+      "sesi": null,
+      "item": {},
       "email": "zahra.kusuma@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$437c5a713c4c75f5eec20ce3891cad9a$eba2c9fd74c537b860762c6d2cdbd79f57ba3b6c29f583182fc61a56944c6273"
+      "password_hash": "pbkdf2_sha256$100000$437c5a713c4c75f5eec20ce3891cad9a$eba2c9fd74c537b860762c6d2cdbd79f57ba3b6c29f583182fc61a56944c6273",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Mahendra",
@@ -2304,64 +2410,56 @@
       "sesi": null,
       "item": {},
       "email": "aditya.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c25ae0052c3c011af1ef1e7cd3117b2f$6a0574a7c5ef60ab375eb9b544d115984d1fff8eb478a36bbaf735a40dd7ccf2"
+      "password_hash": "pbkdf2_sha256$100000$c25ae0052c3c011af1ef1e7cd3117b2f$6a0574a7c5ef60ab375eb9b544d115984d1fff8eb478a36bbaf735a40dd7ccf2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Mahendra",
       "tier": "GOLD",
-      "stars": 6,
-      "riwayat_role": [
-        "S"
-      ],
-      "koin": 300,
-      "xp": 200,
-      "total_menang": 1,
+      "stars": 3,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
+      "total_menang": 0,
       "total_kalah": 0,
-      "riwayat_map": {
-        "Perpustakaan Sekolah": 1
-      },
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "bima.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$5a6e17442df5618533c95ebd0bd8eaef$bee0f9fca1005cfbcabb1629624205877ec4e805748915f27cb59d1ad4eeefce"
+      "password_hash": "pbkdf2_sha256$100000$5a6e17442df5618533c95ebd0bd8eaef$bee0f9fca1005cfbcabb1629624205877ec4e805748915f27cb59d1ad4eeefce",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Mahendra",
       "tier": "GOLD",
-      "stars": 7,
-      "riwayat_role": [
-        "S"
-      ],
-      "koin": 460,
-      "xp": 360,
-      "total_menang": 1,
+      "stars": 4,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
+      "total_menang": 0,
       "total_kalah": 0,
-      "riwayat_map": {
-        "Ruang Kelas Utama": 1
-      },
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "citra.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$773bd69b0016f6da9edae102e0489b34$57bec56d8c2128cd0c9062c55ba25fef46873c36707dad7a653aeb79e4b6a537"
+      "password_hash": "pbkdf2_sha256$100000$773bd69b0016f6da9edae102e0489b34$57bec56d8c2128cd0c9062c55ba25fef46873c36707dad7a653aeb79e4b6a537",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Mahendra",
       "tier": "GOLD",
-      "stars": 8,
-      "riwayat_role": [
-        "H"
-      ],
-      "koin": 1250,
-      "xp": 1150,
-      "total_menang": 1,
+      "stars": 5,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
+      "total_menang": 0,
       "total_kalah": 0,
-      "riwayat_map": {
-        "Kantin & Taman Belakang": 1
-      },
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "daffa.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$812a49122ad5ec1ac732b6dd7d18fecd$3602aa64abd42771825c8fd51d7ca83a0a238862b69a8f599f88f13296a62c6c"
+      "password_hash": "pbkdf2_sha256$100000$812a49122ad5ec1ac732b6dd7d18fecd$3602aa64abd42771825c8fd51d7ca83a0a238862b69a8f599f88f13296a62c6c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Mahendra",
@@ -2376,7 +2474,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$88e529819f8cb5f935df73903d28d9f8$926fc57b7e36cd9838b7429f9d9e54a6ab84b63bd43b250f8f656154ad89c9cb"
+      "password_hash": "pbkdf2_sha256$100000$88e529819f8cb5f935df73903d28d9f8$926fc57b7e36cd9838b7429f9d9e54a6ab84b63bd43b250f8f656154ad89c9cb",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Mahendra",
@@ -2395,28 +2494,24 @@
       "sesi": null,
       "item": {},
       "email": "fajar.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$79b2a9b035836fdade29e50a89c4759b$87c5569acbee70b1d6a39de4d4384e909b614b6ac5405ed0efa8adf76eaf7818"
+      "password_hash": "pbkdf2_sha256$100000$79b2a9b035836fdade29e50a89c4759b$87c5569acbee70b1d6a39de4d4384e909b614b6ac5405ed0efa8adf76eaf7818",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Mahendra",
-      "tier": "PLATINUM",
-      "stars": 0,
-      "riwayat_role": [
-        "S",
-        "S"
-      ],
-      "koin": 990,
-      "xp": 900,
-      "total_menang": 1,
-      "total_kalah": 1,
-      "riwayat_map": {
-        "Kantin & Taman Belakang": 1,
-        "Laboratorium Komputer": 1
-      },
+      "tier": "GOLD",
+      "stars": 8,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
+      "total_menang": 0,
+      "total_kalah": 0,
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "galih.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$0c2c6b1943fa7f88dad611ba664a0639$1fe63fe95987307c3ecc20d5dd0ce06dc4ba14ecdca8c85763db52b7980c929a"
+      "password_hash": "pbkdf2_sha256$100000$0c2c6b1943fa7f88dad611ba664a0639$1fe63fe95987307c3ecc20d5dd0ce06dc4ba14ecdca8c85763db52b7980c929a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Mahendra",
@@ -2435,22 +2530,28 @@
       "sesi": null,
       "item": {},
       "email": "hana.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$147a2b41fc241bc5cda8c0908d726f1c$efe6af29bef281a015b4e31c1e473158338b0e7162ca7d55aea4f91dea24b75c"
+      "password_hash": "pbkdf2_sha256$100000$147a2b41fc241bc5cda8c0908d726f1c$efe6af29bef281a015b4e31c1e473158338b0e7162ca7d55aea4f91dea24b75c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Mahendra",
       "tier": "GOLD",
-      "stars": 0,
-      "riwayat_role": [],
-      "koin": 100,
-      "xp": 0,
-      "total_menang": 0,
+      "stars": 3,
+      "riwayat_role": [
+        "H"
+      ],
+      "koin": 650,
+      "xp": 550,
+      "total_menang": 1,
       "total_kalah": 0,
-      "riwayat_map": {},
+      "riwayat_map": {
+        "Kantin & Taman Belakang": 1
+      },
       "sesi": null,
       "item": {},
       "email": "ilham.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$09b9d9dbebf4a5c64bdd7ac29a8fac09$3d1fcea629aea5fec912bc594a684676429ec64ef49d94914e453caf46ff7079"
+      "password_hash": "pbkdf2_sha256$100000$09b9d9dbebf4a5c64bdd7ac29a8fac09$3d1fcea629aea5fec912bc594a684676429ec64ef49d94914e453caf46ff7079",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Mahendra",
@@ -2465,7 +2566,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f7ed94435f85f10d2117e8b9e898abf4$af5c933c4561659a3f196e6f3c3a5991c1f26e0235361ec76fa7cf299ebcaed0"
+      "password_hash": "pbkdf2_sha256$100000$f7ed94435f85f10d2117e8b9e898abf4$af5c933c4561659a3f196e6f3c3a5991c1f26e0235361ec76fa7cf299ebcaed0",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Mahendra",
@@ -2480,7 +2582,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e68ba54048534cd6c291e267e7c6e3f7$e23a0717b37a727d79c425857c5b76ee730f9e5079b8f333eeba5c85bd88816b"
+      "password_hash": "pbkdf2_sha256$100000$e68ba54048534cd6c291e267e7c6e3f7$e23a0717b37a727d79c425857c5b76ee730f9e5079b8f333eeba5c85bd88816b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Mahendra",
@@ -2499,7 +2602,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$53cb99863438fe953bf7fd92860a496c$e6a6726fec663d50ce41246ab58182d59d07c86a1ef7f909fff2dfbdcc10816d"
+      "password_hash": "pbkdf2_sha256$100000$53cb99863438fe953bf7fd92860a496c$e6a6726fec663d50ce41246ab58182d59d07c86a1ef7f909fff2dfbdcc10816d",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Mahendra",
@@ -2518,7 +2622,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6fad0412cf53a051b87d11f59dd0dca2$305d2d7a83892ee0d25bc471d129110a23d22c593d4e0b6670ff6c4da99baf23"
+      "password_hash": "pbkdf2_sha256$100000$6fad0412cf53a051b87d11f59dd0dca2$305d2d7a83892ee0d25bc471d129110a23d22c593d4e0b6670ff6c4da99baf23",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Mahendra",
@@ -2533,7 +2638,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$213a64b8bdf1123db8b245d10ffb995f$ec257d59563596991aaf1106f050ed8a99c6553e11e25187161283dbe0ba6cdd"
+      "password_hash": "pbkdf2_sha256$100000$213a64b8bdf1123db8b245d10ffb995f$ec257d59563596991aaf1106f050ed8a99c6553e11e25187161283dbe0ba6cdd",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Mahendra",
@@ -2548,26 +2654,24 @@
       "sesi": null,
       "item": {},
       "email": "omar.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$ae2326e9f0200ef3ba72becf2d29296f$1620477c1b92e75a00cebcb0cb2cda5eafbc2a65c09cb3f6557dd2f34bbeec00"
+      "password_hash": "pbkdf2_sha256$100000$ae2326e9f0200ef3ba72becf2d29296f$1620477c1b92e75a00cebcb0cb2cda5eafbc2a65c09cb3f6557dd2f34bbeec00",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Mahendra",
       "tier": "GOLD",
-      "stars": 6,
-      "riwayat_role": [
-        "S"
-      ],
-      "koin": 420,
-      "xp": 330,
+      "stars": 7,
+      "riwayat_role": [],
+      "koin": 100,
+      "xp": 0,
       "total_menang": 0,
-      "total_kalah": 1,
-      "riwayat_map": {
-        "Kantin & Taman Belakang": 1
-      },
+      "total_kalah": 0,
+      "riwayat_map": {},
       "sesi": null,
       "item": {},
       "email": "putri.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$ccc603bdab019de88ba33b58f12f0ff3$e2a3d68d212a368d1e8d003bbfa7e9ae4b8f76b51a1c69634ccbbf85c933d4df"
+      "password_hash": "pbkdf2_sha256$100000$ccc603bdab019de88ba33b58f12f0ff3$e2a3d68d212a368d1e8d003bbfa7e9ae4b8f76b51a1c69634ccbbf85c933d4df",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Mahendra",
@@ -2586,7 +2690,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a8337ed725838c8d417f219640bd9d51$8ab633b58cea53176611ee67991f109256340f91023869b74abae65888efb624"
+      "password_hash": "pbkdf2_sha256$100000$a8337ed725838c8d417f219640bd9d51$8ab633b58cea53176611ee67991f109256340f91023869b74abae65888efb624",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Mahendra",
@@ -2605,7 +2710,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.mahendra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$12eff4d40aed696af21f822975b4577c$c2a70ecb228018cd9e7db65d0cfd81d162ef0dc4cb26cc650ab5b9269eaf5747"
+      "password_hash": "pbkdf2_sha256$100000$12eff4d40aed696af21f822975b4577c$c2a70ecb228018cd9e7db65d0cfd81d162ef0dc4cb26cc650ab5b9269eaf5747",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Permana",
@@ -2620,7 +2726,8 @@
       "sesi": null,
       "item": {},
       "email": "aditya.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c44ffd7aeea40942d5df120b507b9be5$9846138766fe843890367709ab9282a3f399e91f7cc9472eb8366641e5522303"
+      "password_hash": "pbkdf2_sha256$100000$c44ffd7aeea40942d5df120b507b9be5$9846138766fe843890367709ab9282a3f399e91f7cc9472eb8366641e5522303",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Permana",
@@ -2635,7 +2742,8 @@
       "sesi": null,
       "item": {},
       "email": "bima.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7a0095a6836238a05821c4969afd2eda$4ff04f8adfcec6c49a49ff7f3e4bdc6f59e0a4da2524f7f2cfadbc45dc7f6e80"
+      "password_hash": "pbkdf2_sha256$100000$7a0095a6836238a05821c4969afd2eda$4ff04f8adfcec6c49a49ff7f3e4bdc6f59e0a4da2524f7f2cfadbc45dc7f6e80",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Permana",
@@ -2650,7 +2758,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3173a92ee8f77bb7efb717b64349d1cd$dc60db233c57f95ba608ce33616f40407dac57f09f16b382e674cb3f9b9e7d0c"
+      "password_hash": "pbkdf2_sha256$100000$3173a92ee8f77bb7efb717b64349d1cd$dc60db233c57f95ba608ce33616f40407dac57f09f16b382e674cb3f9b9e7d0c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Permana",
@@ -2665,7 +2774,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$ea97d006b62ef5a31da792cedbabc4c4$0fda045ab1e7a8c6e78c1bcea98033559b45acbb667bc335d9cb68f197b6412f"
+      "password_hash": "pbkdf2_sha256$100000$ea97d006b62ef5a31da792cedbabc4c4$0fda045ab1e7a8c6e78c1bcea98033559b45acbb667bc335d9cb68f197b6412f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Permana",
@@ -2680,7 +2790,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$240ba626c5150ad8168121183ac9d287$193443c7dc4a4ba7c207cc33000d7111d5ec67a869e784a3a2394f12eca7d9c8"
+      "password_hash": "pbkdf2_sha256$100000$240ba626c5150ad8168121183ac9d287$193443c7dc4a4ba7c207cc33000d7111d5ec67a869e784a3a2394f12eca7d9c8",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Permana",
@@ -2695,7 +2806,8 @@
       "sesi": null,
       "item": {},
       "email": "fajar.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a53a29669658db3a1d4c14c83c344d37$57c259abf9f3de63ee0d3088d5d480b46c6e6b82e863bfa370f0c7edf1493fb7"
+      "password_hash": "pbkdf2_sha256$100000$a53a29669658db3a1d4c14c83c344d37$57c259abf9f3de63ee0d3088d5d480b46c6e6b82e863bfa370f0c7edf1493fb7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Permana",
@@ -2710,7 +2822,8 @@
       "sesi": null,
       "item": {},
       "email": "galih.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$b8803226383d0ab0799c814669eeafef$107e26eda339f03d23c5dbf889d87d84360cc83fc27e9aeef63b35cdcf749e65"
+      "password_hash": "pbkdf2_sha256$100000$b8803226383d0ab0799c814669eeafef$107e26eda339f03d23c5dbf889d87d84360cc83fc27e9aeef63b35cdcf749e65",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Permana",
@@ -2725,7 +2838,8 @@
       "sesi": null,
       "item": {},
       "email": "hana.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c0914d0d3f3a20966b8f5d60aa6901ec$128c0160fe5850e1d2b66be3efd848698fc48ce12bae6cf2e68f6543f493aa26"
+      "password_hash": "pbkdf2_sha256$100000$c0914d0d3f3a20966b8f5d60aa6901ec$128c0160fe5850e1d2b66be3efd848698fc48ce12bae6cf2e68f6543f493aa26",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Permana",
@@ -2740,7 +2854,8 @@
       "sesi": null,
       "item": {},
       "email": "ilham.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f215a774ceb363cbeb99ab41133f258e$20a599e48515f1c345efefa2d4f001f294c74075f1d6a7fbaacac986fdaba7d0"
+      "password_hash": "pbkdf2_sha256$100000$f215a774ceb363cbeb99ab41133f258e$20a599e48515f1c345efefa2d4f001f294c74075f1d6a7fbaacac986fdaba7d0",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Permana",
@@ -2755,7 +2870,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f424fa2075947e0f09b97f3bdad04838$cf0e9ab690b3f643c6176c81c6fa09312fbfd7cd4e31b4a2e905183dcd6127a9"
+      "password_hash": "pbkdf2_sha256$100000$f424fa2075947e0f09b97f3bdad04838$cf0e9ab690b3f643c6176c81c6fa09312fbfd7cd4e31b4a2e905183dcd6127a9",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Permana",
@@ -2770,7 +2886,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$0b0e45ee41abe75e1d2edcf9a7a58a00$a4ea50dc088f07be699393adce067b4e5045e1839fa4a5e21e6ed23dc60de593"
+      "password_hash": "pbkdf2_sha256$100000$0b0e45ee41abe75e1d2edcf9a7a58a00$a4ea50dc088f07be699393adce067b4e5045e1839fa4a5e21e6ed23dc60de593",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Permana",
@@ -2785,7 +2902,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$01f2f78c61f5315d0dc2797dac985974$8f6b4d54b2da7eec156bd85a806c685514cd8db66e663357026a76030bca4827"
+      "password_hash": "pbkdf2_sha256$100000$01f2f78c61f5315d0dc2797dac985974$8f6b4d54b2da7eec156bd85a806c685514cd8db66e663357026a76030bca4827",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Permana",
@@ -2800,7 +2918,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$620bcc7fc71265d199cae3665720d332$1a5816aaf3c7cc4ec4be5e4b9a0de9575acb3bd18b317c24f3e45e26ecc87287"
+      "password_hash": "pbkdf2_sha256$100000$620bcc7fc71265d199cae3665720d332$1a5816aaf3c7cc4ec4be5e4b9a0de9575acb3bd18b317c24f3e45e26ecc87287",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Permana",
@@ -2815,7 +2934,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d17f666bc556028a31544278c8614e1e$db9835e9629d10ba64c9d782953aae93bb19cf7957d79d225e4cbd0ad4e08d56"
+      "password_hash": "pbkdf2_sha256$100000$d17f666bc556028a31544278c8614e1e$db9835e9629d10ba64c9d782953aae93bb19cf7957d79d225e4cbd0ad4e08d56",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Permana",
@@ -2830,7 +2950,8 @@
       "sesi": null,
       "item": {},
       "email": "omar.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$40b39f0da38c810985766ce7740464c4$eb82a3f420ce0c5562ae6334741b76c1673ed757051a58fefb345aea9fbc8f0f"
+      "password_hash": "pbkdf2_sha256$100000$40b39f0da38c810985766ce7740464c4$eb82a3f420ce0c5562ae6334741b76c1673ed757051a58fefb345aea9fbc8f0f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Permana",
@@ -2845,7 +2966,8 @@
       "sesi": null,
       "item": {},
       "email": "putri.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a4f7dee2c90841add186505b57f14022$aebdeda334781e468cfc83f35e4e9d1b28097d08f1ad86f26c411a8982da0b24"
+      "password_hash": "pbkdf2_sha256$100000$a4f7dee2c90841add186505b57f14022$aebdeda334781e468cfc83f35e4e9d1b28097d08f1ad86f26c411a8982da0b24",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Permana",
@@ -2860,7 +2982,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6166a3e8b5ef908ad571cee4ad504a3c$d8bb67c24fd96a7dafccfb9e1502cb169a25dfbb76f94bd34e97ab628494d95c"
+      "password_hash": "pbkdf2_sha256$100000$6166a3e8b5ef908ad571cee4ad504a3c$d8bb67c24fd96a7dafccfb9e1502cb169a25dfbb76f94bd34e97ab628494d95c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Permana",
@@ -2875,7 +2998,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6c4b770d3c2e147f0e53c424aa0ddab2$638bb019e6523d304deb6672abf5383ba84b466bc47d6a714064cad969d4e126"
+      "password_hash": "pbkdf2_sha256$100000$6c4b770d3c2e147f0e53c424aa0ddab2$638bb019e6523d304deb6672abf5383ba84b466bc47d6a714064cad969d4e126",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Permana",
@@ -2890,7 +3014,8 @@
       "sesi": null,
       "item": {},
       "email": "sinta.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$32121c641cbec704c976639c3bacd64f$e3b7017cbca08f0a5753e8140b534be1b173d389563ac7011b2a2cf5ee0e9ad1"
+      "password_hash": "pbkdf2_sha256$100000$32121c641cbec704c976639c3bacd64f$e3b7017cbca08f0a5753e8140b534be1b173d389563ac7011b2a2cf5ee0e9ad1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Permana",
@@ -2905,7 +3030,8 @@
       "sesi": null,
       "item": {},
       "email": "taufik.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$bbd14d662a74e9511122140e9b59094f$191f391744c3f01c4535fa3c1889eaed1069059ac00d31bb747982e263b5320a"
+      "password_hash": "pbkdf2_sha256$100000$bbd14d662a74e9511122140e9b59094f$191f391744c3f01c4535fa3c1889eaed1069059ac00d31bb747982e263b5320a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Permana",
@@ -2920,7 +3046,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7a6ec12428e9e933f8620e41579ad0df$28e49d285a92f6426c70a004109c32ec0eb285c7576c5995b609ac8091e4f0bc"
+      "password_hash": "pbkdf2_sha256$100000$7a6ec12428e9e933f8620e41579ad0df$28e49d285a92f6426c70a004109c32ec0eb285c7576c5995b609ac8091e4f0bc",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Permana",
@@ -2935,7 +3062,8 @@
       "sesi": null,
       "item": {},
       "email": "vino.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$71bbeb33cf50be31bb45ade01deadb3f$d896dc20ca51dada5e2a0a13fb90244765c399c407480d7095b2353b35876f90"
+      "password_hash": "pbkdf2_sha256$100000$71bbeb33cf50be31bb45ade01deadb3f$d896dc20ca51dada5e2a0a13fb90244765c399c407480d7095b2353b35876f90",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Wulan Permana",
@@ -2950,7 +3078,8 @@
       "sesi": null,
       "item": {},
       "email": "wulan.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$34c0e90aeaa44d5ba3f2aeae523bb0f2$edccdee699f67ab7ccf5baba1229b259f6e60b43e39057a9062dd09f05495878"
+      "password_hash": "pbkdf2_sha256$100000$34c0e90aeaa44d5ba3f2aeae523bb0f2$edccdee699f67ab7ccf5baba1229b259f6e60b43e39057a9062dd09f05495878",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Yoga Permana",
@@ -2965,7 +3094,8 @@
       "sesi": null,
       "item": {},
       "email": "yoga.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e7a7f0f9514acd6b51dc73b4c6f097ae$2e70f92950310deba4ed377c3b8f9ceaf515b51ec1a02eb1c0bbdce69342df60"
+      "password_hash": "pbkdf2_sha256$100000$e7a7f0f9514acd6b51dc73b4c6f097ae$2e70f92950310deba4ed377c3b8f9ceaf515b51ec1a02eb1c0bbdce69342df60",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Zahra Permana",
@@ -2980,7 +3110,8 @@
       "sesi": null,
       "item": {},
       "email": "zahra.permana@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$750bac7693abcfd54dc99c5505f6f710$4abc47ee20f6eb2e6eacd302ce670d7ed3052230c9ee27ad5b505ef585adcee6"
+      "password_hash": "pbkdf2_sha256$100000$750bac7693abcfd54dc99c5505f6f710$4abc47ee20f6eb2e6eacd302ce670d7ed3052230c9ee27ad5b505ef585adcee6",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Ramadhan",
@@ -2995,7 +3126,8 @@
       "sesi": null,
       "item": {},
       "email": "aditya.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$01a98015383888b65f47f1b92ad14836$ebc87b0f366f6db82dab363d8946b18fd82931ad2eb7a81f1c242af1cb9401c7"
+      "password_hash": "pbkdf2_sha256$100000$01a98015383888b65f47f1b92ad14836$ebc87b0f366f6db82dab363d8946b18fd82931ad2eb7a81f1c242af1cb9401c7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Ramadhan",
@@ -3010,7 +3142,8 @@
       "sesi": null,
       "item": {},
       "email": "bima.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$cea21e567ca7bda7fa066b28bd48d3af$818ade56134a4d6a77e64ec11af12e6d4085bde2491dab7a5c01069ff052cb20"
+      "password_hash": "pbkdf2_sha256$100000$cea21e567ca7bda7fa066b28bd48d3af$818ade56134a4d6a77e64ec11af12e6d4085bde2491dab7a5c01069ff052cb20",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Ramadhan",
@@ -3025,7 +3158,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e09419d3e74bd3b7395d13c889cda1c6$b5238ee9777f1e97e9ddfe925fc6d5329a87c5190036bbd655785ee857a979f7"
+      "password_hash": "pbkdf2_sha256$100000$e09419d3e74bd3b7395d13c889cda1c6$b5238ee9777f1e97e9ddfe925fc6d5329a87c5190036bbd655785ee857a979f7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Ramadhan",
@@ -3040,7 +3174,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$3fc6b5f65bca9c9a1f60318ddda1e3f7$0cbbc0038013a76f3f92ba3a79973e855befd0b0970f0c897e7c28fda07ea11f"
+      "password_hash": "pbkdf2_sha256$100000$3fc6b5f65bca9c9a1f60318ddda1e3f7$0cbbc0038013a76f3f92ba3a79973e855befd0b0970f0c897e7c28fda07ea11f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Ramadhan",
@@ -3055,7 +3190,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$5bb2f78ac8460ae00cfbe3e86ff83124$ca59f775540a391fe89137f74c69e228d3f4c3098db3e72cf4893f65828dd9b3"
+      "password_hash": "pbkdf2_sha256$100000$5bb2f78ac8460ae00cfbe3e86ff83124$ca59f775540a391fe89137f74c69e228d3f4c3098db3e72cf4893f65828dd9b3",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Ramadhan",
@@ -3070,7 +3206,8 @@
       "sesi": null,
       "item": {},
       "email": "fajar.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$1b2b43963833fcad3787641379b7b13b$e5c0b85a65e892b053f35909dc9c8c13e9849193e284888349be0f85edb5c48e"
+      "password_hash": "pbkdf2_sha256$100000$1b2b43963833fcad3787641379b7b13b$e5c0b85a65e892b053f35909dc9c8c13e9849193e284888349be0f85edb5c48e",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Ramadhan",
@@ -3085,7 +3222,8 @@
       "sesi": null,
       "item": {},
       "email": "galih.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a9616db9421f3192e75bac5a93a0ebd5$19b2bfcad0afc0f41d8d6a6802ccb45de6956ab31530a9c854f015011be27f56"
+      "password_hash": "pbkdf2_sha256$100000$a9616db9421f3192e75bac5a93a0ebd5$19b2bfcad0afc0f41d8d6a6802ccb45de6956ab31530a9c854f015011be27f56",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Ramadhan",
@@ -3100,7 +3238,8 @@
       "sesi": null,
       "item": {},
       "email": "hana.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e344590ad56da72aed9c902564340541$4ad5088195610b188f6ada50029e53b75ca4cee6439b66592388927ff6d99904"
+      "password_hash": "pbkdf2_sha256$100000$e344590ad56da72aed9c902564340541$4ad5088195610b188f6ada50029e53b75ca4cee6439b66592388927ff6d99904",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Ramadhan",
@@ -3115,7 +3254,8 @@
       "sesi": null,
       "item": {},
       "email": "ilham.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$a9492f767d3564e838699fdb940b4293$d9382a3edc14ccbc6c55e171dac59b4e7f52caaeb59e91c623ca3d2128947ebc"
+      "password_hash": "pbkdf2_sha256$100000$a9492f767d3564e838699fdb940b4293$d9382a3edc14ccbc6c55e171dac59b4e7f52caaeb59e91c623ca3d2128947ebc",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Ramadhan",
@@ -3130,7 +3270,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$674fa510b1068800e9ea45e0d593773c$ea6e2c82d19853d9eb6f6b54ff444a7582ea15e454aeb5feb3b7807f39f6369e"
+      "password_hash": "pbkdf2_sha256$100000$674fa510b1068800e9ea45e0d593773c$ea6e2c82d19853d9eb6f6b54ff444a7582ea15e454aeb5feb3b7807f39f6369e",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Ramadhan",
@@ -3145,7 +3286,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e1bde6aceb4a6d373e2d638a0a128b19$9a8c0ed8f6b3ac579ce1eca2252004c3120b79f22830c500d11843a57b58a219"
+      "password_hash": "pbkdf2_sha256$100000$e1bde6aceb4a6d373e2d638a0a128b19$9a8c0ed8f6b3ac579ce1eca2252004c3120b79f22830c500d11843a57b58a219",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Ramadhan",
@@ -3164,7 +3306,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$79b2d5c7d5dbb77fc72f4d8304171357$9fc9e77588e05060095236adad617760058ac8f736b5151534e293e12c5b73dd"
+      "password_hash": "pbkdf2_sha256$100000$79b2d5c7d5dbb77fc72f4d8304171357$9fc9e77588e05060095236adad617760058ac8f736b5151534e293e12c5b73dd",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Ramadhan",
@@ -3179,7 +3322,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$75910bc853bf172d1640cc53d5269365$d5f3b4898537a4c9444cd43872c1c259c084c371306abd9427b485e3d3833d09"
+      "password_hash": "pbkdf2_sha256$100000$75910bc853bf172d1640cc53d5269365$d5f3b4898537a4c9444cd43872c1c259c084c371306abd9427b485e3d3833d09",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Ramadhan",
@@ -3194,7 +3338,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$27a5fb774696aaddacd3149b25c7a7bb$894e9539caabe01839ce75e28f283ac18e9247bdcbb8cb9822c0d5ac5609e9f1"
+      "password_hash": "pbkdf2_sha256$100000$27a5fb774696aaddacd3149b25c7a7bb$894e9539caabe01839ce75e28f283ac18e9247bdcbb8cb9822c0d5ac5609e9f1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Ramadhan",
@@ -3209,7 +3354,8 @@
       "sesi": null,
       "item": {},
       "email": "omar.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$8b65d8409de4276cdd72f0504b33d803$7ea1249da10cafdb4a7956fca63b26404249b17d4801143dd2c88428ccabc898"
+      "password_hash": "pbkdf2_sha256$100000$8b65d8409de4276cdd72f0504b33d803$7ea1249da10cafdb4a7956fca63b26404249b17d4801143dd2c88428ccabc898",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Ramadhan",
@@ -3224,7 +3370,8 @@
       "sesi": null,
       "item": {},
       "email": "putri.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2461e74f06229c042351946a31d81512$317b3f46996941b9404e139e047ffcf38ca6f161e564ebc875ec9b08bc8b5fa7"
+      "password_hash": "pbkdf2_sha256$100000$2461e74f06229c042351946a31d81512$317b3f46996941b9404e139e047ffcf38ca6f161e564ebc875ec9b08bc8b5fa7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Ramadhan",
@@ -3239,7 +3386,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$28de8fea71a0828b1175bc25ed51e978$8b2308925782a9858b931c1ba9e3a49c961ccac4c372892fb7a4157052048dcf"
+      "password_hash": "pbkdf2_sha256$100000$28de8fea71a0828b1175bc25ed51e978$8b2308925782a9858b931c1ba9e3a49c961ccac4c372892fb7a4157052048dcf",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Ramadhan",
@@ -3254,7 +3402,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$df495ce45c4ed3d69e5cea621145842a$dc1ac021b2e721e67c3ef22a15c13330002955f520f0963cca14813368fe0cbb"
+      "password_hash": "pbkdf2_sha256$100000$df495ce45c4ed3d69e5cea621145842a$dc1ac021b2e721e67c3ef22a15c13330002955f520f0963cca14813368fe0cbb",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Ramadhan",
@@ -3273,7 +3422,8 @@
       "sesi": null,
       "item": {},
       "email": "sinta.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7b0a566d8fc188bd602ca4dfc7450fce$ed7f2f60f01f593bbc029da655beae66eec167007fb42fb8c0273733cd011629"
+      "password_hash": "pbkdf2_sha256$100000$7b0a566d8fc188bd602ca4dfc7450fce$ed7f2f60f01f593bbc029da655beae66eec167007fb42fb8c0273733cd011629",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Ramadhan",
@@ -3288,7 +3438,8 @@
       "sesi": null,
       "item": {},
       "email": "taufik.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$917638a36cde2f9dc97993ceda5fbf37$fd8a4f2523898316a83636d68808db59f285037696e715f143408a0c0e3b6c6f"
+      "password_hash": "pbkdf2_sha256$100000$917638a36cde2f9dc97993ceda5fbf37$fd8a4f2523898316a83636d68808db59f285037696e715f143408a0c0e3b6c6f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Ramadhan",
@@ -3303,7 +3454,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$af500c4b869b6063e1f35f8cde3f9f47$8eff9c9da1889b5ca4dd46a5ad023650ed4458695c9b289cf57eb90f73dd9043"
+      "password_hash": "pbkdf2_sha256$100000$af500c4b869b6063e1f35f8cde3f9f47$8eff9c9da1889b5ca4dd46a5ad023650ed4458695c9b289cf57eb90f73dd9043",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Ramadhan",
@@ -3318,7 +3470,8 @@
       "sesi": null,
       "item": {},
       "email": "vino.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d0223c872b70c1d136506c4d0ba991be$547625901d2da19ebe0aee5fd7934901902bbdd56c262d4752079368dc050c4c"
+      "password_hash": "pbkdf2_sha256$100000$d0223c872b70c1d136506c4d0ba991be$547625901d2da19ebe0aee5fd7934901902bbdd56c262d4752079368dc050c4c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Wulan Ramadhan",
@@ -3333,7 +3486,8 @@
       "sesi": null,
       "item": {},
       "email": "wulan.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$58c202df122ed729b4dc79f00a9a23a5$c0ad506f8cc19baf494c791edb99ead03148258be31d5a05f8290cca2a13bb9f"
+      "password_hash": "pbkdf2_sha256$100000$58c202df122ed729b4dc79f00a9a23a5$c0ad506f8cc19baf494c791edb99ead03148258be31d5a05f8290cca2a13bb9f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Yoga Ramadhan",
@@ -3348,7 +3502,8 @@
       "sesi": null,
       "item": {},
       "email": "yoga.ramadhan@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c48127feccd7701a218b9a8e1fd57a37$92411e86d84b67b8fddd7d05f5bda080138b0e7aca78c93eb3bd0ed6636bf627"
+      "password_hash": "pbkdf2_sha256$100000$c48127feccd7701a218b9a8e1fd57a37$92411e86d84b67b8fddd7d05f5bda080138b0e7aca78c93eb3bd0ed6636bf627",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Maharani",
@@ -3363,7 +3518,8 @@
       "sesi": null,
       "item": {},
       "email": "aditya.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$9ebdd93cb889a8be50934ec7cfa0120d$2e861c3b0ea041600f834b0165161a385156b68ae581a4771faac7b333af7a7c"
+      "password_hash": "pbkdf2_sha256$100000$9ebdd93cb889a8be50934ec7cfa0120d$2e861c3b0ea041600f834b0165161a385156b68ae581a4771faac7b333af7a7c",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Maharani",
@@ -3378,7 +3534,8 @@
       "sesi": null,
       "item": {},
       "email": "bima.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d4537e8700ff4f5113e435b245282222$e4452c0f16a49e083428519bcf77823bbd3d61cedd2bf6a4f360e86ac28400b9"
+      "password_hash": "pbkdf2_sha256$100000$d4537e8700ff4f5113e435b245282222$e4452c0f16a49e083428519bcf77823bbd3d61cedd2bf6a4f360e86ac28400b9",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Maharani",
@@ -3393,7 +3550,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$51d1c477fd56830272d0e72c05f43e51$eec04240359c7bebc037a58fd723cfbe1d9ab5cda6ed10a54953531a69dfdb61"
+      "password_hash": "pbkdf2_sha256$100000$51d1c477fd56830272d0e72c05f43e51$eec04240359c7bebc037a58fd723cfbe1d9ab5cda6ed10a54953531a69dfdb61",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Maharani",
@@ -3408,7 +3566,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$494205c7cd024f2d74b328aefe6c718f$4f2f315b05a27e9de9d2ef04de6211d869adbe9a4c8e5b469ed31527c65357e7"
+      "password_hash": "pbkdf2_sha256$100000$494205c7cd024f2d74b328aefe6c718f$4f2f315b05a27e9de9d2ef04de6211d869adbe9a4c8e5b469ed31527c65357e7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Maharani",
@@ -3423,7 +3582,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f31851f0cb5a94e97c409326e1218317$0eb77a2d78797c63e02b7be7d5873c5964601d80c1726c90430359d8a4a95675"
+      "password_hash": "pbkdf2_sha256$100000$f31851f0cb5a94e97c409326e1218317$0eb77a2d78797c63e02b7be7d5873c5964601d80c1726c90430359d8a4a95675",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Maharani",
@@ -3438,7 +3598,8 @@
       "sesi": null,
       "item": {},
       "email": "fajar.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$ef884e107032e19363b25db2ae9f10d5$6bbc57d1130e1a45272c6f0f551c084c05fb215184915817e265b024df4a358a"
+      "password_hash": "pbkdf2_sha256$100000$ef884e107032e19363b25db2ae9f10d5$6bbc57d1130e1a45272c6f0f551c084c05fb215184915817e265b024df4a358a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Maharani",
@@ -3453,7 +3614,8 @@
       "sesi": null,
       "item": {},
       "email": "galih.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2a2ce8d68069fb20fd234af3aef808e4$4b2ca8a4c5a3743c45ed6e04be04272b9ff90581f53090c5be0994b00a4c1ab1"
+      "password_hash": "pbkdf2_sha256$100000$2a2ce8d68069fb20fd234af3aef808e4$4b2ca8a4c5a3743c45ed6e04be04272b9ff90581f53090c5be0994b00a4c1ab1",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Maharani",
@@ -3468,7 +3630,8 @@
       "sesi": null,
       "item": {},
       "email": "hana.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$73f9e421c8d927a614f0740ef55ed8b6$b7dfb804f8fefe38e22b407a65687ecf0b8fa587f55c255928f7d6b14962c855"
+      "password_hash": "pbkdf2_sha256$100000$73f9e421c8d927a614f0740ef55ed8b6$b7dfb804f8fefe38e22b407a65687ecf0b8fa587f55c255928f7d6b14962c855",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Maharani",
@@ -3483,7 +3646,8 @@
       "sesi": null,
       "item": {},
       "email": "ilham.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$645821399af0e0add9b5988c102910a4$cec855985e9566f6370d9fc011e9061c1ac6233b87abc54248821768b3f050b4"
+      "password_hash": "pbkdf2_sha256$100000$645821399af0e0add9b5988c102910a4$cec855985e9566f6370d9fc011e9061c1ac6233b87abc54248821768b3f050b4",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Maharani",
@@ -3498,7 +3662,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$94ac66c23d0c9471e8954e290466476b$afab61a9a00ed070ed9b60c4220280ce84104e5899bedd820ab5c1955cff862e"
+      "password_hash": "pbkdf2_sha256$100000$94ac66c23d0c9471e8954e290466476b$afab61a9a00ed070ed9b60c4220280ce84104e5899bedd820ab5c1955cff862e",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Maharani",
@@ -3513,7 +3678,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$760c3495f3d5a5b363f42d98e35284eb$345a19459d4ac3ab9640c09a5a5b0e9475ccfe6cfc0e20cc73676df266504eff"
+      "password_hash": "pbkdf2_sha256$100000$760c3495f3d5a5b363f42d98e35284eb$345a19459d4ac3ab9640c09a5a5b0e9475ccfe6cfc0e20cc73676df266504eff",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Maharani",
@@ -3528,7 +3694,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$1a6868123d861e676dc3eab3e7c63320$1354524a3feacac86d0ab3796cf6e723d66a25c434bb4135cceebcf1f4cdb093"
+      "password_hash": "pbkdf2_sha256$100000$1a6868123d861e676dc3eab3e7c63320$1354524a3feacac86d0ab3796cf6e723d66a25c434bb4135cceebcf1f4cdb093",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Maharani",
@@ -3543,7 +3710,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6cee06e50353286b0e12c26ba1607143$1ff2819f95d5feec2bdf1af8c01d5893907ca48019b4a724b66b43f3cc12e6e5"
+      "password_hash": "pbkdf2_sha256$100000$6cee06e50353286b0e12c26ba1607143$1ff2819f95d5feec2bdf1af8c01d5893907ca48019b4a724b66b43f3cc12e6e5",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Maharani",
@@ -3558,7 +3726,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2a564eb6bed92e638a756a61ef691fc4$2698a501ab5e52060ab8deded4be14e87026e482ac225e931af8997e9637cb7a"
+      "password_hash": "pbkdf2_sha256$100000$2a564eb6bed92e638a756a61ef691fc4$2698a501ab5e52060ab8deded4be14e87026e482ac225e931af8997e9637cb7a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Maharani",
@@ -3573,7 +3742,8 @@
       "sesi": null,
       "item": {},
       "email": "omar.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$2ecf26a2fef2196fcdc90c7c74a2c487$5cbc0d64e607391c41a5d7a418c0c20cf90555913cf60c7d87735d25f9cba63b"
+      "password_hash": "pbkdf2_sha256$100000$2ecf26a2fef2196fcdc90c7c74a2c487$5cbc0d64e607391c41a5d7a418c0c20cf90555913cf60c7d87735d25f9cba63b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Maharani",
@@ -3588,7 +3758,8 @@
       "sesi": null,
       "item": {},
       "email": "putri.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$8471e4ae5897bd360ae7158ea5dd3e23$5fa03b0f01b6d44036a97ccf45358efc91bade3e9f315f3b23320bc1bdedfa24"
+      "password_hash": "pbkdf2_sha256$100000$8471e4ae5897bd360ae7158ea5dd3e23$5fa03b0f01b6d44036a97ccf45358efc91bade3e9f315f3b23320bc1bdedfa24",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Maharani",
@@ -3603,7 +3774,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c7154c178a830f4761290e7ce61228e2$bdac98fdd1a14be77945ea114fe17e8539f1afacde350dac929c1e0b0b8c9f7b"
+      "password_hash": "pbkdf2_sha256$100000$c7154c178a830f4761290e7ce61228e2$bdac98fdd1a14be77945ea114fe17e8539f1afacde350dac929c1e0b0b8c9f7b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Maharani",
@@ -3618,7 +3790,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$8eaffe217afbcd6a61195216f6892a2d$b85b2419d69dbbe8126a51ecaf5d0d2cc8e60cf9808c9374eb8f24cd66c273e8"
+      "password_hash": "pbkdf2_sha256$100000$8eaffe217afbcd6a61195216f6892a2d$b85b2419d69dbbe8126a51ecaf5d0d2cc8e60cf9808c9374eb8f24cd66c273e8",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Maharani",
@@ -3633,7 +3806,8 @@
       "sesi": null,
       "item": {},
       "email": "sinta.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f75df0552c70a216f3c768cc4b104e1d$b19d68b857cee5bd3c86a51cf03893b29989db82eb5e5038a2dca9bb12411268"
+      "password_hash": "pbkdf2_sha256$100000$f75df0552c70a216f3c768cc4b104e1d$b19d68b857cee5bd3c86a51cf03893b29989db82eb5e5038a2dca9bb12411268",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Maharani",
@@ -3648,7 +3822,8 @@
       "sesi": null,
       "item": {},
       "email": "taufik.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c6edf17c3d2a40257911e306673ecb24$b4854c7a4fe80167a9abbcdfdbf8f797e6fb909de6aabc9f26cc69ca64ca8e20"
+      "password_hash": "pbkdf2_sha256$100000$c6edf17c3d2a40257911e306673ecb24$b4854c7a4fe80167a9abbcdfdbf8f797e6fb909de6aabc9f26cc69ca64ca8e20",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Maharani",
@@ -3663,7 +3838,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$8a706df121d7702c7756cdbc02692f7a$00b722dcc7df937505ca907c3abc72511a3d62108d5c52db897da8b6583f5293"
+      "password_hash": "pbkdf2_sha256$100000$8a706df121d7702c7756cdbc02692f7a$00b722dcc7df937505ca907c3abc72511a3d62108d5c52db897da8b6583f5293",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Maharani",
@@ -3678,7 +3854,8 @@
       "sesi": null,
       "item": {},
       "email": "vino.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$7317560705e607264104e0eaa773d363$e6bc8dcc86c4c72f45147810542344bfe7c09d3e76c0d6766fa9234651f73b4e"
+      "password_hash": "pbkdf2_sha256$100000$7317560705e607264104e0eaa773d363$e6bc8dcc86c4c72f45147810542344bfe7c09d3e76c0d6766fa9234651f73b4e",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Wulan Maharani",
@@ -3693,7 +3870,8 @@
       "sesi": null,
       "item": {},
       "email": "wulan.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$cd86ef242ccafae6300bed935aba72fd$186df39af1474f68cd359c3434867b6eacbb6fa7b0c298e854e0452801abbe33"
+      "password_hash": "pbkdf2_sha256$100000$cd86ef242ccafae6300bed935aba72fd$186df39af1474f68cd359c3434867b6eacbb6fa7b0c298e854e0452801abbe33",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Yoga Maharani",
@@ -3708,7 +3886,8 @@
       "sesi": null,
       "item": {},
       "email": "yoga.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6f5bebe0f8c253e2ccb1b13cb1561b28$34033fdcecbb60291862a72dbc6fe9944ddeaffa8502a31da014b5a2945927ab"
+      "password_hash": "pbkdf2_sha256$100000$6f5bebe0f8c253e2ccb1b13cb1561b28$34033fdcecbb60291862a72dbc6fe9944ddeaffa8502a31da014b5a2945927ab",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Zahra Maharani",
@@ -3723,7 +3902,8 @@
       "sesi": null,
       "item": {},
       "email": "zahra.maharani@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$604eb7dc7befb80c8d0b6c4525d5e138$8fe0e3eed5090f621b13d8dc692e685d4f83933dd2238a0dddf12aa78317548d"
+      "password_hash": "pbkdf2_sha256$100000$604eb7dc7befb80c8d0b6c4525d5e138$8fe0e3eed5090f621b13d8dc692e685d4f83933dd2238a0dddf12aa78317548d",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Aditya Putra",
@@ -3738,7 +3918,8 @@
       "sesi": null,
       "item": {},
       "email": "aditya.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$1b94a7fbe529f2daa2eec989c9f55d9d$b11b006f280ab56f7ae79bf2902c8c36ab0d09b5964ac616a30b34a2c72c35d9"
+      "password_hash": "pbkdf2_sha256$100000$1b94a7fbe529f2daa2eec989c9f55d9d$b11b006f280ab56f7ae79bf2902c8c36ab0d09b5964ac616a30b34a2c72c35d9",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Bima Putra",
@@ -3753,7 +3934,8 @@
       "sesi": null,
       "item": {},
       "email": "bima.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d912abb0e42957152cfc7dd013aaf4d1$bf72274ea6c9ce1eba243f71f968c205c0c46574296e4d9809cec3b91d698ee2"
+      "password_hash": "pbkdf2_sha256$100000$d912abb0e42957152cfc7dd013aaf4d1$bf72274ea6c9ce1eba243f71f968c205c0c46574296e4d9809cec3b91d698ee2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Citra Putra",
@@ -3768,7 +3950,8 @@
       "sesi": null,
       "item": {},
       "email": "citra.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c0631550190295f633ae25e3cd38d7b2$fd8f259ce8f19a173366c9a364650f61b88fb70319126bf51f885ab6970115fe"
+      "password_hash": "pbkdf2_sha256$100000$c0631550190295f633ae25e3cd38d7b2$fd8f259ce8f19a173366c9a364650f61b88fb70319126bf51f885ab6970115fe",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Daffa Putra",
@@ -3783,7 +3966,8 @@
       "sesi": null,
       "item": {},
       "email": "daffa.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$159fd3c01e0f36f24826035a8e7f2e06$4ef06aa4c74e6b42268ffc35f5db1f59393bfde850f2c4ba015e8c26795fc287"
+      "password_hash": "pbkdf2_sha256$100000$159fd3c01e0f36f24826035a8e7f2e06$4ef06aa4c74e6b42268ffc35f5db1f59393bfde850f2c4ba015e8c26795fc287",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Eka Putra",
@@ -3798,7 +3982,8 @@
       "sesi": null,
       "item": {},
       "email": "eka.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$e9126dc197ba926c132c275794508b89$9dae32961e7f52172dd840400307c3bd6fe2d91cc0c187d48947fc3b644a9ade"
+      "password_hash": "pbkdf2_sha256$100000$e9126dc197ba926c132c275794508b89$9dae32961e7f52172dd840400307c3bd6fe2d91cc0c187d48947fc3b644a9ade",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Fajar Putra",
@@ -3813,7 +3998,8 @@
       "sesi": null,
       "item": {},
       "email": "fajar.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$5ed8eb21990c2112c6824ae723e9e0ec$9af6bc3fad5d92af42d3b4bfeab6dc152bc194ff9d45431ac363055a954bd57a"
+      "password_hash": "pbkdf2_sha256$100000$5ed8eb21990c2112c6824ae723e9e0ec$9af6bc3fad5d92af42d3b4bfeab6dc152bc194ff9d45431ac363055a954bd57a",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Galih Putra",
@@ -3828,7 +4014,8 @@
       "sesi": null,
       "item": {},
       "email": "galih.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$ed818572dc146a0452d2b81238643954$a8418881493dc8c6b2f018647590fdc219e60030c806e28dc23f27b09cc7b2bb"
+      "password_hash": "pbkdf2_sha256$100000$ed818572dc146a0452d2b81238643954$a8418881493dc8c6b2f018647590fdc219e60030c806e28dc23f27b09cc7b2bb",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Hana Putra",
@@ -3843,7 +4030,8 @@
       "sesi": null,
       "item": {},
       "email": "hana.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$bff64e05f6916f62c26ce74cbbc7e947$0cda6958c7f0efb557e9c0f293f44c5b22db3bf1b17c5b8b20d5153ee7c61fc4"
+      "password_hash": "pbkdf2_sha256$100000$bff64e05f6916f62c26ce74cbbc7e947$0cda6958c7f0efb557e9c0f293f44c5b22db3bf1b17c5b8b20d5153ee7c61fc4",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Ilham Putra",
@@ -3858,7 +4046,8 @@
       "sesi": null,
       "item": {},
       "email": "ilham.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d4d3e9ab7408f52cb323adf2752792d0$7e9b151e4f55bca6f6ca56657bde1ca50fb2d637dd4a504bd7dc925087fdbaf7"
+      "password_hash": "pbkdf2_sha256$100000$d4d3e9ab7408f52cb323adf2752792d0$7e9b151e4f55bca6f6ca56657bde1ca50fb2d637dd4a504bd7dc925087fdbaf7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Joko Putra",
@@ -3873,7 +4062,8 @@
       "sesi": null,
       "item": {},
       "email": "joko.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$f6fe247d352b16118ae71aca45c05e89$44e30f877a6c785c4219a1c37cbb489e1dfb95b2e63e6180290b1a386aec37c9"
+      "password_hash": "pbkdf2_sha256$100000$f6fe247d352b16118ae71aca45c05e89$44e30f877a6c785c4219a1c37cbb489e1dfb95b2e63e6180290b1a386aec37c9",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Kirana Putra",
@@ -3888,7 +4078,8 @@
       "sesi": null,
       "item": {},
       "email": "kirana.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$813799aab31c0790009cf7013c7b2d27$f130626481fdaf35f5a31dc7e65b404aa990639257f4fa7f533c2b805914b1fb"
+      "password_hash": "pbkdf2_sha256$100000$813799aab31c0790009cf7013c7b2d27$f130626481fdaf35f5a31dc7e65b404aa990639257f4fa7f533c2b805914b1fb",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Laras Putra",
@@ -3903,7 +4094,8 @@
       "sesi": null,
       "item": {},
       "email": "laras.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$ccf74e8314283bc3a2aceb9010a6370a$4af904fb29b54d19e6fa98485169c996253320b0674b96ee26e0e7f53285fa0b"
+      "password_hash": "pbkdf2_sha256$100000$ccf74e8314283bc3a2aceb9010a6370a$4af904fb29b54d19e6fa98485169c996253320b0674b96ee26e0e7f53285fa0b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Mahesa Putra",
@@ -3918,7 +4110,8 @@
       "sesi": null,
       "item": {},
       "email": "mahesa.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$17869c244017223d156efaebb7d56b34$db831dc5ab77302f64e312c8a7c2b3fe1cf085e71017536325c5a057d80ebf66"
+      "password_hash": "pbkdf2_sha256$100000$17869c244017223d156efaebb7d56b34$db831dc5ab77302f64e312c8a7c2b3fe1cf085e71017536325c5a057d80ebf66",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Naila Putra",
@@ -3933,7 +4126,8 @@
       "sesi": null,
       "item": {},
       "email": "naila.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$367cc4cc328cb8849a64bb5f7c513626$7b9b175c97e9dd69b7c991a19de35bef621735f3141da6fa2ba90c47e899f2a2"
+      "password_hash": "pbkdf2_sha256$100000$367cc4cc328cb8849a64bb5f7c513626$7b9b175c97e9dd69b7c991a19de35bef621735f3141da6fa2ba90c47e899f2a2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Omar Putra",
@@ -3948,7 +4142,8 @@
       "sesi": null,
       "item": {},
       "email": "omar.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$0d1bab25018d7a5b32e193dbd5b7b999$17eb75f8c23bf6e03d34c5511f949c682d2d099d9c26d0d13b32921c6fd7a6f7"
+      "password_hash": "pbkdf2_sha256$100000$0d1bab25018d7a5b32e193dbd5b7b999$17eb75f8c23bf6e03d34c5511f949c682d2d099d9c26d0d13b32921c6fd7a6f7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Putri Putra",
@@ -3963,7 +4158,8 @@
       "sesi": null,
       "item": {},
       "email": "putri.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$6ca48a9fa575150a9995eebf5777c190$916bb6d17410f11fbb1a13d06e45c62c76d944d7bfbaf6499d15925eea6223cb"
+      "password_hash": "pbkdf2_sha256$100000$6ca48a9fa575150a9995eebf5777c190$916bb6d17410f11fbb1a13d06e45c62c76d944d7bfbaf6499d15925eea6223cb",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Qori Putra",
@@ -3978,7 +4174,8 @@
       "sesi": null,
       "item": {},
       "email": "qori.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$d31fa65d99f388311a2512c5949742f1$328737e8f155ae3132ee0a5536cace9179a9a38b1a5bf23c66b44b6ff4ef1d9b"
+      "password_hash": "pbkdf2_sha256$100000$d31fa65d99f388311a2512c5949742f1$328737e8f155ae3132ee0a5536cace9179a9a38b1a5bf23c66b44b6ff4ef1d9b",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Raka Putra",
@@ -3993,7 +4190,8 @@
       "sesi": null,
       "item": {},
       "email": "raka.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$cde874960c9650c8956d3fdf4ee1f181$a63451459df5a020d384b5abab571a6b3bfbb3e6996983aa1f08b431338ea6f7"
+      "password_hash": "pbkdf2_sha256$100000$cde874960c9650c8956d3fdf4ee1f181$a63451459df5a020d384b5abab571a6b3bfbb3e6996983aa1f08b431338ea6f7",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Sinta Putra",
@@ -4008,7 +4206,8 @@
       "sesi": null,
       "item": {},
       "email": "sinta.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$ce3651dbbff4d043f0be7d207fbbfce7$d319b39f781a72c533932757ba9bf787d5131ab955479bab010c06478c0bd119"
+      "password_hash": "pbkdf2_sha256$100000$ce3651dbbff4d043f0be7d207fbbfce7$d319b39f781a72c533932757ba9bf787d5131ab955479bab010c06478c0bd119",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Taufik Putra",
@@ -4023,7 +4222,8 @@
       "sesi": null,
       "item": {},
       "email": "taufik.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$21d7c18b34bb18accaa78be5fe072454$f920dae3f44783ac5c487cd3574f9863cfaec9b789b3dc167cca4bb5cd1eeefd"
+      "password_hash": "pbkdf2_sha256$100000$21d7c18b34bb18accaa78be5fe072454$f920dae3f44783ac5c487cd3574f9863cfaec9b789b3dc167cca4bb5cd1eeefd",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Utami Putra",
@@ -4038,7 +4238,8 @@
       "sesi": null,
       "item": {},
       "email": "utami.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$fb9c788007b0bfe3119e873e82fd7fe6$16482238928bf710a2ce53401b84cfdaef750cee162307bd6b0571a1026b5a51"
+      "password_hash": "pbkdf2_sha256$100000$fb9c788007b0bfe3119e873e82fd7fe6$16482238928bf710a2ce53401b84cfdaef750cee162307bd6b0571a1026b5a51",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Vino Putra",
@@ -4053,7 +4254,8 @@
       "sesi": null,
       "item": {},
       "email": "vino.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$dbfa376548971fb638917a676290172a$38d4c7d87f844e160b51dd23b278571126abce74a69f79e04c16a6a140625f99"
+      "password_hash": "pbkdf2_sha256$100000$dbfa376548971fb638917a676290172a$38d4c7d87f844e160b51dd23b278571126abce74a69f79e04c16a6a140625f99",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Wulan Putra",
@@ -4068,7 +4270,8 @@
       "sesi": null,
       "item": {},
       "email": "wulan.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$c9197d912ef4506f52dc1edfd511380c$6c32c0568745941e48af177980c43380fcc2e508ea49c4355deca7b714e6441f"
+      "password_hash": "pbkdf2_sha256$100000$c9197d912ef4506f52dc1edfd511380c$6c32c0568745941e48af177980c43380fcc2e508ea49c4355deca7b714e6441f",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Yoga Putra",
@@ -4083,7 +4286,8 @@
       "sesi": null,
       "item": {},
       "email": "yoga.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$301d852be1ade6d0992d82c619dc6d5e$e8d6f8fa6569cd6ca4832a48d558129c5bc7784182b9ef7ff40b5d6977c77ca2"
+      "password_hash": "pbkdf2_sha256$100000$301d852be1ade6d0992d82c619dc6d5e$e8d6f8fa6569cd6ca4832a48d558129c5bc7784182b9ef7ff40b5d6977c77ca2",
+      "riwayat_sesi": []
     },
     {
       "nickname": "Zahra Putra",
@@ -4098,7 +4302,8 @@
       "sesi": null,
       "item": {},
       "email": "zahra.putra@classhunt.local",
-      "password_hash": "pbkdf2_sha256$100000$db1a7d20d6ca7f001339d6ff0ecc68b4$61081e68b6f5f065aa9f99bdfe964939964dc17dbc057cd42b97722603ccb091"
+      "password_hash": "pbkdf2_sha256$100000$db1a7d20d6ca7f001339d6ff0ecc68b4$61081e68b6f5f065aa9f99bdfe964939964dc17dbc057cd42b97722603ccb091",
+      "riwayat_sesi": []
     },
     {
       "nickname": "PutriAulia",
@@ -4113,7 +4318,8 @@
       "sesi": null,
       "item": {},
       "email": "putri@gmail.com",
-      "password_hash": "pbkdf2_sha256$100000$0dbb07e82c96af26ad6c556f8475b21e$f49f5503dbca0a96bf23bb0bed13991b071989cd3bf6c9aca3006a5cb4fe3a47"
+      "password_hash": "pbkdf2_sha256$100000$0dbb07e82c96af26ad6c556f8475b21e$f49f5503dbca0a96bf23bb0bed13991b071989cd3bf6c9aca3006a5cb4fe3a47",
+      "riwayat_sesi": []
     },
     {
       "nickname": "marama",
@@ -4185,7 +4391,8 @@
         "Perisai": 0
       },
       "email": "nabil123@gmail.com",
-      "password_hash": "pbkdf2_sha256$100000$553edaf9784cdf321b91c9d789a47b8e$67f6993362f203ef5ee907742fbb53e81cfa7f779c00d9ccf21fbd62b5aa1e38"
+      "password_hash": "pbkdf2_sha256$100000$553edaf9784cdf321b91c9d789a47b8e$67f6993362f203ef5ee907742fbb53e81cfa7f779c00d9ccf21fbd62b5aa1e38",
+      "riwayat_sesi": []
     }
   ]
 }

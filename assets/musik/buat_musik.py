@@ -297,8 +297,24 @@ def klik():
     simpan("klik.wav", sinyal, 0.70)
 
 
+def koin():
+    """Dua nada "ting-ting" bernuansa logam, tanda pembelian di toko."""
+    sinyal = np.zeros(int(0.5 * SR))
+    for mulai, midi in ((0.0, 83), (0.085, 88)):  # B5 lalu E6
+        m = int((0.34 if midi == 88 else 0.2) * SR)
+        t = np.arange(m) / SR
+        f0 = hz(midi)
+        nada = (np.sin(2 * np.pi * f0 * t) + 0.45 * np.sin(2 * np.pi * f0 * 2.76 * t)
+                + 0.25 * np.sin(2 * np.pi * f0 * 5.4 * t))
+        nada *= np.exp(-t * (11 if midi == 88 else 16)) * adsr(m, 0.001, 0.01, 1.0, 0.03)
+        i = int(mulai * SR)
+        sinyal[i:i + m] += nada
+    simpan("koin.wav", sinyal, 0.75)
+
+
 if __name__ == "__main__":
     lobby()
     game()
     login()
     klik()
+    koin()

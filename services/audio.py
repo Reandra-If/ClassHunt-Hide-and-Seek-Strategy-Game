@@ -12,6 +12,7 @@ FOLDER_MUSIK = Path(__file__).resolve().parent.parent / "assets" / "musik"
 
 
 EFEK_KLIK = "klik.wav"
+EFEK_KOIN = "koin.wav"
 VOLUME_EFEK = 0.7
 
 EFEK_HASIL = {
@@ -179,6 +180,13 @@ class PengelolaMusik:
         """Bunyi tombol. Tetap terdengar walau musik dimatikan; CLASSHUNT_MUSIK=off mematikan semuanya."""
         try:
             self.pemutar.efek(self.folder / EFEK_KLIK, VOLUME_EFEK)
+        except Exception:
+            pass
+
+    def koin(self):
+        """Bunyi koin saat membeli atau meng-upgrade item di toko."""
+        try:
+            self.pemutar.efek(self.folder / EFEK_KOIN, VOLUME_EFEK)
         except Exception:
             pass
 
