@@ -7,6 +7,7 @@ from tkinter import font as tkfont
 import customtkinter as ctk
 
 from gui import tema
+from gui.auth_dialogs import DialogRegistrasi, DialogResetPassword, popup_password_salah
 
 
 class JudulClassHunt(tk.Canvas):
@@ -92,12 +93,12 @@ class LoginPage(ctk.CTkFrame):
     BORDER_SALAH = "#E74C3C"
     # warna dasar entry & tombol biru datang dari tema_classhunt.json
 
-    def __init__(self, master, on_login, get_akun, on_enter_lobby, on_daftar=None):
+    def __init__(self, master, on_login, get_akun, on_enter_lobby, auth_service):
         super().__init__(master, fg_color="transparent")
         self.on_login = on_login
         self.get_akun = get_akun
         self.on_enter_lobby = on_enter_lobby
-        self.on_daftar = on_daftar          # daftarkan pemain baru ke pemain.json
+        self.auth = auth_service
         self._masuk = False
         self._job_progres = None
 
@@ -119,7 +120,7 @@ class LoginPage(ctk.CTkFrame):
             text_color=tema.BRIGHT,
         ).grid(row=2, column=0, pady=(2, 0))
         ctk.CTkLabel(
-            kolom, text="Silahkan masukan username akun anda",
+            kolom, text="Silahkan masukan username dan password akun anda",
             font=ctk.CTkFont(size=14), text_color=tema.MUTED,
         ).grid(row=3, column=0, pady=(6, 0))
 
@@ -135,35 +136,31 @@ class LoginPage(ctk.CTkFrame):
                                  lambda _e: self.nickname_entry.configure(border_color=tema.ACCENT))
         self.nickname_entry.bind("<FocusOut>", self._fokus_keluar)
 
+        self.password_entry = ctk.CTkEntry(
+            kolom, placeholder_text="Password", width=460, height=52, show="*",
+            corner_radius=16, font=ctk.CTkFont(size=15),
+        )
+        self.password_entry.grid(row=5, column=0, pady=(10, 0), padx=60)
+        self.password_entry.bind("<Return>", self._handle_submit)
+
         self.login_btn = ctk.CTkButton(
             kolom, text="Masuk ke Lobby", width=460, height=52, corner_radius=16,
             font=ctk.CTkFont(size=15, weight="bold"),
             fg_color=tema.WHITE, text_color=tema.ON_WHITE,
             hover_color="#DCE8FF", command=self._handle_submit,
         )
-        self.login_btn.grid(row=5, column=0, pady=(12, 0), padx=60)
+        self.login_btn.grid(row=6, column=0, pady=(12, 0), padx=60)
 
-        # ---------- panel daftar pemain baru (nickname belum terdaftar) ----------
-        self.daftar_panel = ctk.CTkFrame(kolom, corner_radius=16, fg_color=tema.PANEL_DEEP,
-                                         width=460, border_width=1, border_color=tema.AMBER)
-        ctk.CTkLabel(
-            self.daftar_panel, text="MAAF, AKUN INI BELUM TERDAFTAR, SILAKAN DAFTAR",
-            font=ctk.CTkFont(size=11, weight="bold"), text_color=tema.AMBER,
-            anchor="w", wraplength=420, justify="left",
-        ).grid(row=0, column=0, padx=14, pady=(10, 2), sticky="ew")
-        self.daftar_info = ctk.CTkLabel(
-            self.daftar_panel, text="", font=ctk.CTkFont(size=12), text_color=tema.MUTED,
-            anchor="w", wraplength=420, justify="left",
-        )
-        self.daftar_info.grid(row=1, column=0, padx=14, sticky="ew")
-        self.daftar_btn = ctk.CTkButton(
-            self.daftar_panel, text="Daftar sekarang", height=44, corner_radius=14,
-            font=ctk.CTkFont(size=14, weight="bold"),
-            fg_color=tema.AMBER, text_color="#1A1005", hover_color="#E6A318",
-            command=self._daftar_sekarang,
-        )
-        self.daftar_btn.grid(row=2, column=0, padx=14, pady=(6, 12), sticky="ew")
-        # (daftar_panel belum di-grid; muncul saat login gagal karena belum terdaftar)
+        baris_akun = ctk.CTkFrame(kolom, fg_color="transparent")
+        baris_akun.grid(row=8, column=0, pady=(8, 12))
+        for kolom_ke, (teks, aksi) in enumerate((
+            ("Daftar akun baru", self._buka_daftar), ("Lupa password", self._buka_reset),
+        )):
+            ctk.CTkButton(
+                baris_akun, text=teks, width=160, fg_color="transparent", border_width=1,
+                border_color=tema.BORDER, text_color=tema.MUTED, hover_color=tema.HOVER_PANEL,
+                command=aksi,
+            ).grid(row=0, column=kolom_ke, padx=6)
 
         self.error_label = ctk.CTkLabel(
             kolom, text="", font=ctk.CTkFont(size=12), text_color=tema.DANGER,
@@ -193,44 +190,28 @@ class LoginPage(ctk.CTkFrame):
         self.ov_progres.set(0)
         # (overlay belum di-place; muncul saat login sukses)
 
-    # ---------- daftar pemain baru → simpan ke pemain.json ----------
-    def _saat_ketik(self, event=None):
+    def _saat_ketik(self, _event=None):
         self.animasi.naik_energi()
-        # Enter tidak dianggap "mengetik": panel daftar tetap tampil setelah Enter
-        if event is not None and getattr(event, "keysym", "") in ("Return", "KP_Enter"):
-            return
-        self._sembunyikan_daftar()
 
-    def _sembunyikan_daftar(self):
-        if hasattr(self, "daftar_panel"):
-            self.daftar_panel.grid_remove()
+    # ---------- dialog akun ----------
+    def _isi_username(self, username: str):
+        self.nickname_entry.delete(0, "end")
+        self.nickname_entry.insert(0, username)
+        self.password_entry.delete(0, "end")
+        self.error_label.configure(text="")
+        self.password_entry.focus_set()
 
-    def _tawarkan_daftar(self, nickname: str):
-        """Tampilkan penawaran daftar untuk nickname yang belum terdaftar."""
-        self.daftar_info.configure(
-            text=f'Nickname "{nickname}" akan didaftarkan sebagai BRONZE 0★, langsung '
-                 f"disimpan ke pemain.json lalu masuk lobby. Lain kali tinggal login "
-                 f"tanpa daftar ulang. Tekan tombol Daftar atau Enter lagi."
-        )
-        self.daftar_btn.configure(text=f'Daftar "{nickname}" sekarang')
-        self.daftar_panel.grid(row=6, column=0, padx=60, pady=(12, 0), sticky="ew")
+    def _buka_daftar(self):
+        if not self._masuk:
+            DialogRegistrasi(self.winfo_toplevel(), self.auth,
+                             on_sukses=lambda akun: self._isi_username(akun["nickname"]))
 
-    def _daftar_sekarang(self):
-        if self._masuk or self.on_daftar is None:
-            return
-        nickname = self.nickname_entry.get().strip()
-        if not nickname:
-            return
-        ok, pesan = self.on_daftar(nickname)
-        if not ok:
-            self.nickname_entry.configure(border_color=self.BORDER_SALAH)
-            self.error_label.configure(text=pesan)
-            self._sembunyikan_daftar()      # supaya Enter berikutnya mencoba login lagi
-            self.animasi.naik_energi()
-            return
-        # pemain baru tersimpan di pemain.json → langsung masuk seperti login biasa
-        self._sembunyikan_daftar()
-        self._sukses_masuk(nickname)
+    def _buka_reset(self, username: str = None):
+        if not self._masuk:
+            if username is None:
+                username = self.nickname_entry.get().strip()
+            DialogResetPassword(self.winfo_toplevel(), self.auth, username,
+                                on_sukses=self._isi_username)
 
     def _fokus_keluar(self, _e=None):
         if not self.error_label.cget("text"):
@@ -242,9 +223,9 @@ class LoginPage(ctk.CTkFrame):
         self._batalkan_progres()
         self.overlay.place_forget()
         self.nickname_entry.delete(0, "end")
+        self.password_entry.delete(0, "end")
         self.nickname_entry.configure(border_color=self.BORDER_BIASA)
         self.error_label.configure(text="")
-        self._sembunyikan_daftar()
         self.animasi.pasang()
         self.nickname_entry.focus_set()
 
@@ -259,21 +240,15 @@ class LoginPage(ctk.CTkFrame):
     def _handle_submit(self, event=None):
         if self._masuk:
             return
-        # panel daftar sedang tampil dan tombol Enter ditekan → langsung daftarkan
-        if event is not None and self.daftar_panel.winfo_ismapped():
-            self._daftar_sekarang()
-            return
         nickname = self.nickname_entry.get().strip()
-        ok, pesan = self.on_login(nickname)
+        password = self.password_entry.get()
+        ok, pesan = self.on_login(nickname, password)
         if not ok:
             self.nickname_entry.configure(border_color=self.BORDER_SALAH)
             self.error_label.configure(text=pesan)
             self.animasi.naik_energi()
-            # nickname diisi tapi tidak ada di pemain.json → tawarkan daftar
-            if nickname and not any(
-                p.nickname.lower() == nickname.lower() for p in self.get_akun()
-            ):
-                self._tawarkan_daftar(nickname)
+            if pesan == "Password salah.":
+                popup_password_salah(self.winfo_toplevel(), nickname, self._buka_reset)
             return
 
         # sukses → partikel meledak + overlay selamat datang, lalu masuk lobby
@@ -284,12 +259,11 @@ class LoginPage(ctk.CTkFrame):
         self._masuk = True
         self.nickname_entry.configure(border_color=self.BORDER_BIASA)
         self.error_label.configure(text="")
-        self._sembunyikan_daftar()
         self.focus_set()
         self.animasi.ledakan()
 
         akun = next(
-            (p for p in self.get_akun() if p.nickname.lower() == nickname.lower()), None
+            (p for p in self.get_akun() if p.nickname == nickname), None
         )
         self.ov_nama.configure(text=f"Selamat datang, {akun.nickname}")
         self.ov_tier.configure(text=f"{akun.rank_system} — membuka lobby…")

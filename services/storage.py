@@ -1,4 +1,5 @@
 import json
+import re
 from dataclasses import asdict
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -50,6 +51,8 @@ def _to_player(d: dict) -> RoomPlayer:
         riwayat_map=d.get("riwayat_map"),
         sesi=GameSession.dari_dict(d["sesi"]) if d.get("sesi") else None,
         inventaris=d.get("item"),
+        email=d.get("email", ""),
+        password_hash=d.get("password_hash", ""),
     )
 
 
@@ -66,6 +69,8 @@ def _to_dict(p: RoomPlayer) -> dict:
         "riwayat_map": dict(p.riwayat_map),
         "sesi": {**asdict(p.sesi), "indeks": p.sesi.indeks} if p.sesi is not None else None,
         "item": dict(p.inventaris),
+        "email": p.email,
+        "password_hash": p.password_hash,
     }
 
 
@@ -149,7 +154,7 @@ def save_all_players(all_players: list[RoomPlayer], default_host_nickname: str =
     host_player = None
     if default_host_nickname:
         for p in all_players:
-            if p.nickname.lower() == default_host_nickname.lower():
+            if p.nickname == default_host_nickname:
                 host_player = p
                 break
     if host_player is None:
@@ -161,8 +166,8 @@ def save_all_players(all_players: list[RoomPlayer], default_host_nickname: str =
 def add_player_to_json(new_player: RoomPlayer) -> bool:
     """Menambahkan 1 pemain baru ke pemain.json tanpa menimpa data yang sudah ada."""
     host, others = load_players()
-    semua_nama = {host.nickname.lower()} | {p.nickname.lower() for p in others}
-    if new_player.nickname.lower() in semua_nama:
+    semua_nama = {host.nickname} | {p.nickname for p in others}
+    if new_player.nickname in semua_nama:
         raise ValueError(f"Nickname '{new_player.nickname}' sudah terdaftar di {PEMAIN_JSON.name}.")
     others.append(new_player)
     save_players(host, others)
@@ -181,7 +186,7 @@ def read_players_summary() -> dict:
     return {
         "file": PEMAIN_JSON.name,
         "total_pemain": len(semua),
-        "host": _to_dict(host),
+        "host": {k: v for k, v in _to_dict(host).items() if k not in ("email", "password_hash")},
         "top_3_rank": [
             {"peringkat": i, "nickname": p.nickname, "rank": str(p.rank_system)}
             for i, p in enumerate(urutan[:3], start=1)
@@ -204,6 +209,11 @@ def _deteksi_jenis_skill(baris: str) -> str:
     if "menjadi transparan" in baris:
         return "Invisibility"
     return "Lainnya"
+
+
+_POLA_NAMA_SKILL = re.compile(
+    r"\[SKILL\] (.+?) (?:\(Hunter\) )?(?:mengaktifkan|menyembuhkan|menyenter|meng-stun|menjadi) "
+)
 
 
 def write_skill_log(lines: list, header: str = "=== SESI PENGGUNAAN SKILL ===",
@@ -301,9 +311,9 @@ def summarize_skill_logs() -> dict:
                 jenis = _deteksi_jenis_skill(teks)
                 frekuensi_skill[jenis] = frekuensi_skill.get(jenis, 0) + 1
 
-                bagian = teks.split("] ", 2)
-                if len(bagian) >= 3:
-                    nama_pemain = bagian[2].split()[0]
+                cocok = _POLA_NAMA_SKILL.search(teks)
+                if cocok:
+                    nama_pemain = cocok.group(1)  # nama boleh mengandung spasi
                     pemain_teraktif[nama_pemain] = pemain_teraktif.get(nama_pemain, 0) + 1
 
         top_pemain = max(pemain_teraktif.items(), key=lambda x: x[1]) if pemain_teraktif else ("-", 0)

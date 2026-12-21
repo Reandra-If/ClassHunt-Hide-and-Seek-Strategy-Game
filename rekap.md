@@ -28,7 +28,7 @@ Cara menjalankan dari root proyek di PowerShell atau CMD
 | 7 | Maksimal **3 kali hunter dalam 10 match terakhir** per pemain | `MAX_HUNTER`, `HUNTER_WINDOW` |
 | 8 | Pemain kena batas disaring **sebelum** undian, tanpa kocok ulang, dicatat di log | `pick_hunter`, `log_role.txt` |
 | 9 | Jika keenam pemain kena batas, pilih yang hunter-nya paling sedikit, dicatat di log | `pick_hunter` (fallback) |
-| 10 | Login hanya dengan nickname yang sudah terdaftar (tanpa password, tanpa pendaftaran). Tidak peka huruf besar-kecil | `App.handle_login` |
+| 10 | Login dengan username dan password; ada daftar, reset, dan ubah password. Huruf besar-kecil membedakan akun | `App.handle_login` |
 | 11 | Pemain yang menekan "Cari Match" **pasti ikut** match yang ditampilkan | `process_queue(must_include=...)` (perbaikan, lihat bagian 5) |
 
 Matchmaking membandingkan **tier** (Bronze sampai Diamond). Setiap tier memuat 10 poin rank.

@@ -297,7 +297,7 @@ class TestGUIFitur(bagian1.DataSementara):
 
         app = App()
         self.addCleanup(app.destroy)
-        self.assertTrue(app.handle_login("Putri")[0])
+        self.assertTrue(app.handle_login("Putri", "ClassHunt1*")[0])
         for p in app.all_players:
             p.rank_system = RankSystem(RankTier.SILVER, 5)
         app.current_user.koin = 500

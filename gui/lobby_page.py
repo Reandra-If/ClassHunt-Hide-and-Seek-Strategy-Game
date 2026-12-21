@@ -3,6 +3,7 @@ import tkinter as tk
 import customtkinter as ctk
 
 from gui import tema
+from gui.auth_dialogs import DialogUbahPassword, WidgetCariUndang
 from gui.gambar import muat_gambar
 from gui.tombol_musik import TombolMusik
 from models.enums import RankTier
@@ -29,6 +30,7 @@ class LobbyPage(ctk.CTkFrame):
         on_logout,
         on_open_shop,
         musik=None,
+        auth_service=None,
     ):
         super().__init__(master, fg_color="transparent")
         self.get_state = get_state
@@ -36,8 +38,8 @@ class LobbyPage(ctk.CTkFrame):
         self.on_remove_friend = on_remove_friend
         self.on_start_search = on_start_search
         self.on_logout = on_logout
+        self.auth = auth_service
 
-        self._kandidat = {}
         self._potret = {
             (peran, ukuran): muat_gambar(self, peran, 192 // ukuran)
             for peran in ("survivor", "hunter")
@@ -91,7 +93,11 @@ class LobbyPage(ctk.CTkFrame):
             fg_color="transparent", border_width=1, border_color=tema.BORDER,
             text_color=tema.MUTED, hover_color=tema.HOVER_PANEL,
             font=ctk.CTkFont(size=13, weight="bold"), command=self.on_logout,
-        ).grid(row=0, column=5, rowspan=2, padx=(6, 14), pady=12)
+        ).grid(row=0, column=5, rowspan=2, padx=6, pady=12)
+        ctk.CTkButton(
+            top_bar, text="Ubah Password", width=120, height=36,
+            font=ctk.CTkFont(size=13, weight="bold"), command=self._buka_ubah_password,
+        ).grid(row=0, column=6, rowspan=2, padx=(6, 14), pady=12)
 
         # ---------- konten dua kolom ----------
         content = ctk.CTkFrame(self, fg_color="transparent")
@@ -169,29 +175,14 @@ class LobbyPage(ctk.CTkFrame):
 
         invite_desc = ctk.CTkLabel(
             side_panel,
-            text="Pilih pemain terdaftar untuk mabar. Satu room tidak akan dipecah saat match.",
+            text="Ketik username teman persis (huruf besar/kecil dibedakan). Satu room tidak akan dipecah saat match.",
             font=ctk.CTkFont(size=12), text_color=tema.MUTED, wraplength=280,
             justify="left", anchor="w",
         )
         invite_desc.grid(row=1, column=0, padx=16, pady=(0, 12), sticky="w")
 
-        pilihan = ctk.CTkFrame(side_panel, fg_color="transparent")
-        pilihan.grid(row=2, column=0, padx=16, pady=(0, 10), sticky="ew")
-        pilihan.grid_columnconfigure(1, weight=1)
-        self.friend_ava = tk.Label(pilihan, image=self._potret_kosong, bd=0,
-                                   bg=tema.PANEL_DEEP, highlightthickness=1)
-        self.friend_ava.grid(row=0, column=0, padx=(0, 8))
-        self.friend_menu = ctk.CTkOptionMenu(
-            pilihan, values=["(Tidak ada pemain tersedia)"], height=38,
-            command=self._tampilkan_kandidat,
-        )
-        self.friend_menu.grid(row=0, column=1, sticky="ew")
-
-        self.add_friend_btn = ctk.CTkButton(
-            side_panel, text="Tambah ke Room", height=38,
-            font=ctk.CTkFont(size=13, weight="bold"), command=self._handle_add_friend,
-        )
-        self.add_friend_btn.grid(row=3, column=0, padx=16, pady=(0, 10), sticky="ew")
+        self.cari_undang = WidgetCariUndang(side_panel, self.auth, self._undang)
+        self.cari_undang.grid(row=2, column=0, padx=16, pady=(0, 10), sticky="ew")
 
         self.status_label = ctk.CTkLabel(
             side_panel, text="", font=ctk.CTkFont(size=12), wraplength=280,
@@ -218,13 +209,14 @@ class LobbyPage(ctk.CTkFrame):
     # ---------- siklus halaman ----------
     def on_show(self):
         self.status_label.configure(text="")
+        self.cari_undang.entry_username.delete(0, "end")
+        self.cari_undang.lbl_status.configure(text="")
         self.refresh()
 
     def refresh(self):
         state = self.get_state()
         user = state["user"]
         room = state["room"]
-        candidates = state["candidates"]
 
         if not user or not room:
             return
@@ -291,25 +283,6 @@ class LobbyPage(ctk.CTkFrame):
                 if idx > 0 and self.kick_buttons[idx] is not None:
                     self.kick_buttons[idx].grid_remove()
 
-        self._kandidat.clear()
-        if candidates and len(members) < Room.MAX_SLOTS:
-            options = []
-            for p in candidates:
-                status_rank = "Cocok" if room.can_accept(p) else "Selisih >1"
-                label = f"{p.nickname} — {p.rank_system} [{status_rank}]"
-                self._kandidat[label] = p
-                options.append(label)
-            self.friend_menu.configure(values=options, state="normal")
-            self.friend_menu.set(options[0])
-            self._tampilkan_kandidat(options[0])
-            self.add_friend_btn.configure(state="normal")
-        else:
-            empty_label = "(Room sudah penuh)" if len(members) >= Room.MAX_SLOTS else "(Tidak ada pemain lain)"
-            self.friend_menu.configure(values=[empty_label], state="disabled")
-            self.friend_menu.set(empty_label)
-            self._tampilkan_kandidat(empty_label)
-            self.add_friend_btn.configure(state="disabled")
-
     def _tampilkan_avatar(self, widget, pemain, ukuran=32):
         if pemain is None:
             widget.configure(image=self._potret_kosong, highlightbackground=tema.BORDER_SOFT)
@@ -318,17 +291,16 @@ class LobbyPage(ctk.CTkFrame):
         warna = tema.DANGER if peran == "hunter" else tema.ACCENT
         widget.configure(image=self._potret[peran, ukuran], highlightbackground=warna)
 
-    def _tampilkan_kandidat(self, pilihan):
-        self._tampilkan_avatar(self.friend_ava, self._kandidat.get(pilihan))
-
     # ---------- aksi ----------
-    def _handle_add_friend(self):
-        pemain = self._kandidat.get(self.friend_menu.get())
-        if pemain is None:
-            return
-        ok, message = self.on_add_friend(pemain.nickname)
-        self.status_label.configure(text=message, text_color=tema.OK if ok else tema.DANGER)
+    def _undang(self, username: str) -> tuple[bool, str]:
+        hasil = self.on_add_friend(username)
         self.refresh()
+        return hasil
+
+    def _buka_ubah_password(self):
+        user = self.get_state()["user"]
+        if user:
+            DialogUbahPassword(self.winfo_toplevel(), self.auth, user.nickname)
 
     def _handle_remove(self, slot_idx: int):
         state = self.get_state()
