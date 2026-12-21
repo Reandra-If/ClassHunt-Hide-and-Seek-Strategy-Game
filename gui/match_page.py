@@ -9,6 +9,8 @@ import customtkinter as ctk
 from gui import tema
 from gui.match_hud import AnimasiKejadian, KontrolPertandingan, StatusPertandingan
 from gui.tombol_musik import TombolMusik
+from gui.pesan import tampilkan_pesan
+from gui.panel_hasil import PanelHasil
 from models.enums import State
 
 
@@ -52,6 +54,7 @@ class MatchPage(ctk.CTkFrame):
         self._animasi_id = None
         self._waktu_tick = 0.0
         self._finalized = False
+        self.musik = musik
 
         self.grid_columnconfigure(0, weight=1)
         self.grid_rowconfigure(1, weight=1)
@@ -103,6 +106,14 @@ class MatchPage(ctk.CTkFrame):
             font=ctk.CTkFont(size=11), wraplength=570, text_color=tema.FAINT,
         )
         legenda.grid(row=1, column=0, padx=10, pady=(2, 8), sticky="ew")
+        
+        self.panel_hasil = PanelHasil(
+            map_frame,
+            on_lobby=self.on_back_to_lobby,
+            on_lihat_peta=self._tutup_panel_hasil,
+            on_lanjut=self._handle_next,
+        )
+
 
         hud = ctk.CTkFrame(content, corner_radius=16, width=330, border_width=1,
                            border_color=tema.BORDER_SOFT)
@@ -136,6 +147,15 @@ class MatchPage(ctk.CTkFrame):
                                       font=ctk.CTkFont(size=13, weight="bold"))
         self.back_btn.grid(row=1, column=1, padx=12, pady=(3, 8), sticky="ew")
 
+        self.lihat_hasil_btn = ctk.CTkButton(
+            footer, text="Tampilkan Hasil", command=self._buka_panel_hasil,
+            height=40, corner_radius=20, fg_color="transparent",
+            border_width=1, border_color=tema.BORDER,
+            text_color=tema.TEXT, hover_color=tema.HOVER_PANEL,
+        )
+        self.lihat_hasil_btn.grid(row=0, column=2, rowspan=2, padx=(0, 12), pady=8)
+        self.lihat_hasil_btn.grid_remove()
+
     @staticmethod
     def _label_footer(footer, row):
         label = ctk.CTkLabel(footer, text="", wraplength=670, justify="left", anchor="w",
@@ -149,10 +169,15 @@ class MatchPage(ctk.CTkFrame):
         self.back_btn.grid_remove()
         self.next_btn.grid_remove()
         self.action_label.grid_remove()
+        self.panel_hasil.sembunyikan()
+        self.lihat_hasil_btn.grid_remove()
         self.skip_btn.configure(text="Percepat ke Hasil", state="normal")
         self.result_label.configure(text="Pertandingan sedang berlangsung...", text_color=tema.MUTED)
-        self.feedback_label.configure(text="")
+        tampilkan_pesan(self.feedback_label, "")
+        if self.musik is not None:
+            self.musik.putar("game")
 
+        ctx = self.get_match_context()
         ctx = self.get_match_context()
         match = ctx["match"]
         self.session_label.configure(text=ctx["session_label"])
@@ -200,13 +225,19 @@ class MatchPage(ctk.CTkFrame):
     def animasikan_tombol(self, tombol: str, diterima: bool):
         self.kontrol.tekan(tombol, diterima)
 
+    def animasikan_tombol(self, tombol: str, diterima: bool):
+        self.kontrol.tekan(tombol, diterima)
+        if diterima and self.musik is not None and tombol.upper() not in ("W", "A", "S", "D", "UP", "DOWN", "LEFT", "RIGHT"):
+            self.musik.interact()
+
+
     def show_feedback(self, berhasil: bool, pesan: str):
         if berhasil:
-            self.feedback_label.configure(text="")
+            tampilkan_pesan(self.feedback_label, "")
             self._perbarui_peta(self.get_match_context()["match"])
         else:
             pesan = re.sub(r" \(\d+ tick\)(?=\.$)", "", pesan)
-            self.feedback_label.configure(text=pesan, text_color=tema.DANGER)
+            tampilkan_pesan(self.feedback_label, pesan)
 
     def _gambar_animasi(self):
         self._animasi_id = None
@@ -496,10 +527,42 @@ class MatchPage(ctk.CTkFrame):
 
         self._finalized = True
         self.skip_btn.configure(state="disabled")
-        self.result_label.configure(text=ringkasan, text_color=tema.BRIGHT)
+        hasil = self._hasil_suara(ctx["match"])
+        warna_hasil = "#79e2a8" if hasil == "menang" else "#ff8c86" if hasil == "kalah" else tema.BRIGHT
+        self.result_label.configure(text=ringkasan, text_color=warna_hasil)
         self.back_btn.grid()
         if not ctx["user"].sesi.selesai:
             self.next_btn.grid()
+        self.lihat_hasil_btn.grid_remove()
+        self.panel_hasil.tampilkan(
+            hasil=hasil,
+            match=ctx["match"],
+            session_label=ctx["session_label"],
+            ringkasan=ringkasan,
+            bisa_lanjut=not ctx["user"].sesi.selesai,
+        )
+        if self.musik is not None and hasil is not None:
+            self.musik.putar_hasil(hasil)
+
+    def _tutup_panel_hasil(self):
+        self.panel_hasil.sembunyikan()
+        self.lihat_hasil_btn.grid()
+
+    def _buka_panel_hasil(self):
+        self.lihat_hasil_btn.grid_remove()
+        self.panel_hasil.tampilkan_ulang()
+
+    @staticmethod
+    def _hasil_suara(match):
+        pemenang = getattr(match.winner, "value", match.winner)
+        teks = str(pemenang).strip().lower()
+        pemain_adalah_hunter = match.controlled_player is match.hunter
+        if teks.startswith("hunter"):
+            return "menang" if pemain_adalah_hunter else "kalah"
+        if teks.startswith("survivor"):
+            return "menang" if not pemain_adalah_hunter else "kalah"
+        return None
+
 
     def _cancel_timer(self):
         if self._after_id is not None:
@@ -509,5 +572,5 @@ class MatchPage(ctk.CTkFrame):
     def _handle_next(self):
         ok, pesan = self.on_next_map()
         if not ok:
-            self.action_label.configure(text=pesan, text_color=tema.GELAP)
+            tampilkan_pesan(self.action_label, pesan)
             self.action_label.grid()
